@@ -23433,5 +23433,29 @@
             "linkedin": "2026-11-27T02:47:09.329494+00:00"
         },
         "updated_at": "2026-11-27T02:47:09.329507+00:00"
+    },
+    "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/": {
+        "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+        "source": "TechCrunch AI",
+        "published_date": "2026-11-28T17:46:47+00:00",
+        "discovered_at": "2026-11-28T18:03:36.900401+00:00",
+        "status": "PUBLISHED",
+        "publish_history": {
+            "facebook": "2026-11-28T18:06:19.743544+00:00",
+            "linkedin": "2026-11-28T18:06:36.080143+00:00"
+        },
+        "updated_at": "2026-11-28T18:06:36.080159+00:00"
+    },
+    "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/": {
+        "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+        "source": "TechCrunch AI",
+        "published_date": "2026-11-28T14:00:00+00:00",
+        "discovered_at": "2026-11-28T18:03:36.900410+00:00",
+        "status": "PUBLISHED",
+        "publish_history": {
+            "facebook": "2026-11-28T18:06:19.764519+00:00",
+            "linkedin": "2026-11-28T18:06:36.101505+00:00"
+        },
+        "updated_at": "2026-11-28T18:06:36.101521+00:00"
     }
 }
