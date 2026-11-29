@@ -23457,5 +23457,17 @@
             "linkedin": "2026-11-28T18:06:36.101505+00:00"
         },
         "updated_at": "2026-11-28T18:06:36.101521+00:00"
+    },
+    "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/": {
+        "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+        "source": "TechCrunch AI",
+        "published_date": "2026-11-28T20:45:00+00:00",
+        "discovered_at": "2026-11-29T01:08:01.598031+00:00",
+        "status": "PUBLISHED",
+        "publish_history": {
+            "facebook": "2026-11-29T01:10:41.696211+00:00",
+            "linkedin": "2026-11-29T01:10:57.710179+00:00"
+        },
+        "updated_at": "2026-11-29T01:10:57.710197+00:00"
     }
 }
