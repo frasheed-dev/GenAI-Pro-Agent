@@ -23641,5 +23641,71 @@
         "published_date": "2026-11-30T10:00:00+00:00",
         "discovered_at": "2026-11-30T23:14:49.993715+00:00",
         "status": "PENDING"
+    },
+    "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/": {
+        "title": "Huang defends China chip strategy, denies national security violations",
+        "source": "TechCrunch AI",
+        "published_date": "2026-12-01T15:10:22+00:00",
+        "discovered_at": "2026-12-01T15:33:56.224187+00:00",
+        "status": "PUBLISHED",
+        "publish_history": {
+            "facebook": "2026-12-01T15:36:36.861667+00:00",
+            "linkedin": "2026-12-01T15:36:53.045009+00:00"
+        },
+        "updated_at": "2026-12-01T15:36:53.045026+00:00"
+    },
+    "https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/": {
+        "title": "FoodMarble raises $8.9M to use breath tests and AI to decode the gut microbiome",
+        "source": "TechCrunch AI",
+        "published_date": "2026-12-01T14:00:00+00:00",
+        "discovered_at": "2026-12-01T15:33:56.224197+00:00",
+        "status": "PENDING"
+    },
+    "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/": {
+        "title": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
+        "source": "TechCrunch AI",
+        "published_date": "2026-12-01T08:30:00+00:00",
+        "discovered_at": "2026-12-01T15:33:56.224200+00:00",
+        "status": "PENDING"
+    },
+    "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/": {
+        "title": "AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst",
+        "source": "TechCrunch AI",
+        "published_date": "2026-12-01T08:00:00+00:00",
+        "discovered_at": "2026-12-01T15:33:56.224202+00:00",
+        "status": "PENDING"
+    },
+    "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/": {
+        "title": "Building the next cognitive network",
+        "source": "MIT Tech Review AI",
+        "published_date": "2026-12-01T15:00:00+00:00",
+        "discovered_at": "2026-12-01T15:33:56.224213+00:00",
+        "status": "PUBLISHED",
+        "publish_history": {
+            "facebook": "2026-12-01T15:36:36.877635+00:00",
+            "linkedin": "2026-12-01T15:36:53.060859+00:00"
+        },
+        "updated_at": "2026-12-01T15:36:53.060872+00:00"
+    },
+    "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/": {
+        "title": "Securing the enterprise with AI detection and response",
+        "source": "MIT Tech Review AI",
+        "published_date": "2026-12-01T13:00:00+00:00",
+        "discovered_at": "2026-12-01T15:33:56.224216+00:00",
+        "status": "PENDING"
+    },
+    "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/": {
+        "title": "Raising the stakes for enterprise networks with AI modernization",
+        "source": "MIT Tech Review AI",
+        "published_date": "2026-12-01T12:00:00+00:00",
+        "discovered_at": "2026-12-01T15:33:56.224218+00:00",
+        "status": "PENDING"
+    },
+    "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/": {
+        "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
+        "source": "MIT Tech Review AI",
+        "published_date": "2026-12-01T10:25:16+00:00",
+        "discovered_at": "2026-12-01T15:33:56.224220+00:00",
+        "status": "PENDING"
     }
 }
