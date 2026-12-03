@@ -23843,5 +23843,190 @@
         "published_date": "2026-12-01T16:01:24+00:00",
         "discovered_at": "2026-12-02T16:00:14.868010+00:00",
         "status": "PENDING"
+    },
+    "https://openai.com/index/how-we-measure-alignment": {
+        "title": "How we measure alignment",
+        "source": "OpenAI",
+        "published_date": "2026-12-03T12:00:00+00:00",
+        "discovered_at": "2026-12-03T20:29:28.183721+00:00",
+        "status": "PENDING"
+    },
+    "https://openai.com/business/customer-stories/intuit": {
+        "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+        "source": "OpenAI",
+        "published_date": "2026-12-03T14:00:00+00:00",
+        "discovered_at": "2026-12-03T20:29:28.183729+00:00",
+        "status": "PENDING"
+    },
+    "https://openai.com/business/customer-stories/pillsbury": {
+        "title": "Pillsbury is rethinking access to its collective legal knowledge",
+        "source": "OpenAI",
+        "published_date": "2026-12-03T08:00:00+00:00",
+        "discovered_at": "2026-12-03T20:29:28.183733+00:00",
+        "status": "PENDING"
+    },
+    "https://openai.com/index/the-demand-for-frontier-intelligence": {
+        "title": "The demand for frontier intelligence",
+        "source": "OpenAI",
+        "published_date": "2026-12-02T20:00:00+00:00",
+        "discovered_at": "2026-12-03T20:29:28.183736+00:00",
+        "status": "PENDING"
+    },
+    "https://openai.com/business/customer-stories/leave-a-nest": {
+        "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+        "source": "OpenAI",
+        "published_date": "2026-12-02T20:00:00+00:00",
+        "discovered_at": "2026-12-03T20:29:28.183739+00:00",
+        "status": "PENDING"
+    },
+    "https://openai.com/index/expanding-our-salesforce-partnership": {
+        "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+        "source": "OpenAI",
+        "published_date": "2026-12-02T01:05:00+00:00",
+        "discovered_at": "2026-12-03T20:29:28.183742+00:00",
+        "status": "PENDING"
+    },
+    "https://openai.com/index/joint-statement-post-quantum-cryptography": {
+        "title": "Joint statement on transition to post-quantum cryptography",
+        "source": "OpenAI",
+        "published_date": "2026-12-02T08:00:00+00:00",
+        "discovered_at": "2026-12-03T20:29:28.183746+00:00",
+        "status": "PENDING"
+    },
+    "https://openai.com/business/customer-stories/godaddy": {
+        "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+        "source": "OpenAI",
+        "published_date": "2026-12-02T00:00:00+00:00",
+        "discovered_at": "2026-12-03T20:29:28.183751+00:00",
+        "status": "PENDING"
+    },
+    "https://openai.com/business/customer-stories/momentic": {
+        "title": "Momentic builds software tests that adapt as products change",
+        "source": "OpenAI",
+        "published_date": "2026-12-02T00:00:00+00:00",
+        "discovered_at": "2026-12-03T20:29:28.183755+00:00",
+        "status": "PENDING"
+    },
+    "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/": {
+        "title": "The most important indicator in AI hasn’t turned red yet",
+        "source": "TechCrunch AI",
+        "published_date": "2026-12-03T19:59:55+00:00",
+        "discovered_at": "2026-12-03T20:29:28.183759+00:00",
+        "status": "PUBLISHED",
+        "publish_history": {
+            "facebook": "2026-12-03T20:32:09.122484+00:00",
+            "linkedin": "2026-12-03T20:32:24.851783+00:00"
+        },
+        "updated_at": "2026-12-03T20:32:24.851797+00:00"
+    },
+    "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/": {
+        "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
+        "source": "TechCrunch AI",
+        "published_date": "2026-12-03T19:52:11+00:00",
+        "discovered_at": "2026-12-03T20:29:28.183762+00:00",
+        "status": "PUBLISHED",
+        "publish_history": {
+            "facebook": "2026-12-03T20:32:09.151088+00:00",
+            "linkedin": "2026-12-03T20:32:24.878147+00:00"
+        },
+        "updated_at": "2026-12-03T20:32:24.878156+00:00"
+    },
+    "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/": {
+        "title": "‘The board did not ask me to leave,’ Jensen Huang says",
+        "source": "TechCrunch AI",
+        "published_date": "2026-12-03T17:36:34+00:00",
+        "discovered_at": "2026-12-03T20:29:28.183765+00:00",
+        "status": "PENDING"
+    },
+    "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/": {
+        "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
+        "source": "TechCrunch AI",
+        "published_date": "2026-12-03T16:40:08+00:00",
+        "discovered_at": "2026-12-03T20:29:28.183768+00:00",
+        "status": "PENDING"
+    },
+    "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/": {
+        "title": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup",
+        "source": "TechCrunch AI",
+        "published_date": "2026-12-03T16:27:49+00:00",
+        "discovered_at": "2026-12-03T20:29:28.183771+00:00",
+        "status": "PENDING"
+    },
+    "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/": {
+        "title": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties",
+        "source": "TechCrunch AI",
+        "published_date": "2026-12-03T15:48:02+00:00",
+        "discovered_at": "2026-12-03T20:29:28.183774+00:00",
+        "status": "PENDING"
+    },
+    "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/": {
+        "title": "Dew’s new web browser is an Arc alternative with AI agents",
+        "source": "TechCrunch AI",
+        "published_date": "2026-12-03T15:17:42+00:00",
+        "discovered_at": "2026-12-03T20:29:28.183777+00:00",
+        "status": "PENDING"
+    },
+    "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/": {
+        "title": "Amid reorganization, Automattic buys an AI design tool for WordPress",
+        "source": "TechCrunch AI",
+        "published_date": "2026-12-03T14:20:33+00:00",
+        "discovered_at": "2026-12-03T20:29:28.183780+00:00",
+        "status": "PENDING"
+    },
+    "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/": {
+        "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+        "source": "TechCrunch AI",
+        "published_date": "2026-12-03T02:10:36+00:00",
+        "discovered_at": "2026-12-03T20:29:28.183783+00:00",
+        "status": "PENDING"
+    },
+    "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/": {
+        "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
+        "source": "TechCrunch AI",
+        "published_date": "2026-12-02T20:46:53+00:00",
+        "discovered_at": "2026-12-03T20:29:28.183786+00:00",
+        "status": "PENDING"
+    },
+    "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/": {
+        "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
+        "source": "TechCrunch AI",
+        "published_date": "2026-12-02T19:29:16+00:00",
+        "discovered_at": "2026-12-03T20:29:28.183789+00:00",
+        "status": "PENDING"
+    },
+    "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/": {
+        "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
+        "source": "TechCrunch AI",
+        "published_date": "2026-12-02T17:02:00+00:00",
+        "discovered_at": "2026-12-03T20:29:28.183792+00:00",
+        "status": "PENDING"
+    },
+    "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/": {
+        "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
+        "source": "TechCrunch AI",
+        "published_date": "2026-12-02T16:55:23+00:00",
+        "discovered_at": "2026-12-03T20:29:28.183795+00:00",
+        "status": "PENDING"
+    },
+    "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/": {
+        "title": "Instagram cracks down on undisclosed realistic AI-generated content",
+        "source": "TechCrunch AI",
+        "published_date": "2026-12-02T16:00:00+00:00",
+        "discovered_at": "2026-12-03T20:29:28.183798+00:00",
+        "status": "PENDING"
+    },
+    "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/": {
+        "title": "Rethinking governance for AI at scale",
+        "source": "MIT Tech Review AI",
+        "published_date": "2026-12-03T14:00:00+00:00",
+        "discovered_at": "2026-12-03T20:29:28.183803+00:00",
+        "status": "PENDING"
+    },
+    "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/": {
+        "title": "Building for two complementary modes of AI work",
+        "source": "MIT Tech Review AI",
+        "published_date": "2026-12-03T14:00:00+00:00",
+        "discovered_at": "2026-12-03T20:29:28.183806+00:00",
+        "status": "PENDING"
     }
 }
