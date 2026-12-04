@@ -24028,5 +24028,43 @@
         "published_date": "2026-12-03T14:00:00+00:00",
         "discovered_at": "2026-12-03T20:29:28.183806+00:00",
         "status": "PENDING"
+    },
+    "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/": {
+        "title": "The biggest obstacle to runaway AI is paying for compute",
+        "source": "TechCrunch AI",
+        "published_date": "2026-12-04T13:00:00+00:00",
+        "discovered_at": "2026-12-04T13:19:44.210669+00:00",
+        "status": "PUBLISHED",
+        "publish_history": {
+            "facebook": "2026-12-04T13:22:26.185702+00:00",
+            "linkedin": "2026-12-04T13:22:42.518721+00:00"
+        },
+        "updated_at": "2026-12-04T13:22:42.518737+00:00"
+    },
+    "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/": {
+        "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+        "source": "TechCrunch AI",
+        "published_date": "2026-12-04T00:35:52+00:00",
+        "discovered_at": "2026-12-04T13:19:44.210677+00:00",
+        "status": "PUBLISHED",
+        "publish_history": {
+            "facebook": "2026-12-04T13:22:26.206266+00:00",
+            "linkedin": "2026-12-04T13:22:42.537829+00:00"
+        },
+        "updated_at": "2026-12-04T13:22:42.537859+00:00"
+    },
+    "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/": {
+        "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+        "source": "TechCrunch AI",
+        "published_date": "2026-12-04T00:14:12+00:00",
+        "discovered_at": "2026-12-04T13:19:44.210680+00:00",
+        "status": "PENDING"
+    },
+    "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/": {
+        "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+        "source": "TechCrunch AI",
+        "published_date": "2026-12-03T22:22:38+00:00",
+        "discovered_at": "2026-12-04T13:19:44.210683+00:00",
+        "status": "PENDING"
     }
 }
