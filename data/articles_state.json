@@ -24125,5 +24125,29 @@
         "published_date": "2026-12-04T18:52:15+00:00",
         "discovered_at": "2026-12-05T02:21:52.610156+00:00",
         "status": "PENDING"
+    },
+    "https://openai.com/index/joint-statement-recent-advances-cryptography": {
+        "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+        "source": "OpenAI",
+        "published_date": "2026-12-05T09:00:00+00:00",
+        "discovered_at": "2026-12-05T18:43:12.410740+00:00",
+        "status": "PUBLISHED",
+        "publish_history": {
+            "facebook": "2026-12-05T18:45:49.756514+00:00",
+            "linkedin": "2026-12-05T18:46:05.434136+00:00"
+        },
+        "updated_at": "2026-12-05T18:46:05.434144+00:00"
+    },
+    "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/": {
+        "title": "Jensen Huang does not recall",
+        "source": "TechCrunch AI",
+        "published_date": "2026-12-05T16:45:11+00:00",
+        "discovered_at": "2026-12-05T18:43:12.410752+00:00",
+        "status": "PUBLISHED",
+        "publish_history": {
+            "facebook": "2026-12-05T18:45:49.736452+00:00",
+            "linkedin": "2026-12-05T18:46:05.414906+00:00"
+        },
+        "updated_at": "2026-12-05T18:46:05.414921+00:00"
     }
 }
