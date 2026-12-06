@@ -24149,5 +24149,29 @@
             "linkedin": "2026-12-05T18:46:05.414906+00:00"
         },
         "updated_at": "2026-12-05T18:46:05.414921+00:00"
+    },
+    "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/": {
+        "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+        "source": "TechCrunch AI",
+        "published_date": "2026-12-05T20:22:40+00:00",
+        "discovered_at": "2026-12-06T01:34:22.169021+00:00",
+        "status": "PUBLISHED",
+        "publish_history": {
+            "facebook": "2026-12-06T01:35:01.628744+00:00",
+            "linkedin": "2026-12-06T01:35:17.420728+00:00"
+        },
+        "updated_at": "2026-12-06T01:35:17.420742+00:00"
+    },
+    "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/": {
+        "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+        "source": "TechCrunch AI",
+        "published_date": "2026-12-05T18:51:03+00:00",
+        "discovered_at": "2026-12-06T01:34:22.169033+00:00",
+        "status": "PUBLISHED",
+        "publish_history": {
+            "facebook": "2026-12-06T01:35:01.657808+00:00",
+            "linkedin": "2026-12-06T01:35:17.446735+00:00"
+        },
+        "updated_at": "2026-12-06T01:35:17.446744+00:00"
     }
 }
