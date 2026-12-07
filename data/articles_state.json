@@ -24221,5 +24221,78 @@
         "published_date": "2026-12-06T20:29:22+00:00",
         "discovered_at": "2026-12-07T01:48:22.626771+00:00",
         "status": "PENDING"
+    },
+    "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/": {
+        "title": "Instinct and DoorDash team up for agent-led deliveries",
+        "source": "TechCrunch AI",
+        "published_date": "2026-12-07T23:21:34+00:00",
+        "discovered_at": "2026-12-07T23:43:01.436096+00:00",
+        "status": "PUBLISHED",
+        "publish_history": {
+            "facebook": "2026-12-07T23:43:43.598142+00:00",
+            "linkedin": "2026-12-07T23:43:59.845431+00:00"
+        },
+        "updated_at": "2026-12-07T23:43:59.845448+00:00"
+    },
+    "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/": {
+        "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+        "source": "TechCrunch AI",
+        "published_date": "2026-12-07T21:23:35+00:00",
+        "discovered_at": "2026-12-07T23:43:01.436102+00:00",
+        "status": "PUBLISHED",
+        "publish_history": {
+            "facebook": "2026-12-07T23:43:43.619574+00:00",
+            "linkedin": "2026-12-07T23:43:59.864889+00:00"
+        },
+        "updated_at": "2026-12-07T23:43:59.864902+00:00"
+    },
+    "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/": {
+        "title": "Suno wants to redefine what counts as AI-generated music with new label",
+        "source": "TechCrunch AI",
+        "published_date": "2026-12-07T20:00:00+00:00",
+        "discovered_at": "2026-12-07T23:43:01.436104+00:00",
+        "status": "PENDING"
+    },
+    "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/": {
+        "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
+        "source": "TechCrunch AI",
+        "published_date": "2026-12-07T15:47:33+00:00",
+        "discovered_at": "2026-12-07T23:43:01.436106+00:00",
+        "status": "PENDING"
+    },
+    "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/": {
+        "title": "Tesla, SpaceX call off merger over disagreements on valuation",
+        "source": "TechCrunch AI",
+        "published_date": "2026-12-07T14:09:15+00:00",
+        "discovered_at": "2026-12-07T23:43:01.436109+00:00",
+        "status": "PENDING"
+    },
+    "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/": {
+        "title": "Cohere updates its open source transcription model, launches a nano version",
+        "source": "TechCrunch AI",
+        "published_date": "2026-12-07T14:00:00+00:00",
+        "discovered_at": "2026-12-07T23:43:01.436111+00:00",
+        "status": "PENDING"
+    },
+    "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/": {
+        "title": "QIZ Security raises $19M Series A, promising better encryption in a time of cyber anxiety",
+        "source": "TechCrunch AI",
+        "published_date": "2026-12-07T13:00:00+00:00",
+        "discovered_at": "2026-12-07T23:43:01.436116+00:00",
+        "status": "PENDING"
+    },
+    "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/": {
+        "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
+        "source": "MIT Tech Review AI",
+        "published_date": "2026-12-07T18:28:21+00:00",
+        "discovered_at": "2026-12-07T23:43:01.436121+00:00",
+        "status": "PENDING"
+    },
+    "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/": {
+        "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
+        "source": "MIT Tech Review AI",
+        "published_date": "2026-12-07T11:21:08+00:00",
+        "discovered_at": "2026-12-07T23:43:01.436123+00:00",
+        "status": "PENDING"
     }
 }
