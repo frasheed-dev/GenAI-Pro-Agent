@@ -37,6 +37,9 @@ logs/
 *.rar
 *.bak
 
+# Local project documentation and dev dashboard (never push to GitHub)
+.docs/
+
 # Exclude other unrelated projects from this repository
 GenAI-main/
 VibeVoice-main/
