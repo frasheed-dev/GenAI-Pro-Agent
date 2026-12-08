@@ -24251,7 +24251,12 @@
         "source": "TechCrunch AI",
         "published_date": "2026-12-07T20:00:00+00:00",
         "discovered_at": "2026-12-07T23:43:01.436104+00:00",
-        "status": "PENDING"
+        "status": "PUBLISHED",
+        "publish_history": {
+            "facebook": "2026-12-08T10:39:42.198739+00:00",
+            "linkedin": "2026-12-08T10:39:58.012317+00:00"
+        },
+        "updated_at": "2026-12-08T10:39:58.012335+00:00"
     },
     "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/": {
         "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
@@ -24286,7 +24291,12 @@
         "source": "MIT Tech Review AI",
         "published_date": "2026-12-07T18:28:21+00:00",
         "discovered_at": "2026-12-07T23:43:01.436121+00:00",
-        "status": "PENDING"
+        "status": "PUBLISHED",
+        "publish_history": {
+            "facebook": "2026-12-08T10:39:42.225687+00:00",
+            "linkedin": "2026-12-08T10:39:58.040427+00:00"
+        },
+        "updated_at": "2026-12-08T10:39:58.040442+00:00"
     },
     "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/": {
         "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
