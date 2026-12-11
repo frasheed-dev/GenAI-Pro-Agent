@@ -54,3 +54,6 @@ logs/
 # Exclude other unrelated projects from this repository
 GenAI-main/
 VibeVoice-main/
+
+# Rendered visual samples
+drafts/

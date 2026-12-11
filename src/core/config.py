@@ -56,6 +56,10 @@ class Settings(BaseSettings):
     autonomous_mode: bool = Field(default=False, alias="AUTONOMOUS_MODE")
     generate_video: bool = Field(default=False, alias="GENERATE_VIDEO")
 
+    # Visual engine: "legacy" (Pillow compositor) or "animated" (HTML/SVG -> Playwright -> FFmpeg)
+    visual_engine: Literal["legacy", "animated"] = Field(default="legacy", alias="VISUAL_ENGINE")
+    agentic_visuals: bool = Field(default=False, alias="AGENTIC_VISUALS")
+
     @field_validator("image_host", mode="before")
     @classmethod
     def _normalize_image_host(cls, value: str) -> str:

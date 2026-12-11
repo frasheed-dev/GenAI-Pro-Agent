@@ -21,6 +21,11 @@ WORKDIR /app
 COPY pyproject.toml uv.lock ./
 RUN uv sync --frozen --no-dev
 
+# Headless Chromium for the animated HTML/SVG visual engine (shared path readable by non-root user)
+ENV PLAYWRIGHT_BROWSERS_PATH=/ms-playwright
+RUN uv run --no-sync playwright install --with-deps chromium \
+    && rm -rf /var/lib/apt/lists/*
+
 # Copy application source & static brand assets
 COPY main.py reel_main.py ./
 COPY src/ ./src/

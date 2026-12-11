@@ -51,11 +51,22 @@ def main(selected_platforms=None, is_autonomous=AUTONOMOUS_MODE):
     metadata = generate_image_metadata(news_summary)
     
     if metadata and "image_prompt" in metadata and "headline" in metadata:
-        image_path = create_news_image(
-            image_prompt=metadata["image_prompt"], 
-            headline=metadata["headline"], 
-            output_path="drafts/news_image_universal.png"
-        )
+        if cfg.visual_engine == "animated":
+            from visuals import generate_visual_from_metadata
+
+            visual = generate_visual_from_metadata(
+                metadata, "drafts", stem="news_visual", use_agentic=cfg.agentic_visuals
+            )
+            print(f"[Visuals] Tier used: {visual.tier} | notes: {visual.notes}")
+            image_path = str(visual.png) if visual.png else None
+            if visual.mp4:
+                print(f"✅ Animated assets ready: {visual.gif} | {visual.mp4}")
+        else:
+            image_path = create_news_image(
+                image_prompt=metadata["image_prompt"],
+                headline=metadata["headline"],
+                output_path="drafts/news_image_universal.png"
+            )
         
         # Generate 3-slide Carousel Deck
         carousel_paths = create_carousel_deck(metadata, output_dir="drafts")
