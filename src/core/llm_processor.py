@@ -662,6 +662,118 @@ def draft_reel_script(curated_articles):
         print(f"Error drafting reel script: {e}")
         return None
 
+
+def _build_fallback_web_article(curated_articles: list[dict]) -> dict:
+    """Deterministic zero-API web brief builder used when cloud LLMs are unavailable."""
+    lead = curated_articles[0] if curated_articles else {
+        "title": "Generative AI Industry Update",
+        "summary": "Key developments across foundational models and enterprise AI infrastructure.",
+        "source": "GenAI Pro",
+        "link": "https://genai-pro.com",
+    }
+    title = lead.get("title", "Generative AI Industry Update")
+    summary = lead.get("summary", "").strip()
+    meta = build_dynamic_image_metadata(f"{title}: {summary}")
+
+    sents = [s.strip() for s in re.split(r"\.\s+|\.\n", summary) if len(s.strip()) > 12]
+    what_happened = summary if summary else f"{title} was announced by {lead.get('source', 'industry sources')}."
+    tech_body = (
+        " ".join(f"{s}." if not s.endswith(".") else s for s in sents[:3])
+        if sents
+        else f"Engineering teams should evaluate how {title} affects latency, throughput, and deployment cost."
+    )
+    why_body = (
+        "Enterprise AI adoption increasingly rewards architectures that pair measurable accuracy gains "
+        "with predictable inference budgets and clear operational guardrails."
+    )
+    takeaways = [f"{b}." if not b.endswith(".") else b for b in meta.get("carousel_bullets", [])[:3]]
+    if len(curated_articles) > 1:
+        takeaways.append(f"Related development: {curated_articles[1].get('title', '')}.")
+
+    return {
+        "title": title,
+        "dek": sents[0] + "." if sents and not sents[0].endswith(".") else (sents[0] if sents else title),
+        "category": meta.get("category", "MARKET INTELLIGENCE"),
+        "tags": ["GenAI", "AIEngineering", meta.get("category", "AI").title().replace(" ", "")],
+        "sections": [
+            {"heading": "What Happened", "body": what_happened},
+            {"heading": "Technical Breakdown", "body": tech_body},
+            {"heading": "Why It Matters for Engineering Teams", "body": why_body},
+        ],
+        "takeaways": takeaways,
+        "analyst_note": meta.get(
+            "discussion_question",
+            "Teams shipping production AI should benchmark this shift against current latency and cost baselines.",
+        ),
+    }
+
+
+def _sanitize_web_article(data: dict, allowed_links: list[str]) -> dict:
+    """Ensure every text field in a web article passes the URL allowlist and markdown cleanup."""
+    clean = lambda s: enforce_allowed_links(str(s).replace("**", "").strip(), allowed_links)  # noqa: E731
+    sections = []
+    for sec in data.get("sections", []):
+        if isinstance(sec, dict) and sec.get("heading") and sec.get("body"):
+            sections.append({"heading": clean(sec["heading"]), "body": clean(sec["body"])})
+    return {
+        "title": clean(data.get("title", "GenAI Pro Brief")),
+        "dek": clean(data.get("dek", "")),
+        "category": str(data.get("category", "MARKET INTELLIGENCE")).upper().strip(),
+        "tags": [clean(t).lstrip("#") for t in data.get("tags", []) if str(t).strip()][:5],
+        "sections": sections,
+        "takeaways": [clean(b) for b in data.get("takeaways", []) if str(b).strip()][:5],
+        "analyst_note": clean(data.get("analyst_note", "")),
+    }
+
+
+@traced("pipeline.draft_web_article")
+def draft_web_article(curated_articles: list[dict]) -> dict:
+    """Draft a longer-form, structured editorial brief for genai-pro.com readers."""
+    set_attrs(article_count=len(curated_articles or []))
+    if not curated_articles:
+        return _build_fallback_web_article([])
+
+    allowed_links = [a["link"] for a in curated_articles if a.get("link")]
+    prompt = (
+        "You are the lead technical editor for GenAI Pro (genai-pro.com). "
+        "Write a concise, high-signal engineering brief for readers who have 2-3 minutes to read a full web article.\n\n"
+        "TONE & STYLE:\n"
+        "- Direct, analytical, technically credible. Zero hype phrases ('game-changer', 'revolutionary', 'paradigm shift', 'buckle up').\n"
+        "- Only state facts, numbers, and product details grounded in the provided news items. Never invent benchmarks.\n"
+        "- No markdown asterisks (**bold**) or HTML tags inside JSON strings.\n\n"
+        "Return STRICTLY a valid JSON object matching this schema:\n"
+        "{\n"
+        '  "title": "6-14 word journalistic headline",\n'
+        '  "dek": "1-2 sentence executive subtitle summarizing the core shift",\n'
+        '  "category": "ONE OF: FOUNDATIONAL MODELS | AI AGENTS | AI HARDWARE | ENTERPRISE AI | RESEARCH & BENCHMARKS | MARKET INTELLIGENCE",\n'
+        '  "tags": ["3 to 5 concise topic tags without #"],\n'
+        '  "sections": [\n'
+        '    {"heading": "What Happened", "body": "2-4 crisp sentences explaining the news factually."},\n'
+        '    {"heading": "Technical Breakdown", "body": "2-4 sentences covering architecture, specs, limits, or trade-offs."},\n'
+        '    {"heading": "Why It Matters for Engineering Teams", "body": "2-3 sentences on practical impact for builders and tech leaders."}\n'
+        "  ],\n"
+        '  "takeaways": ["3 to 5 crisp, factual bullet takeaways"],\n'
+        '  "analyst_note": "1-2 sentence sharp practitioner perspective or forward-looking question."\n'
+        "}\n\n"
+    )
+    prompt += format_untrusted_block([
+        f"- {a['title']} ({a['source']}): {a['summary']} [Link: {a['link']}]" for a in curated_articles
+    ])
+
+    try:
+        response = generate_with_retry(prompt)
+        text = extract_text(response).strip().replace("```json", "").replace("```", "").strip()
+        match = re.search(r"\{.*\}", text, re.DOTALL)
+        if match:
+            text = match.group(0)
+        parsed = json.loads(text)
+        if isinstance(parsed, dict) and parsed.get("title") and parsed.get("sections"):
+            return _sanitize_web_article(parsed, allowed_links)
+    except Exception as e:
+        print(f"[Web Article] Falling back to deterministic brief builder: {e}")
+
+    return _sanitize_web_article(_build_fallback_web_article(curated_articles), allowed_links)
+
 if __name__ == "__main__":
     sample_articles = [
         {"title": "OpenAI releases GPT-5", "link": "http://openai.com", "source": "OpenAI Blog", "summary": "The new model is here and it is incredibly fast and smart.", "published_at": "2023-10-27"}

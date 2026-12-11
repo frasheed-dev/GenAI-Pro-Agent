@@ -15,10 +15,11 @@ from opentelemetry.trace import Status, StatusCode
 from core.config import AUTONOMOUS_MODE, get_settings
 from core.fetcher import fetch_latest_news
 from core.image_generator import create_carousel_deck, create_news_image
-from core.llm_processor import curate_articles, draft_social_post, generate_image_metadata
+from core.llm_processor import curate_articles, draft_social_post, draft_web_article, generate_image_metadata
 from core.state_manager import mark_as_published
 from core.telemetry import setup_tracing, shutdown_tracing, span
 from core.video_generator import compile_video, draft_video_script, generate_audio
+from core.web_feed import build_feed_entry, publish_to_web_feed
 from publishers.make_webhook import post_to_make
 
 
@@ -172,6 +173,18 @@ def _run_pipeline(selected_platforms=None, is_autonomous=AUTONOMOUS_MODE):
             print("\n---------------------\n")
             print(f"If you approve this, you can manually copy/paste it to {platform}!")
     
+    # --- Stage 6: Unified Web Hub Feed (genai-pro.com) ---
+    print("\n[Stage 6] Drafting longer-form web brief for genai-pro.com...")
+    web_article = draft_web_article(curated)
+    feed_entry = build_feed_entry(web_article, curated)
+    if is_autonomous:
+        feed_path = publish_to_web_feed(feed_entry)
+        print(f"✅ Published web brief '{feed_entry['slug']}' to {feed_path}")
+    else:
+        os.makedirs("drafts", exist_ok=True)
+        draft_feed_path = publish_to_web_feed(feed_entry, feed_path="drafts/published_feed_draft.json")
+        print(f"🛡️ Saved draft web brief '{feed_entry['slug']}' to {draft_feed_path}")
+
     print("\nTo allow me to post automatically next time, set AUTONOMOUS_MODE=True in your .env file.")
 
 if __name__ == "__main__":
