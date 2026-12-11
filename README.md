@@ -1,9 +1,10 @@
 # GenAI Pro: Autonomous Multi-Channel AI News & Intelligence Agent
 
+[![CI & Security](https://github.com/frasheed-dev/GenAI-Pro-Agent/actions/workflows/ci.yml/badge.svg)](https://github.com/frasheed-dev/GenAI-Pro-Agent/actions/workflows/ci.yml)
 [![Python 3.11+](https://img.shields.io/badge/python-3.11+-blue.svg)](https://www.python.org/downloads/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Automation: GitHub Actions](https://img.shields.io/badge/CI%2FCD-GitHub%20Actions-2088FF.svg?logo=github-actions&logoColor=white)](https://github.com/features/actions)
-[![Architecture: Zero--Cost](https://img.shields.io/badge/Architecture-Zero--Cost%20Serverless-00C7B7.svg)](#fault-tolerant-architecture)
+[![Architecture: Zero--Cost](https://img.shields.io/badge/Architecture-Zero--Cost%20Serverless-00C7B7.svg)](#key-engineering-innovations)
 
 An autonomous, production-grade Agentic AI system that continuously monitors primary Generative AI research feeds, curates high-signal developments, synthesizes editorial visual card assets, and orchestrates multi-platform publishing across LinkedIn, Facebook, and Instagram.
 
@@ -93,7 +94,7 @@ Generic paragraph summaries suffer from low read-through rates and high algorith
 * **Footer:** Clean source attribution and targeted hashtags.
 
 ### 3. Regex AI Preamble Sanitizer
-LLMs frequently prepend conversational conversational artifacts (e.g., *"Here's a draft of the post:"*, *"Key developments in AI infrastructure:"*, *"Certainly! Below is the summary:"*). The built-in `clean_llm_post_text()` engine runs multi-pass regex normalization to strip conversational preambles, markdown backtick fences, and quote wrappers before dispatching to social APIs.
+LLMs frequently prepend conversational artifacts (e.g., *"Here's a draft of the post:"*, *"Key developments in AI infrastructure:"*, *"Certainly! Below is the summary:"*). The built-in `clean_llm_post_text()` engine runs multi-pass regex normalization to strip conversational preambles, markdown backtick fences, and quote wrappers before dispatching to social APIs.
 
 ### 4. Hybrid Generative & Programmatic Visual Engine
 Raw text-to-image models struggle with precise typography, spelling, and consistent brand geometry. GenAI Pro decouples visual composition:
@@ -115,7 +116,10 @@ Platforms require divergent upload specifications:
 
 ```text
 ├── .github/workflows/
-│   └── agent_cron.yml          # GitHub Actions 10-hour autonomous cron schedule
+│   ├── agent_cron.yml          # GitHub Actions autonomous cron schedule
+│   └── ci.yml                  # CI & Gitleaks secret scanning
+├── assets/
+│   └── fonts/                  # Brand typography (Roboto-Black, Font Awesome)
 ├── data/
 │   └── articles_state.json     # Persistent state tracking (deduplication database)
 ├── drafts/                     # Local post drafts and generated visual assets
@@ -241,9 +245,10 @@ To deploy:
 
 ## Roadmap & Upcoming Enhancements
 
-- [ ] **Path A: Outbound AI Thought-Leadership Engagement Assistant:** Autonomous monitoring of posts from the top 100 voices in AI on LinkedIn. An agent evaluates new discussions and drafts 1-line analyst-grade commentary for high-visibility engagement.
-- [ ] **Short-Form Video & Reels Engine:** Programmatic vertical video synthesis (9:16) using MoviePy, FFmpeg, dynamic subtitle timing (ASS), and zero-cost Edge-TTS voice synthesis.
-- [ ] **B2B Newsletter Syndication:** Automatic weekly roundup generation dispatched directly to Beehiiv / Substack API endpoints.
+- [ ] **Modern Python & Container Stack:** `uv` + `pyproject.toml`, `ruff`, `google-genai` SDK, `pydantic-settings`, unit/integration `pytest` CI, and production `Dockerfile`.
+- [ ] **Animated Editorial Visual Engine:** Pluggable HTML/SVG + Playwright + FFmpeg pipeline generating crisp static PNGs, looping GIFs, and H.264 MP4 Reels at €0/month.
+- [ ] **Evals, Observability & GCP Cloud Run:** Golden eval suite with LLM-as-a-Judge grounding, RSS prompt-injection defense, OpenTelemetry tracing, and Cloud Run Job deployment.
+- [ ] **Unified `genai-pro.com` Media Hub & Growth:** Single pipeline feeding both social channels and [genai-pro.com](https://genai-pro.com), Beehiiv B2B newsletter syndication, and outbound engagement assistant.
 
 ---
 

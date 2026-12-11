@@ -1,10 +1,18 @@
 # Environment Variables
 .env
+.env.*
+!.env.template
 
-# Python caching
+# Python caching & test/lint artifacts
 __pycache__/
 *.py[cod]
 *$py.class
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
 
 # IDE and OS files
 .vscode/
@@ -17,8 +25,11 @@ venv/
 env/
 .venv/
 
-# Drafts and temporary image generation files
+# Drafts, experiments, and temporary media/generation files
 drafts/
+scratch/
+_experiments/
+*.srt
 branding/badge_concept*.png
 branding/banner_concept*.png
 branding/concept*.png
