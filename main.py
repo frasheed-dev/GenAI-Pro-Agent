@@ -68,9 +68,10 @@ def main(selected_platforms=None, is_autonomous=AUTONOMOUS_MODE):
                 output_path="drafts/news_image_universal.png"
             )
         
-        # Generate 3-slide Carousel Deck
-        carousel_paths = create_carousel_deck(metadata, output_dir="drafts")
-        print(f"✅ Generated Carousel Deck: {len(carousel_paths)} slides ready in drafts/")
+        # Legacy 3-slide carousel uses AI background generators; skipped in animated mode (€0, no image-gen APIs)
+        if cfg.visual_engine != "animated":
+            carousel_paths = create_carousel_deck(metadata, output_dir="drafts")
+            print(f"✅ Generated Carousel Deck: {len(carousel_paths)} slides ready in drafts/")
         
         if image_path:
             image_path = os.path.abspath(image_path)
