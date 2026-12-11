@@ -6,6 +6,7 @@ import requests
 from PIL import Image
 
 from core.config import get_settings
+from core.telemetry import set_attrs, traced
 
 # ─── Image Hosting Config ─────────────────────────────────────────────────────
 # IMAGE_HOST options (set in .env or GitHub Secrets):
@@ -197,6 +198,7 @@ def _get_public_image_url(image_path: str) -> str:
         return _upload_to_catbox(jpeg_buffer)
 
 
+@traced("pipeline.publish")
 def post_to_make(platform: str, text: str, image_path: str = None) -> bool:
     """
     Sends the post data (and image file) to a Make.com Webhook.
@@ -210,6 +212,7 @@ def post_to_make(platform: str, text: str, image_path: str = None) -> bool:
       - Binary image file is attached as multipart/form-data
     """
     webhook_url = get_settings().make_webhook_url
+    set_attrs(platform=platform.lower(), text_chars=len(text), has_media=bool(image_path))
 
     if not webhook_url:
         print("❌ Error: MAKE_WEBHOOK_URL is not defined in .env")

@@ -4,6 +4,7 @@ from __future__ import annotations
 
 from pathlib import Path
 
+from core.telemetry import set_attrs, traced
 from visuals.models import VisualPayload, VisualResult, payload_from_metadata
 from visuals.renderer import ALL_FORMATS, RenderError, render_html
 from visuals.templates import STATIC_PROGRESS, render_template_html
@@ -17,9 +18,11 @@ def _render(html_doc: str, out_dir: Path, stem: str, formats: tuple[str, ...]) -
 
 
 def _result(tier: str, files: dict[str, Path], notes: list[str]) -> VisualResult:
+    set_attrs(visual_tier=tier, fallback_notes=len(notes), has_mp4="mp4" in files)
     return VisualResult(tier=tier, png=files.get("png"), gif=files.get("gif"), mp4=files.get("mp4"), notes=notes)
 
 
+@traced("pipeline.visual")
 def generate_visual(
     payload: VisualPayload,
     out_dir: str | Path = "drafts",

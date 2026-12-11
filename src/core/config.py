@@ -60,6 +60,13 @@ class Settings(BaseSettings):
     visual_engine: Literal["legacy", "animated"] = Field(default="legacy", alias="VISUAL_ENGINE")
     agentic_visuals: bool = Field(default=False, alias="AGENTIC_VISUALS")
 
+    # Observability (OpenTelemetry) and state storage
+    otel_exporter: Literal["none", "console", "otlp", "gcp"] = Field(default="none", alias="OTEL_EXPORTER")
+    otel_service_name: str = Field(default="genai-pro-agent", alias="OTEL_SERVICE_NAME")
+    state_backend: Literal["local", "gcs"] = Field(default="local", alias="STATE_BACKEND")
+    state_gcs_bucket: str | None = Field(default=None, alias="STATE_GCS_BUCKET")
+    state_gcs_object: str = Field(default="articles_state.json", alias="STATE_GCS_OBJECT")
+
     @field_validator("image_host", mode="before")
     @classmethod
     def _normalize_image_host(cls, value: str) -> str:
@@ -69,6 +76,8 @@ class Settings(BaseSettings):
 
     def validate_for_runtime(self, is_autonomous: bool | None = None, platforms: list[str] | None = None) -> None:
         """Fail-fast validation before executing a live publishing run."""
+        if self.state_backend == "gcs" and not self.state_gcs_bucket:
+            raise ValueError("STATE_GCS_BUCKET must be configured when STATE_BACKEND=gcs.")
         autonomous = self.autonomous_mode if is_autonomous is None else is_autonomous
         if autonomous and not self.make_webhook_url:
             raise ValueError("MAKE_WEBHOOK_URL must be configured when running in autonomous mode.")

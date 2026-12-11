@@ -10,16 +10,41 @@ sys.path.append(os.path.join(os.path.dirname(__file__), 'src'))
 import argparse
 import time
 
+from opentelemetry.trace import Status, StatusCode
+
 from core.config import AUTONOMOUS_MODE, get_settings
 from core.fetcher import fetch_latest_news
 from core.image_generator import create_carousel_deck, create_news_image
 from core.llm_processor import curate_articles, draft_social_post, generate_image_metadata
 from core.state_manager import mark_as_published
+from core.telemetry import setup_tracing, shutdown_tracing, span
 from core.video_generator import compile_video, draft_video_script, generate_audio
 from publishers.make_webhook import post_to_make
 
 
 def main(selected_platforms=None, is_autonomous=AUTONOMOUS_MODE):
+    """Run the pipeline inside a root OpenTelemetry span (exporter chosen via OTEL_EXPORTER)."""
+    cfg = get_settings()
+    setup_tracing(cfg.otel_exporter, cfg.otel_service_name)
+    try:
+        with span(
+            "pipeline.run",
+            autonomous=bool(is_autonomous),
+            platforms=",".join(selected_platforms or ["Facebook", "LinkedIn"]),
+            visual_engine=cfg.visual_engine,
+        ) as root:
+            try:
+                _run_pipeline(selected_platforms, is_autonomous)
+            except SystemExit as exc:
+                root.set_attribute("exit_code", int(exc.code or 0))
+                if exc.code:
+                    root.set_status(Status(StatusCode.ERROR, f"pipeline aborted (exit {exc.code})"))
+                raise
+    finally:
+        shutdown_tracing()
+
+
+def _run_pipeline(selected_platforms=None, is_autonomous=AUTONOMOUS_MODE):
     print("=== Starting GenAI News Agent ===")
     cfg = get_settings()
     platforms = selected_platforms if selected_platforms else ["Facebook", "LinkedIn"]

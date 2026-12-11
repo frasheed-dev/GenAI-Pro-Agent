@@ -17,9 +17,9 @@ COPY --from=ghcr.io/astral-sh/uv:latest /uv /uvx /usr/local/bin/
 
 WORKDIR /app
 
-# Install locked Python dependencies first for layer caching
+# Install locked Python dependencies (+ GCP extras for Cloud Run Storage & Cloud Trace)
 COPY pyproject.toml uv.lock ./
-RUN uv sync --frozen --no-dev
+RUN uv sync --frozen --no-dev --extra gcp
 
 # Headless Chromium for the animated HTML/SVG visual engine (shared path readable by non-root user)
 ENV PLAYWRIGHT_BROWSERS_PATH=/ms-playwright

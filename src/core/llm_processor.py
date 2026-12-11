@@ -6,6 +6,7 @@ from google import genai
 
 from core.config import get_settings
 from core.security import enforce_allowed_links, format_untrusted_block
+from core.telemetry import set_attrs, span, traced
 
 _gemini_client: genai.Client | None = None
 
@@ -88,16 +89,26 @@ def is_unretryable_gemini_error(err_msg: str) -> bool:
 
 def generate_with_retry(prompt, max_retries=5, delay=15):
     """Wraps the Gemini API call with exponential backoff retry logic and fast-fail auth/quota fallback handling."""
+    with span("llm.generate", **{"llm.prompt_chars": len(prompt), "llm.max_retries": max_retries}) as sp:
+        return _generate_with_retry(prompt, max_retries, delay, sp)
+
+
+def _generate_with_retry(prompt, max_retries, delay, sp):
     for attempt in range(max_retries):
         try:
-            return _call_gemini(prompt)
+            result = _call_gemini(prompt)
+            sp.set_attribute("llm.tier", "gemini")
+            sp.set_attribute("llm.attempts", attempt + 1)
+            return result
         except Exception as e:
             err_msg = str(e)
             if is_unretryable_gemini_error(err_msg):
                 print(f"⚠️ [LLM] Gemini Auth/Quota Error: {err_msg[:120]}...")
                 print("[LLM] Skipping retries and switching to Hugging Face Free Inference API fallback...")
+                sp.set_attribute("llm.fallback_reason", "auth_or_quota")
                 hf_res = generate_with_hf_fallback(prompt)
                 if hf_res:
+                    sp.set_attribute("llm.tier", "huggingface")
                     return hf_res
                 raise e
 
@@ -106,11 +117,14 @@ def generate_with_retry(prompt, max_retries=5, delay=15):
                 time.sleep(delay)
                 delay *= 2  # Exponential backoff
             else:
+                sp.set_attribute("llm.fallback_reason", "retries_exhausted")
                 hf_res = generate_with_hf_fallback(prompt)
                 if hf_res:
+                    sp.set_attribute("llm.tier", "huggingface")
                     return hf_res
                 raise e
 
+@traced("pipeline.curate")
 def curate_articles(articles):
     """
     Takes a list of fetched articles and asks the LLM to identify the 2 most
@@ -245,10 +259,12 @@ def clean_llm_post_text(text: str) -> str:
 
     return text
 
+@traced("pipeline.draft_post")
 def draft_social_post(platform, curated_articles):
     """
     Drafts a social media post based on the curated articles, tailored for the given platform.
     """
+    set_attrs(platform=platform, article_count=len(curated_articles or []))
     if not curated_articles:
         return "No significant GenAI news to post today."
 
@@ -514,6 +530,7 @@ def build_dynamic_image_metadata(post_content: str) -> dict:
         "discussion_question": question
     }
 
+@traced("pipeline.image_metadata")
 def generate_image_metadata(post_content):
     """
     Takes the drafted social post and asks Gemini to generate metadata for a 3-slide Carousel Deck.

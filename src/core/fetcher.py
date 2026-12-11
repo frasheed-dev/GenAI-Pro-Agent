@@ -6,8 +6,10 @@ import feedparser
 from core.config import RSS_FEEDS
 from core.security import sanitize_articles
 from core.state_manager import add_articles, load_state
+from core.telemetry import set_attrs, traced
 
 
+@traced("pipeline.fetch")
 def fetch_latest_news(hours_ago=72):
     """
     Fetches news from configured RSS feeds published within the last `hours_ago` hours.
@@ -59,6 +61,12 @@ def fetch_latest_news(hours_ago=72):
 
     # Sort pending articles by date descending
     pending_articles.sort(key=lambda x: x['published_date'], reverse=True)
+    set_attrs(
+        feeds=len(RSS_FEEDS),
+        quarantined_count=len(quarantined),
+        new_articles=new_count,
+        pending_articles=len(pending_articles),
+    )
     return pending_articles
 
 if __name__ == "__main__":
