@@ -5,6 +5,7 @@ import time
 from google import genai
 
 from core.config import get_settings
+from core.security import enforce_allowed_links, format_untrusted_block
 
 _gemini_client: genai.Client | None = None
 
@@ -124,11 +125,13 @@ def curate_articles(articles):
         "Generative AI, Large Language Models, or major AI product releases.\n\n"
         "Return the result ONLY as a SINGLE valid JSON list containing the integer indices of the selected articles.\n"
         "Do not include any other text. For example: [0, 3]\n\n"
-        "Articles:\n"
     )
-    
-    for i, article in enumerate(articles):
-        prompt += f"[{i}] Source: {article['source']} | Title: {article['title']} | Summary: {article['summary']}\n"
+
+    lines = [
+        f"[{i}] Source: {a['source']} | Title: {a['title']} | Summary: {a['summary']}"
+        for i, a in enumerate(articles)
+    ]
+    prompt += format_untrusted_block(lines)
         
     print("Asking Gemini to curate the articles...")
     try:
@@ -349,9 +352,9 @@ def draft_social_post(platform, curated_articles):
             "- Add 3-5 hyper-relevant, niche hashtags below the sources (avoid generic tags like #AI).\n"
         )
     prompt += "\nNews Developments:\n"
-
-    for article in curated_articles:
-        prompt += f"- {article['title']} ({article['source']}): {article['summary']} [Link: {article['link']}]\n"
+    prompt += format_untrusted_block([
+        f"- {a['title']} ({a['source']}): {a['summary']} [Link: {a['link']}]" for a in curated_articles
+    ])
 
     print(f"Asking Gemini to draft the {platform.capitalize()} post...")
     try:
@@ -360,6 +363,9 @@ def draft_social_post(platform, curated_articles):
         
         # Clean conversational intro, bot chatter, and residual markdown asterisks
         text = clean_llm_post_text(text)
+
+        # Defense layer 3: drop any URL the model emitted that is not a curated source link
+        text = enforce_allowed_links(text, [a["link"] for a in curated_articles])
         
         # Append the automated agent disclaimer to all platforms except X (due to char limits)
         if not is_x:
@@ -530,7 +536,7 @@ def generate_image_metadata(post_content):
         "CRITICAL NEGATIVE RULE: Do NOT include any words, text, letters, titles, or typography in the image_prompt or generated artwork. The artwork MUST be purely visual objects and sceneries with zero text.\n\n"
         "4. 'carousel_bullets': An array of EXACTLY 3 short, factual takeaway bullet points summarizing key details for Slide 2 (10-18 words per bullet).\n\n"
         "5. 'discussion_question': A single thought-provoking, analytical question for Slide 3 inviting executive discussion (e.g., 'How will this roadmap shift impact your team's Q3 deployment plans?').\n\n"
-        f"Post Content:\n{post_content}\n\n"
+        f"Post Content:\n{format_untrusted_block([post_content])}\n"
         "Return the result strictly as a valid JSON object like this:\n"
         "{\n"
         '  "headline": "...",\n'
@@ -605,8 +611,7 @@ def draft_reel_script(curated_articles):
         "News Developments:\n"
     )
 
-    for article in curated_articles:
-        prompt += f"- {article['title']} ({article['source']}): {article['summary']}\n"
+    prompt += format_untrusted_block([f"- {a['title']} ({a['source']}): {a['summary']}" for a in curated_articles])
 
     prompt += (
         "\nReturn the result STRICTLY as a valid JSON object following this exact schema:\n"

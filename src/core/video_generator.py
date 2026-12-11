@@ -4,6 +4,7 @@ import subprocess
 
 from core.kinetic_captions import generate_kinetic_captions
 from core.llm_processor import extract_text, generate_with_retry
+from core.security import format_untrusted_block
 
 # The two voices approved by the user
 VOICES = [
@@ -30,8 +31,7 @@ def draft_video_script(curated_articles):
         "- End with a question to drive comments.\n\n"
         "News:\n"
     )
-    for article in curated_articles:
-        prompt += f"- {article['title']}: {article['summary']}\n"
+    prompt += format_untrusted_block([f"- {a['title']}: {a['summary']}" for a in curated_articles])
         
     try:
         response = generate_with_retry(prompt)

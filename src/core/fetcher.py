@@ -4,6 +4,7 @@ from datetime import UTC, datetime, timedelta
 import feedparser
 
 from core.config import RSS_FEEDS
+from core.security import sanitize_articles
 from core.state_manager import add_articles, load_state
 
 
@@ -39,6 +40,11 @@ def fetch_latest_news(hours_ago=72):
                     })
         except Exception as e:
             print(f"Error fetching from {source_name}: {e}")
+
+    # Defense layer 1: sanitize untrusted RSS text and quarantine injection attempts / unsafe links
+    recent_articles, quarantined = sanitize_articles(recent_articles)
+    for q in quarantined:
+        print(f"🛡️ Quarantined article '{q['title']}' ({q['link']}) — findings: {q['findings']}")
 
     # Add all found articles to the State Manager (duplicates are automatically ignored)
     new_count = add_articles(recent_articles)
