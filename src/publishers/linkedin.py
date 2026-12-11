@@ -1,5 +1,7 @@
 import requests
+
 from core.config import LINKEDIN_ACCESS_TOKEN, LINKEDIN_ORG_ID
+
 
 def get_linkedin_user_urn():
     """

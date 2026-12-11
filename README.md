@@ -133,12 +133,12 @@ Platforms require divergent upload specifications:
 │   └── publishers/
 │       └── make_webhook.py     # Multi-payload dispatch bridge (multipart vs JSON)
 ├── tests/
-│   ├── test_clean_post_text.py      # Validation suite for preamble stripper (8/8 test cases)
-│   ├── test_dynamic_metadata.py     # Dynamic story-specific metadata extraction suite
-│   ├── test_prepayment_fallback.py  # Zero-credit 3-tier fallback validation suite
-│   └── test_carousel_generator.py   # Multi-slide visual deck testing
+│   ├── unit/                   # Fast, offline mocked pytest suite (CI-verified)
+│   └── integration/            # Live API, visual deck, and webhook retrain scripts
+├── Dockerfile                  # Production container (Python 3.12 + uv + ffmpeg)
 ├── main.py                     # Primary orchestration CLI
-├── requirements.txt            # Python dependencies
+├── pyproject.toml              # uv dependencies, pytest, and ruff configuration
+├── uv.lock                     # Reproducible locked dependency graph
 ├── .env.template               # Environment variable configuration template
 └── LICENSE                     # MIT License
 ```
@@ -158,16 +158,9 @@ git clone https://github.com/frasheed-dev/GenAI-Pro-Agent.git
 cd GenAI-Pro-Agent
 ```
 
-### 2. Set Up Virtual Environment
+### 2. Install Dependencies with `uv`
 ```bash
-python -m venv venv
-# Windows:
-.\venv\Scripts\activate
-# Linux/macOS:
-source venv/bin/activate
-
-pip install --upgrade pip
-pip install -r requirements.txt
+uv sync --dev
 ```
 
 ### 3. Configure Environment Variables
@@ -200,29 +193,23 @@ IMGBB_API_KEY="your_imgbb_api_key"
 ### Local Execution (Draft Mode)
 Run the agent locally. Text and rendered cards are saved to `drafts/`:
 ```bash
-python main.py
+uv run python main.py
 ```
 
 ### Targeted Platform Testing
 ```bash
 # Generate drafts for LinkedIn only:
-python main.py --platform linkedin --draft true
+uv run python main.py --platform linkedin --draft true
 
 # Force a LIVE publish to all configured channels:
-python main.py --draft false
+uv run python main.py --draft false
 ```
 
-### Running Validation Suites
-Validate fallbacks and text sanitization offline:
+### Running Validation Suites & Linter
+Validate fallbacks, config, webhook routing, and text sanitization offline:
 ```bash
-# Verify bot preamble stripping:
-python tests/test_clean_post_text.py
-
-# Verify zero-credit fallback engine:
-python tests/test_prepayment_fallback.py
-
-# Verify dynamic metadata extraction:
-python tests/test_dynamic_metadata.py
+uv run ruff check src main.py tests/unit
+uv run pytest tests/unit/ -v
 ```
 
 ---

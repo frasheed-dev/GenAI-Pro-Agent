@@ -1,22 +1,15 @@
-import os
-from dotenv import load_dotenv
+"""Typed application configuration powered by pydantic-settings."""
 
-# Load environment variables from .env file
-load_dotenv()
+from __future__ import annotations
 
-# API Keys
-GEMINI_API_KEY = os.getenv("GEMINI_API_KEY")
-LINKEDIN_ACCESS_TOKEN = os.getenv("LINKEDIN_ACCESS_TOKEN")
-LINKEDIN_ORG_ID = os.getenv("LINKEDIN_ORG_ID")  # Optional: For posting to a company page
+from functools import lru_cache
+from typing import Literal
 
-FACEBOOK_PAGE_ID = os.getenv("FACEBOOK_PAGE_ID")
-FACEBOOK_PAGE_ACCESS_TOKEN = os.getenv("FACEBOOK_PAGE_ACCESS_TOKEN")
-
-# Application Modes
-AUTONOMOUS_MODE = os.getenv("AUTONOMOUS_MODE", "False").lower() in ("true", "1", "yes")
+from pydantic import Field, field_validator
+from pydantic_settings import BaseSettings, SettingsConfigDict
 
 # Target RSS Feeds
-RSS_FEEDS = {
+RSS_FEEDS: dict[str, str] = {
     "OpenAI": "https://openai.com/news/rss.xml",
     "Anthropic": "https://www.anthropic.com/feed.xml",
     "Google AI": "https://blog.research.google/feeds/posts/default?alt=rss",
@@ -25,5 +18,75 @@ RSS_FEEDS = {
     "The Verge AI": "https://www.theverge.com/rss/artificial-intelligence/index.xml",
     "Wired AI": "https://www.wired.com/feed/category/ai/latest/rss",
     "AI News": "https://www.artificialintelligence-news.com/feed/",
-    "MIT Tech Review AI": "https://www.technologyreview.com/topic/artificial-intelligence/feed/"
+    "MIT Tech Review AI": "https://www.technologyreview.com/topic/artificial-intelligence/feed/",
 }
+
+
+class Settings(BaseSettings):
+    """Typed, validated settings loaded from environment variables and `.env`."""
+
+    model_config = SettingsConfigDict(
+        env_file=".env",
+        env_file_encoding="utf-8",
+        extra="ignore",
+        case_sensitive=False,
+    )
+
+    # LLM & Media API Keys
+    gemini_api_key: str | None = Field(default=None, alias="GEMINI_API_KEY")
+    gemini_model: str = Field(default="gemini-3.1-flash-lite", alias="GEMINI_MODEL")
+    gemini_image_model: str = Field(default="gemini-2.5-flash-image", alias="GEMINI_IMAGE_MODEL")
+    hf_token: str | None = Field(default=None, alias="HF_TOKEN")
+    together_api_key: str | None = Field(default=None, alias="TOGETHER_API_KEY")
+    pollinations_api_key: str | None = Field(default=None, alias="POLLINATIONS_API_KEY")
+
+    # Publishing & Image Hosting
+    make_webhook_url: str | None = Field(default=None, alias="MAKE_WEBHOOK_URL")
+    image_host: Literal["imgbb", "dropbox", "catbox"] = Field(default="imgbb", alias="IMAGE_HOST")
+    imgbb_api_key: str | None = Field(default=None, alias="IMGBB_API_KEY")
+    dropbox_access_token: str | None = Field(default=None, alias="DROPBOX_ACCESS_TOKEN")
+
+    # Legacy Direct Platform Tokens (optional)
+    linkedin_access_token: str | None = Field(default=None, alias="LINKEDIN_ACCESS_TOKEN")
+    linkedin_org_id: str | None = Field(default=None, alias="LINKEDIN_ORG_ID")
+    facebook_page_id: str | None = Field(default=None, alias="FACEBOOK_PAGE_ID")
+    facebook_page_access_token: str | None = Field(default=None, alias="FACEBOOK_PAGE_ACCESS_TOKEN")
+
+    # Application Modes
+    autonomous_mode: bool = Field(default=False, alias="AUTONOMOUS_MODE")
+    generate_video: bool = Field(default=False, alias="GENERATE_VIDEO")
+
+    @field_validator("image_host", mode="before")
+    @classmethod
+    def _normalize_image_host(cls, value: str) -> str:
+        if isinstance(value, str):
+            return value.strip().lower()
+        return value
+
+    def validate_for_runtime(self, is_autonomous: bool | None = None, platforms: list[str] | None = None) -> None:
+        """Fail-fast validation before executing a live publishing run."""
+        autonomous = self.autonomous_mode if is_autonomous is None else is_autonomous
+        if autonomous and not self.make_webhook_url:
+            raise ValueError("MAKE_WEBHOOK_URL must be configured when running in autonomous mode.")
+        if autonomous and platforms and any(p.lower() == "instagram" for p in platforms):
+            if self.image_host == "imgbb" and not self.imgbb_api_key:
+                raise ValueError("IMGBB_API_KEY must be configured when IMAGE_HOST=imgbb for Instagram publishing.")
+            if self.image_host == "dropbox" and not self.dropbox_access_token:
+                raise ValueError("DROPBOX_ACCESS_TOKEN must be configured when IMAGE_HOST=dropbox.")
+
+
+@lru_cache(maxsize=1)
+def get_settings() -> Settings:
+    """Return cached application settings instance."""
+    return Settings()
+
+
+settings = get_settings()
+
+# Backward-compatible module-level aliases
+GEMINI_API_KEY = settings.gemini_api_key
+LINKEDIN_ACCESS_TOKEN = settings.linkedin_access_token
+LINKEDIN_ORG_ID = settings.linkedin_org_id
+FACEBOOK_PAGE_ID = settings.facebook_page_id
+FACEBOOK_PAGE_ACCESS_TOKEN = settings.facebook_page_access_token
+AUTONOMOUS_MODE = settings.autonomous_mode

@@ -1,5 +1,3 @@
-import json
-from typing import List, Dict, Tuple
 
 # Animation presets
 PRESETS = {
@@ -88,7 +86,8 @@ def generate_kinetic_captions(json_data: dict, output_path: str, style: str = 'k
     chunk_size = 3
     for i in range(0, len(all_words), chunk_size):
         chunk = all_words[i:i+chunk_size]
-        if not chunk: continue
+        if not chunk:
+            continue
         
         # Create one Dialogue line per active word in the chunk
         for j, active_word_data in enumerate(chunk):

@@ -1,6 +1,6 @@
-import os
 import json
-from datetime import datetime, timezone
+import os
+from datetime import UTC, datetime
 
 STATE_FILE = "data/articles_state.json"
 
@@ -8,7 +8,7 @@ def load_state():
     """Load the article state database from disk."""
     if not os.path.exists(STATE_FILE):
         return {}
-    with open(STATE_FILE, "r", encoding="utf-8") as f:
+    with open(STATE_FILE, encoding="utf-8") as f:
         try:
             return json.load(f)
         except json.JSONDecodeError:
@@ -40,7 +40,7 @@ def add_articles(articles):
                 "title": article["title"],
                 "source": article["source"],
                 "published_date": pub_date,
-                "discovered_at": datetime.now(timezone.utc).isoformat(),
+                "discovered_at": datetime.now(UTC).isoformat(),
                 "status": "PENDING"
             }
             added_count += 1
@@ -66,7 +66,7 @@ def update_status(link, status):
     state = load_state()
     if link in state:
         state[link]["status"] = status
-        state[link]["updated_at"] = datetime.now(timezone.utc).isoformat()
+        state[link]["updated_at"] = datetime.now(UTC).isoformat()
         save_state(state)
         return True
     return False
@@ -80,8 +80,8 @@ def mark_as_published(link, platform):
         state[link]["status"] = "PUBLISHED"
         if "publish_history" not in state[link]:
             state[link]["publish_history"] = {}
-        state[link]["publish_history"][platform] = datetime.now(timezone.utc).isoformat()
-        state[link]["updated_at"] = datetime.now(timezone.utc).isoformat()
+        state[link]["publish_history"][platform] = datetime.now(UTC).isoformat()
+        state[link]["updated_at"] = datetime.now(UTC).isoformat()
         save_state(state)
         return True
     return False

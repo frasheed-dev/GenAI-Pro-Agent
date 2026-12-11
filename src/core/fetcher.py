@@ -1,8 +1,11 @@
-import feedparser
-from datetime import datetime, timezone, timedelta
 import time
+from datetime import UTC, datetime, timedelta
+
+import feedparser
+
 from core.config import RSS_FEEDS
 from core.state_manager import add_articles, load_state
+
 
 def fetch_latest_news(hours_ago=72):
     """
@@ -10,7 +13,7 @@ def fetch_latest_news(hours_ago=72):
     By default we look back 72 hours to ensure we catch recent news.
     """
     recent_articles = []
-    cutoff_time = datetime.now(timezone.utc) - timedelta(hours=hours_ago)
+    cutoff_time = datetime.now(UTC) - timedelta(hours=hours_ago)
 
     for source_name, url in RSS_FEEDS.items():
         print(f"Fetching from {source_name} ({url})...")
@@ -19,9 +22,9 @@ def fetch_latest_news(hours_ago=72):
             for entry in feed.entries:
                 # Parse published date
                 if hasattr(entry, 'published_parsed') and entry.published_parsed:
-                    published_date = datetime.fromtimestamp(time.mktime(entry.published_parsed), timezone.utc)
+                    published_date = datetime.fromtimestamp(time.mktime(entry.published_parsed), UTC)
                 elif hasattr(entry, 'updated_parsed') and entry.updated_parsed:
-                    published_date = datetime.fromtimestamp(time.mktime(entry.updated_parsed), timezone.utc)
+                    published_date = datetime.fromtimestamp(time.mktime(entry.updated_parsed), UTC)
                 else:
                     print(f"Skipping article '{entry.title}' due to missing date.")
                     continue

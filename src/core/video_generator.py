@@ -1,10 +1,9 @@
 import os
 import random
-import asyncio
 import subprocess
-import edge_tts
-from edge_tts import SubMaker
-from core.llm_processor import model, extract_text
+
+from core.kinetic_captions import generate_kinetic_captions
+from core.llm_processor import extract_text, generate_with_retry
 
 # The two voices approved by the user
 VOICES = [
@@ -35,7 +34,7 @@ def draft_video_script(curated_articles):
         prompt += f"- {article['title']}: {article['summary']}\n"
         
     try:
-        response = model.generate_content(prompt)
+        response = generate_with_retry(prompt)
         text = extract_text(response).strip()
         # Clean any accidental markdown just in case
         return text.replace("**", "").replace("*", "")
@@ -43,15 +42,10 @@ def draft_video_script(curated_articles):
         print(f"Error generating video script: {e}")
         return None
 
-import json
-import subprocess
-import os
-import random
-from core.kinetic_captions import generate_kinetic_captions
 
 def parse_vtt_to_whisper_json(vtt_path):
     """Interpolate sentence-level VTT into word-level timings."""
-    with open(vtt_path, 'r', encoding='utf-8') as f:
+    with open(vtt_path, encoding='utf-8') as f:
         content = f.read()
 
     blocks = content.strip().split('\n\n')
@@ -76,8 +70,9 @@ def parse_vtt_to_whisper_json(vtt_path):
 
     for block in blocks:
         lines = block.split('\n')
-        time_line = next((l for l in lines if '-->' in l), None)
-        if not time_line: continue
+        time_line = next((line for line in lines if '-->' in line), None)
+        if not time_line:
+            continue
         
         text_line = ' '.join(lines[lines.index(time_line)+1:])
         start_str, end_str = time_line.split('-->')
@@ -88,7 +83,8 @@ def parse_vtt_to_whisper_json(vtt_path):
         end_sec = max(0.1, time_to_sec(end_str) + offset)
         
         words = text_line.split()
-        if not words: continue
+        if not words:
+            continue
         
         duration = end_sec - start_sec
         time_per_word = duration / len(words)
@@ -184,7 +180,7 @@ def compile_video(image_path, audio_path, subs_path, output_path="drafts/final_v
     ]
     
     try:
-        result = subprocess.run(command, stdout=subprocess.PIPE, stderr=subprocess.PIPE)
+        result = subprocess.run(command, capture_output=True)
         if result.returncode == 0:
             print(f"[Video Engine] ✅ Video compiled successfully: {out_abs}")
             return out_abs

@@ -1,6 +1,9 @@
 import os
+
 import requests
+
 from core.config import FACEBOOK_PAGE_ACCESS_TOKEN, FACEBOOK_PAGE_ID
+
 
 def post_to_facebook(text_content, image_path=None):
     """

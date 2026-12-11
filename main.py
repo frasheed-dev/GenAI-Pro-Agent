@@ -7,18 +7,23 @@ if sys.stdout.encoding.lower() != 'utf-8':
 # Add src to python path to make importing clean
 sys.path.append(os.path.join(os.path.dirname(__file__), 'src'))
 
-from core.config import AUTONOMOUS_MODE
-from core.fetcher import fetch_latest_news
-from core.llm_processor import curate_articles, draft_social_post, generate_image_metadata
-from core.image_generator import create_news_image, create_carousel_deck
-from core.video_generator import draft_video_script, generate_audio, compile_video
-from publishers.make_webhook import post_to_make
-from core.state_manager import mark_as_published
-import time
 import argparse
+import time
+
+from core.config import AUTONOMOUS_MODE, get_settings
+from core.fetcher import fetch_latest_news
+from core.image_generator import create_carousel_deck, create_news_image
+from core.llm_processor import curate_articles, draft_social_post, generate_image_metadata
+from core.state_manager import mark_as_published
+from core.video_generator import compile_video, draft_video_script, generate_audio
+from publishers.make_webhook import post_to_make
+
 
 def main(selected_platforms=None, is_autonomous=AUTONOMOUS_MODE):
     print("=== Starting GenAI News Agent ===")
+    cfg = get_settings()
+    platforms = selected_platforms if selected_platforms else ["Facebook", "LinkedIn"]
+    cfg.validate_for_runtime(is_autonomous=is_autonomous, platforms=platforms)
     
     # 1. Fetch
     print("\n[Stage 1] Fetching recent AI news feeds...")
@@ -62,7 +67,7 @@ def main(selected_platforms=None, is_autonomous=AUTONOMOUS_MODE):
             # --- NEW: Generate Video ---
             # Temporarily paused so we can focus on getting the image-based agent flawlessly posting!
             # To re-enable, add GENERATE_VIDEO=True to your .env file
-            if os.getenv("GENERATE_VIDEO", "False").lower() == "true":
+            if cfg.generate_video:
                 print("\n[Stage 3.5] Generating Short-Form Video...")
                 video_script = draft_video_script(curated)
                 if video_script:
@@ -85,10 +90,8 @@ def main(selected_platforms=None, is_autonomous=AUTONOMOUS_MODE):
         sys.exit(1)
     
     # --- Platform Posting Loop ---
-    platforms = selected_platforms if selected_platforms else ["Facebook", "LinkedIn"]
-    
     for platform in platforms:
-        print(f"\n[Stage 4] Pausing for 15 seconds to respect Gemini Free Tier rate limits...")
+        print("\n[Stage 4] Pausing for 15 seconds to respect Gemini Free Tier rate limits...")
         time.sleep(15)
         
         print(f"\n[Stage 4] Drafting {platform} post text...")

@@ -1,9 +1,10 @@
 import os
-import requests
 from io import BytesIO
 from urllib.parse import quote
-import base64
-from PIL import Image, ImageDraw, ImageFont, ImageOps
+
+import requests
+from PIL import Image, ImageDraw, ImageFont
+
 
 def create_circular_mask(size):
     mask = Image.new('L', size, 0)
@@ -57,23 +58,29 @@ def generate_background(prompt, width=1080, height=1350, force_fallback=False):
     negative_suffix = ", flat editorial digital illustration, no text, no words, no letters, no typography, no captions, no watermarks, no titles, no logos"
     clean_prompt = prompt if "no text" in prompt.lower() else f"{prompt}{negative_suffix}"
 
-    together_key = os.getenv("TOGETHER_API_KEY")
-    hf_token = os.getenv("HF_TOKEN")
-    gemini_key = os.getenv("GEMINI_API_KEY")
+    from core.config import get_settings
+
+    cfg = get_settings()
+    hf_token = cfg.hf_token
+    gemini_key = cfg.gemini_api_key
 
     # 1. Primary Method: Google Nano Banana (gemini-2.5-flash-image)
     if gemini_key:
-        print(f"Generating background image via Google Nano Banana (gemini-2.5-flash-image) for: {clean_prompt}")
+        print(f"Generating background image via Google Nano Banana ({cfg.gemini_image_model}) for: {clean_prompt}")
         try:
-            import google.generativeai as genai
-            genai.configure(api_key=gemini_key)
-            model = genai.GenerativeModel('gemini-2.5-flash-image')
-            response = model.generate_content(clean_prompt)
+            from google import genai
+
+            client = genai.Client(api_key=gemini_key)
+            response = client.models.generate_content(
+                model=cfg.gemini_image_model,
+                contents=clean_prompt,
+            )
 
             # Nano Banana returns content parts, we must extract the inline_data
-            for part in response.candidates[0].content.parts:
-                if getattr(part, "inline_data", None) and part.inline_data.data:
-                    return Image.open(BytesIO(part.inline_data.data))
+            if response.candidates and response.candidates[0].content and response.candidates[0].content.parts:
+                for part in response.candidates[0].content.parts:
+                    if getattr(part, "inline_data", None) and part.inline_data.data:
+                        return Image.open(BytesIO(part.inline_data.data))
 
             print("Google API succeeded but no image data found in response.")
             print("Falling back to Hugging Face Free Space...")
@@ -119,7 +126,7 @@ def generate_background(prompt, width=1080, height=1350, force_fallback=False):
     try:
         url = f"https://image.pollinations.ai/prompt/{quote(clean_prompt)}?width={width}&height={height}&nologo=true"
 
-        pollinations_key = os.getenv("POLLINATIONS_API_KEY")
+        pollinations_key = cfg.pollinations_api_key
         if pollinations_key:
             url += f"&key={pollinations_key}"
 
@@ -190,7 +197,8 @@ def draw_highlighted_text(draw, img_width, img_height, headline, font, start_y=N
         max_hl_descent = 0
         temp_hl = False
         for w in words:
-            if w.startswith('*'): temp_hl = True
+            if w.startswith('*'):
+                temp_hl = True
             if temp_hl:
                 c_w = w.replace('*', '')
                 if c_w:
@@ -243,19 +251,15 @@ def draw_highlighted_text(draw, img_width, img_height, headline, font, start_y=N
         current_y += line_height + line_spacing
 
 def draw_branding(img, draw, img_width, img_height, font_regular_path, font_awesome_path):
-    root_dir = os.path.dirname(os.path.dirname(os.path.dirname(__file__)))
     try:
         # We use the main Roboto font for maximum reliability and cohesive branding
         font_social = ImageFont.truetype(font_regular_path, size=33)
         font_icons = ImageFont.truetype(font_awesome_path, size=38)
-    except Exception as e:
+    except Exception:
         print("Could not load fonts. Using default.")
         font_social = ImageFont.load_default()
         font_icons = ImageFont.load_default()
 
-    CLR_YELLOW = "#F4B41A" 
-    CLR_BLUE = "#143d59" 
-    
     # --- Top Left Branding (Typographic Circular Badge) ---
     try:
         font_logo = ImageFont.truetype(font_regular_path, size=40)
@@ -360,7 +364,7 @@ def create_news_image(image_prompt, headline, output_path="drafts/news_image.png
     
     try:
         font = ImageFont.truetype(font_path, size=75)
-    except:
+    except Exception:
         font = ImageFont.load_default()
         
     draw_highlighted_text(draw, width, height, headline, font)
@@ -409,7 +413,7 @@ def create_slide_image(image_prompt, slide_index, total_slides, output_path, for
     # Add slide indicator (e.g. "1 / 5") at top right
     try:
         font_indicator = ImageFont.truetype(font_path, size=40)
-    except:
+    except Exception:
         font_indicator = ImageFont.load_default()
         
     indicator_text = f"{slide_index} / {total_slides}"
@@ -433,7 +437,7 @@ def create_slide_image(image_prompt, slide_index, total_slides, output_path, for
 def draw_slide_indicator(draw, width, slide_index, total_slides, font_path):
     try:
         font_ind = ImageFont.truetype(font_path, size=32)
-    except:
+    except Exception:
         font_ind = ImageFont.load_default()
         
     text = f"{slide_index} / {total_slides}"
@@ -485,7 +489,7 @@ def create_carousel_deck(news_item, output_dir="drafts", force_fallback=False):
         font_q_body = ImageFont.truetype(font_path, size=52)
         font_cta_head = ImageFont.truetype(font_path, size=36)
         font_cta_sub = ImageFont.truetype(font_path, size=30)
-    except:
+    except Exception:
         font_cat = font_head = font_swipe = font_title = font_body = font_q_head = font_q_body = font_cta_head = font_cta_sub = ImageFont.load_default()
 
     # ─────────────────────────────────────────────────────────
@@ -585,7 +589,7 @@ def create_carousel_deck(news_item, output_dir="drafts", force_fallback=False):
     
     # Draw 3 bullet points starting comfortably below header
     curr_y = 355
-    for idx, bullet_text in enumerate(bullets[:3], 1):
+    for _idx, bullet_text in enumerate(bullets[:3], 1):
         # Yellow bullet marker box
         draw2.rounded_rectangle([80, curr_y + 8, 110, curr_y + 38], radius=6, fill="#F4B41A")
         

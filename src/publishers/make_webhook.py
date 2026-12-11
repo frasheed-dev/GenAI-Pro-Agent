@@ -1,17 +1,18 @@
-import os
+import base64
 import io
+import os
+
 import requests
 from PIL import Image
-from dotenv import load_dotenv
 
-load_dotenv()
+from core.config import get_settings
 
 # ─── Image Hosting Config ─────────────────────────────────────────────────────
 # IMAGE_HOST options (set in .env or GitHub Secrets):
 #   imgbb   → ImgBB API (default, free, works from GitHub Actions cloud IPs)
 #   dropbox → Dropbox API (reliable, permanent, requires DROPBOX_ACCESS_TOKEN)
 #   catbox  → Catbox.moe (anonymous, zero-config, but blocks cloud/CI IPs — local testing only)
-IMAGE_HOST = os.getenv("IMAGE_HOST", "imgbb").lower()
+IMAGE_HOST = get_settings().image_host
 
 
 def _convert_to_jpeg(image_path: str) -> io.BytesIO:
@@ -51,11 +52,10 @@ def _upload_to_imgbb(jpeg_buffer: io.BytesIO) -> str:
     Requires IMGBB_API_KEY in .env / GitHub Secrets.
     Get a free key at: https://api.imgbb.com
     """
-    api_key = os.getenv("IMGBB_API_KEY")
+    api_key = get_settings().imgbb_api_key
     if not api_key:
         raise ValueError("IMGBB_API_KEY is not set in .env or GitHub Secrets")
 
-    import base64
     print("   📤 Uploading JPEG to ImgBB...")
     image_data = base64.b64encode(jpeg_buffer.read()).decode("utf-8")
     res = requests.post(
@@ -78,7 +78,7 @@ def _upload_to_dropbox(jpeg_buffer: io.BytesIO) -> str:
     Requires DROPBOX_ACCESS_TOKEN in .env.
     Files are stored at /GenAI-Pro/instagram_post.jpg (overwritten each run).
     """
-    token = os.getenv("DROPBOX_ACCESS_TOKEN")
+    token = get_settings().dropbox_access_token
     if not token:
         raise ValueError("DROPBOX_ACCESS_TOKEN is not set in .env")
 
@@ -131,7 +131,7 @@ def _upload_video_to_dropbox(video_path: str) -> str:
     Required for Instagram Reels Graph API.
     Files are stored at /GenAI-Pro/instagram_reel.mp4 (overwritten each run).
     """
-    token = os.getenv("DROPBOX_ACCESS_TOKEN")
+    token = get_settings().dropbox_access_token
     if not token:
         raise ValueError("DROPBOX_ACCESS_TOKEN is not set in .env")
 
@@ -184,12 +184,13 @@ def _get_public_image_url(image_path: str) -> str:
     Converts the local PNG image to JPEG and uploads it to the configured host.
     Returns a publicly accessible direct URL for the Instagram Graph API.
     """
-    print(f"🌍 Converting PNG → JPEG and uploading via [{IMAGE_HOST.upper()}]...")
+    host = get_settings().image_host
+    print(f"🌍 Converting PNG → JPEG and uploading via [{host.upper()}]...")
     jpeg_buffer = _convert_to_jpeg(image_path)
 
-    if IMAGE_HOST == "imgbb":
+    if host == "imgbb":
         return _upload_to_imgbb(jpeg_buffer)
-    elif IMAGE_HOST == "dropbox":
+    elif host == "dropbox":
         return _upload_to_dropbox(jpeg_buffer)
     else:
         # catbox — only use for local testing, NOT GitHub Actions (cloud IPs are blocked)
@@ -208,7 +209,7 @@ def post_to_make(platform: str, text: str, image_path: str = None) -> bool:
     Facebook/LinkedIn flow:
       - Binary image file is attached as multipart/form-data
     """
-    webhook_url = os.getenv("MAKE_WEBHOOK_URL")
+    webhook_url = get_settings().make_webhook_url
 
     if not webhook_url:
         print("❌ Error: MAKE_WEBHOOK_URL is not defined in .env")

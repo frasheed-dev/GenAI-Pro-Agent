@@ -1,7 +1,9 @@
 import asyncio
-import edge_tts
 import json
 import sys
+
+import edge_tts
+
 
 async def generate_tts(text, voice, audio_path, json_path):
     communicate = edge_tts.Communicate(text, voice)

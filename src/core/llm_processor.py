@@ -1,15 +1,33 @@
-import os
-import google.generativeai as genai
-from core.config import GEMINI_API_KEY
 import json
-import time
 import re
+import time
 
-# Configure Gemini
-genai.configure(api_key=GEMINI_API_KEY)
+from google import genai
 
-# Use the recommended model for general text tasks
-model = genai.GenerativeModel('gemini-3.1-flash-lite')
+from core.config import get_settings
+
+_gemini_client: genai.Client | None = None
+
+
+def _get_gemini_client() -> genai.Client:
+    """Lazily initialize the official google-genai Client so imports work offline."""
+    global _gemini_client
+    if _gemini_client is None:
+        cfg = get_settings()
+        if not cfg.gemini_api_key:
+            raise ValueError("GEMINI_API_KEY is not configured")
+        _gemini_client = genai.Client(api_key=cfg.gemini_api_key)
+    return _gemini_client
+
+
+def _call_gemini(prompt: str):
+    """Execute a text generation call against the configured Gemini model."""
+    cfg = get_settings()
+    client = _get_gemini_client()
+    return client.models.generate_content(
+        model=cfg.gemini_model,
+        contents=prompt,
+    )
 
 def extract_text(response):
     try:
@@ -32,7 +50,7 @@ def generate_with_hf_fallback(prompt):
     """
     Fallback text generation using Hugging Face Free Inference API (chat_completion) when Gemini prepayment/billing limits are hit.
     """
-    hf_token = os.getenv("HF_TOKEN")
+    hf_token = get_settings().hf_token
     models = [
         "meta-llama/Llama-3.1-8B-Instruct",
         "Qwen/Qwen2.5-Coder-32B-Instruct",
@@ -71,7 +89,7 @@ def generate_with_retry(prompt, max_retries=5, delay=15):
     """Wraps the Gemini API call with exponential backoff retry logic and fast-fail auth/quota fallback handling."""
     for attempt in range(max_retries):
         try:
-            return model.generate_content(prompt)
+            return _call_gemini(prompt)
         except Exception as e:
             err_msg = str(e)
             if is_unretryable_gemini_error(err_msg):
@@ -406,7 +424,7 @@ def build_dynamic_image_metadata(post_content: str) -> dict:
     # Clean any LinkedIn URN organization tags before parsing: @[Company](urn:li:organization:123) -> Company
     clean_post = re.sub(r'@\[([^\]]+)\]\(urn:li:organization:\d+\)', r'\1', post_content)
     
-    lines = [l.strip() for l in clean_post.splitlines() if l.strip()]
+    lines = [line.strip() for line in clean_post.splitlines() if line.strip()]
     first_line = lines[0] if lines else "AI Market Intelligence Update"
     
     # Strip any leading numbering like '1. ' or '2. '

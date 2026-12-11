@@ -1,9 +1,9 @@
+import copy
 import os
 import sys
 import time
+
 import torch
-import copy
-from typing import Optional
 
 # Add the VibeVoice-main repo to sys.path so we can import its modules
 repo_dir = os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(__file__))), 'VibeVoice-main')
@@ -11,11 +11,13 @@ if repo_dir not in sys.path:
     sys.path.insert(0, repo_dir)
 
 try:
-    from vibevoice.modular.modeling_vibevoice_streaming_inference import VibeVoiceStreamingForConditionalGenerationInference
-    from vibevoice.processor.vibevoice_streaming_processor import VibeVoiceStreamingProcessor
     from demo.realtime_model_inference_from_file import VoiceMapper
     from transformers.cache_utils import DynamicCache
     from transformers.modeling_outputs import BaseModelOutputWithPast
+    from vibevoice.modular.modeling_vibevoice_streaming_inference import (
+        VibeVoiceStreamingForConditionalGenerationInference,
+    )
+    from vibevoice.processor.vibevoice_streaming_processor import VibeVoiceStreamingProcessor
     VIBEVOICE_AVAILABLE = True
 except ImportError as e:
     print(f"Warning: Could not import VibeVoice modules. Please ensure VibeVoice-main is set up. Error: {e}")
@@ -82,7 +84,7 @@ class VibeVoiceEngine:
             
         print("[VibeVoice] Initialization complete.")
 
-    def generate_audio(self, text: str, output_path: str) -> Optional[str]:
+    def generate_audio(self, text: str, output_path: str) -> str | None:
         """
         Generates audio for the given text and saves it to output_path.
         Returns the output_path on success, or None on failure.

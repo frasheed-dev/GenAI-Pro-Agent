@@ -1,6 +1,7 @@
 import os
+import re
 import subprocess
-import json
+
 
 def get_audio_duration(audio_path: str) -> float:
     """Uses ffprobe to get the exact duration of an audio file in seconds."""
@@ -25,8 +26,6 @@ def escape_ffmpeg_text(text: str) -> str:
     text = text.replace(':', '\\:')
     text = text.replace("'", "\\'")
     return text
-
-import re
 
 def create_slide_ass(caption: str, duration: float, output_ass: str):
     # Parse markdown bold/asterisks for highlights
