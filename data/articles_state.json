@@ -24617,7 +24617,12 @@
         "source": "OpenAI",
         "published_date": "2026-12-11T19:00:00+00:00",
         "discovered_at": "2026-12-12T07:05:07.756982+00:00",
-        "status": "PENDING"
+        "status": "PUBLISHED",
+        "publish_history": {
+            "facebook": "2026-12-12T12:40:20.125462+00:00",
+            "linkedin": "2026-12-12T12:40:36.151941+00:00"
+        },
+        "updated_at": "2026-12-12T12:40:36.151955+00:00"
     },
     "https://openai.com/business/customer-stories/mozilla-firefox-security": {
         "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
@@ -24781,6 +24786,11 @@
         "source": "MIT Tech Review AI",
         "published_date": "2026-12-11T18:23:07+00:00",
         "discovered_at": "2026-12-12T07:05:07.757032+00:00",
-        "status": "PENDING"
+        "status": "PUBLISHED",
+        "publish_history": {
+            "facebook": "2026-12-12T12:40:20.136388+00:00",
+            "linkedin": "2026-12-12T12:40:36.162807+00:00"
+        },
+        "updated_at": "2026-12-12T12:40:36.162815+00:00"
     }
 }

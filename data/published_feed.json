@@ -1,8 +1,56 @@
 {
   "version": 1,
   "site": "https://genai-pro.com",
-  "updated_at": "2026-12-12T07:08:03.543526+00:00",
+  "updated_at": "2026-12-12T12:40:36.400050+00:00",
   "articles": [
+    {
+      "id": "2026-12-12-introducing-gpt-6-3-astra",
+      "slug": "2026-12-12-introducing-gpt-6-3-astra",
+      "published_at": "2026-12-12T12:40:36.399789+00:00",
+      "title": "Introducing GPT‐6.3 Astra",
+      "dek": "We’re introducing GPT‐6.3 Astra, our new flagship model for your hardest work.",
+      "category": "MARKET INTELLIGENCE",
+      "tags": [
+        "GenAI",
+        "AIEngineering",
+        "MarketIntelligence"
+      ],
+      "read_minutes": 1,
+      "sections": [
+        {
+          "heading": "What Happened",
+          "body": "We’re introducing GPT‐6.3 Astra, our new flagship model for your hardest work."
+        },
+        {
+          "heading": "Technical Breakdown",
+          "body": "We’re introducing GPT‐6.3 Astra, our new flagship model for your hardest work."
+        },
+        {
+          "heading": "Why It Matters for Engineering Teams",
+          "body": "Enterprise AI adoption increasingly rewards architectures that pair measurable accuracy gains with predictable inference budgets and clear operational guardrails."
+        }
+      ],
+      "takeaways": [
+        "We’re introducing GPT‐6.3 Astra, our new flagship model for your hardest work.",
+        "Key strategic implications of Introducing GPT63 Astra.",
+        "Significant shifts in enterprise AI performance and adoption.",
+        "Related development: Why dim software factories are the way forward."
+      ],
+      "analyst_note": "How will Introducing GPT63 Astra impact your team's technical roadmap?",
+      "sources": [
+        {
+          "name": "OpenAI",
+          "title": "Introducing GPT‐6.3 Astra",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra"
+        },
+        {
+          "name": "MIT Tech Review AI",
+          "title": "Why dim software factories are the way forward",
+          "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/"
+        }
+      ],
+      "media": null
+    },
     {
       "id": "2026-12-12-zoox-co-founder-s-newest-project-is-a-shape-shifting-delivery-robot",
       "slug": "2026-12-12-zoox-co-founder-s-newest-project-is-a-shape-shifting-delivery-robot",
