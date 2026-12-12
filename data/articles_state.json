@@ -24611,5 +24611,176 @@
         "published_date": "2026-12-09T14:22:13+00:00",
         "discovered_at": "2026-12-10T00:43:17.752347+00:00",
         "status": "PENDING"
+    },
+    "https://openai.com/index/introducing-gpt-6-3-astra": {
+        "title": "Introducing GPT‐6.3 Astra",
+        "source": "OpenAI",
+        "published_date": "2026-12-11T19:00:00+00:00",
+        "discovered_at": "2026-12-12T07:05:07.756982+00:00",
+        "status": "PENDING"
+    },
+    "https://openai.com/business/customer-stories/mozilla-firefox-security": {
+        "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+        "source": "OpenAI",
+        "published_date": "2026-12-11T00:00:00+00:00",
+        "discovered_at": "2026-12-12T07:05:07.756990+00:00",
+        "status": "PENDING"
+    },
+    "https://openai.com/index/investing-in-san-francisco-housing": {
+        "title": "Investing in San Francisco",
+        "source": "OpenAI",
+        "published_date": "2026-12-10T15:00:00+00:00",
+        "discovered_at": "2026-12-12T07:05:07.756993+00:00",
+        "status": "PENDING"
+    },
+    "https://openai.com/index/honoring-human-rights-defenders": {
+        "title": "Honoring human rights defenders",
+        "source": "OpenAI",
+        "published_date": "2026-12-10T14:00:00+00:00",
+        "discovered_at": "2026-12-12T07:05:07.756995+00:00",
+        "status": "PENDING"
+    },
+    "https://openai.com/policies/au-privacy-information": {
+        "title": "Additional privacy information for Australian users",
+        "source": "OpenAI",
+        "published_date": "2026-12-10T12:00:00+00:00",
+        "discovered_at": "2026-12-12T07:05:07.756998+00:00",
+        "status": "PENDING"
+    },
+    "https://openai.com/index/reconstructing-molecular-structures-with-ai": {
+        "title": "Reconstructing molecular structures with AI",
+        "source": "OpenAI",
+        "published_date": "2026-12-10T08:00:00+00:00",
+        "discovered_at": "2026-12-12T07:05:07.757000+00:00",
+        "status": "PENDING"
+    },
+    "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/": {
+        "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+        "source": "TechCrunch AI",
+        "published_date": "2026-12-12T00:11:21+00:00",
+        "discovered_at": "2026-12-12T07:05:07.757003+00:00",
+        "status": "PUBLISHED",
+        "publish_history": {
+            "facebook": "2026-12-12T07:07:47.511714+00:00",
+            "linkedin": "2026-12-12T07:08:03.285844+00:00"
+        },
+        "updated_at": "2026-12-12T07:08:03.285861+00:00"
+    },
+    "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/": {
+        "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+        "source": "TechCrunch AI",
+        "published_date": "2026-12-11T20:57:05+00:00",
+        "discovered_at": "2026-12-12T07:05:07.757005+00:00",
+        "status": "PUBLISHED",
+        "publish_history": {
+            "facebook": "2026-12-12T07:07:47.519783+00:00",
+            "linkedin": "2026-12-12T07:08:03.293916+00:00"
+        },
+        "updated_at": "2026-12-12T07:08:03.293923+00:00"
+    },
+    "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/": {
+        "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+        "source": "TechCrunch AI",
+        "published_date": "2026-12-11T16:10:27+00:00",
+        "discovered_at": "2026-12-12T07:05:07.757006+00:00",
+        "status": "PENDING"
+    },
+    "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/": {
+        "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+        "source": "TechCrunch AI",
+        "published_date": "2026-12-11T16:05:06+00:00",
+        "discovered_at": "2026-12-12T07:05:07.757009+00:00",
+        "status": "PENDING"
+    },
+    "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/": {
+        "title": "Jensen Huang had another bad day in Congress",
+        "source": "TechCrunch AI",
+        "published_date": "2026-12-11T15:59:27+00:00",
+        "discovered_at": "2026-12-12T07:05:07.757010+00:00",
+        "status": "PENDING"
+    },
+    "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/": {
+        "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+        "source": "TechCrunch AI",
+        "published_date": "2026-12-11T07:41:20+00:00",
+        "discovered_at": "2026-12-12T07:05:07.757012+00:00",
+        "status": "PENDING"
+    },
+    "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/": {
+        "title": "Nvidia’s stock gives back its Huang bump entirely",
+        "source": "TechCrunch AI",
+        "published_date": "2026-12-11T00:55:42+00:00",
+        "discovered_at": "2026-12-12T07:05:07.757014+00:00",
+        "status": "PENDING"
+    },
+    "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/": {
+        "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
+        "source": "TechCrunch AI",
+        "published_date": "2026-12-10T21:20:03+00:00",
+        "discovered_at": "2026-12-12T07:05:07.757016+00:00",
+        "status": "PENDING"
+    },
+    "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/": {
+        "title": "Google engineer resigns over ‘reckless pace of AI development’",
+        "source": "TechCrunch AI",
+        "published_date": "2026-12-10T21:14:59+00:00",
+        "discovered_at": "2026-12-12T07:05:07.757018+00:00",
+        "status": "PENDING"
+    },
+    "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/": {
+        "title": "Gemini in Chrome can now automatically apply saved AI skills",
+        "source": "TechCrunch AI",
+        "published_date": "2026-12-10T18:49:39+00:00",
+        "discovered_at": "2026-12-12T07:05:07.757020+00:00",
+        "status": "PENDING"
+    },
+    "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/": {
+        "title": "Instinct brings its AI agent to Google Messages with RCS support",
+        "source": "TechCrunch AI",
+        "published_date": "2026-12-10T16:39:55+00:00",
+        "discovered_at": "2026-12-12T07:05:07.757022+00:00",
+        "status": "PENDING"
+    },
+    "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/": {
+        "title": "Muse now integrates with Adobe, HubSpot, and more business platforms",
+        "source": "TechCrunch AI",
+        "published_date": "2026-12-10T16:00:00+00:00",
+        "discovered_at": "2026-12-12T07:05:07.757023+00:00",
+        "status": "PENDING"
+    },
+    "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/": {
+        "title": "Sunflower’s AI email app is designed to make your inbox a calmer place",
+        "source": "TechCrunch AI",
+        "published_date": "2026-12-10T15:20:13+00:00",
+        "discovered_at": "2026-12-12T07:05:07.757025+00:00",
+        "status": "PENDING"
+    },
+    "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/": {
+        "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
+        "source": "TechCrunch AI",
+        "published_date": "2026-12-10T14:58:02+00:00",
+        "discovered_at": "2026-12-12T07:05:07.757027+00:00",
+        "status": "PENDING"
+    },
+    "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/": {
+        "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
+        "source": "TechCrunch AI",
+        "published_date": "2026-12-10T13:00:00+00:00",
+        "discovered_at": "2026-12-12T07:05:07.757028+00:00",
+        "status": "PENDING"
+    },
+    "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/": {
+        "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
+        "source": "TechCrunch AI",
+        "published_date": "2026-12-10T02:00:00+00:00",
+        "discovered_at": "2026-12-12T07:05:07.757030+00:00",
+        "status": "PENDING"
+    },
+    "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/": {
+        "title": "Why dim software factories are the way forward",
+        "source": "MIT Tech Review AI",
+        "published_date": "2026-12-11T18:23:07+00:00",
+        "discovered_at": "2026-12-12T07:05:07.757032+00:00",
+        "status": "PENDING"
     }
 }
