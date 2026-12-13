@@ -1,8 +1,56 @@
 {
   "version": 1,
   "site": "https://genai-pro.com",
-  "updated_at": "2026-12-12T12:40:36.400050+00:00",
+  "updated_at": "2026-12-13T08:19:07.496544+00:00",
   "articles": [
+    {
+      "id": "2026-12-13-google-may-have-paused-its-work-with-data-labeling-startup-mercor",
+      "slug": "2026-12-13-google-may-have-paused-its-work-with-data-labeling-startup-mercor",
+      "published_at": "2026-12-13T08:19:07.496275+00:00",
+      "title": "Google may have paused its work with data labeling startup Mercor",
+      "dek": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
+      "category": "MARKET INTELLIGENCE",
+      "tags": [
+        "GenAI",
+        "AIEngineering",
+        "MarketIntelligence"
+      ],
+      "read_minutes": 1,
+      "sections": [
+        {
+          "heading": "What Happened",
+          "body": "The news is ostensibly unrelated to accusations about Mercor's business in China."
+        },
+        {
+          "heading": "Technical Breakdown",
+          "body": "The news is ostensibly unrelated to accusations about Mercor's business in China."
+        },
+        {
+          "heading": "Why It Matters for Engineering Teams",
+          "body": "Enterprise AI adoption increasingly rewards architectures that pair measurable accuracy gains with predictable inference budgets and clear operational guardrails."
+        }
+      ],
+      "takeaways": [
+        "The news is ostensibly unrelated to accusations about Mercor's business in China.",
+        "Key strategic implications of Google may have paused its work with data labeling startup Mercor.",
+        "Significant shifts in enterprise AI performance and adoption.",
+        "Related development: Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers."
+      ],
+      "analyst_note": "How will Google may have paused its work with data labeling startup Mercor impact your team's technical roadmap?",
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "title": "Google may have paused its work with data labeling startup Mercor",
+          "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/"
+        },
+        {
+          "name": "TechCrunch AI",
+          "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+          "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/"
+        }
+      ],
+      "media": null
+    },
     {
       "id": "2026-12-12-introducing-gpt-6-3-astra",
       "slug": "2026-12-12-introducing-gpt-6-3-astra",

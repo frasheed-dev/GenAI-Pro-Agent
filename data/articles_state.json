@@ -24792,5 +24792,36 @@
             "linkedin": "2026-12-12T12:40:36.162807+00:00"
         },
         "updated_at": "2026-12-12T12:40:36.162815+00:00"
+    },
+    "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/": {
+        "title": "Google may have paused its work with data labeling startup Mercor",
+        "source": "TechCrunch AI",
+        "published_date": "2026-12-12T20:50:56+00:00",
+        "discovered_at": "2026-12-13T08:16:13.769631+00:00",
+        "status": "PUBLISHED",
+        "publish_history": {
+            "facebook": "2026-12-13T08:18:51.433823+00:00",
+            "linkedin": "2026-12-13T08:19:07.332907+00:00"
+        },
+        "updated_at": "2026-12-13T08:19:07.332922+00:00"
+    },
+    "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/": {
+        "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+        "source": "TechCrunch AI",
+        "published_date": "2026-12-12T18:00:00+00:00",
+        "discovered_at": "2026-12-13T08:16:13.769639+00:00",
+        "status": "PUBLISHED",
+        "publish_history": {
+            "facebook": "2026-12-13T08:18:51.445408+00:00",
+            "linkedin": "2026-12-13T08:19:07.344094+00:00"
+        },
+        "updated_at": "2026-12-13T08:19:07.344100+00:00"
+    },
+    "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/": {
+        "title": "OpenAI reportedly sees major revenue slowdown",
+        "source": "TechCrunch AI",
+        "published_date": "2026-12-12T17:27:55+00:00",
+        "discovered_at": "2026-12-13T08:16:13.769643+00:00",
+        "status": "PENDING"
     }
 }
