@@ -11,6 +11,53 @@ from pathlib import Path
 import requests
 
 DEFAULT_FEED_PATH = Path("data/published_feed.json")
+DEFAULT_MEDIA_DIR = Path("data/media")
+GITHUB_RAW_MEDIA_BASE = "https://raw.githubusercontent.com/frasheed-dev/GenAI-Pro-Agent/main/data/media"
+
+
+def save_web_media(
+    source_image_path: str | Path,
+    slug: str,
+    *,
+    alt: str = "",
+    media_dir: str | Path = DEFAULT_MEDIA_DIR,
+    max_width: int = 960,
+    max_files: int = 30,
+) -> dict | None:
+    """Save a lightweight compressed JPEG of the generated social card into `data/media/` for genai-pro.com.
+
+    Auto-prunes oldest images beyond `max_files` so git history stays lean.
+    """
+    src = Path(source_image_path)
+    if not src.exists():
+        return None
+    try:
+        from PIL import Image
+
+        out_dir = Path(media_dir)
+        out_dir.mkdir(parents=True, exist_ok=True)
+        out_file = out_dir / f"{slug}.jpg"
+
+        with Image.open(src) as img:
+            rgb = img.convert("RGB")
+            if rgb.width > max_width:
+                ratio = max_width / rgb.width
+                rgb = rgb.resize((max_width, int(rgb.height * ratio)), Image.Resampling.LANCZOS)
+            rgb.save(out_file, format="JPEG", quality=82, optimize=True)
+
+        # Prune oldest files beyond max_files
+        jpgs = sorted(out_dir.glob("*.jpg"), key=lambda p: p.stat().st_mtime, reverse=True)
+        for old in jpgs[max_files:]:
+            old.unlink(missing_ok=True)
+
+        return {
+            "url": f"{GITHUB_RAW_MEDIA_BASE}/{slug}.jpg",
+            "type": "image",
+            "alt": alt or slug,
+        }
+    except Exception as exc:
+        print(f"[Web Feed] Could not save web media JPEG: {exc}")
+        return None
 
 
 def fetch_pexels_photo(query: str, api_key: str | None = None) -> dict | None:

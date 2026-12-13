@@ -19,7 +19,7 @@ from core.llm_processor import curate_articles, draft_social_post, draft_web_art
 from core.state_manager import mark_as_published
 from core.telemetry import setup_tracing, shutdown_tracing, span
 from core.video_generator import compile_video, draft_video_script, generate_audio
-from core.web_feed import build_feed_entry, fetch_pexels_photo, publish_to_web_feed
+from core.web_feed import build_feed_entry, fetch_pexels_photo, publish_to_web_feed, save_web_media
 from publishers.make_webhook import post_to_make
 
 
@@ -130,8 +130,12 @@ def _run_pipeline(selected_platforms=None, is_autonomous=AUTONOMOUS_MODE):
     # --- Stage 3.8: Unified Web Hub Brief (run BEFORE social so posts link directly to genai-pro.com) ---
     print("\n[Stage 3.8] Drafting full web brief for genai-pro.com...")
     web_article = draft_web_article(curated)
-    pexels_media = fetch_pexels_photo(web_article.get("image_query") or web_article.get("title", ""))
-    feed_entry = build_feed_entry(web_article, curated, media=pexels_media)
+    feed_entry = build_feed_entry(web_article, curated)
+    web_media = fetch_pexels_photo(web_article.get("image_query") or web_article.get("title", ""))
+    if not web_media and image_path and is_autonomous:
+        web_media = save_web_media(image_path, feed_entry["slug"], alt=feed_entry["title"])
+    if web_media:
+        feed_entry["media"] = web_media
     web_article_url = f"https://www.genai-pro.com/articles/{feed_entry['slug']}"
     if is_autonomous:
         feed_path = publish_to_web_feed(feed_entry)
