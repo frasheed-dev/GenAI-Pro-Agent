@@ -470,15 +470,9 @@ def draft_social_post(platform, curated_articles):
         # Defense layer 3: drop any URL the model emitted that is not a curated source link
         text = enforce_allowed_links(text, [a["link"] for a in curated_articles])
         
-        # Append the automated agent disclaimer to all platforms except X (due to char limits)
+        # Append concise attribution footer to all platforms except X (due to char limits)
         if not is_x:
-            footer = (
-                "\n\n---\n"
-                "🤖 Transparency Note: This entire post (curation, image, and text) was generated "
-                "and published autonomously by the GenAI Pro Agent.\n\n"
-                "We are building the future of automated media. Follow GenAI Pro to watch us build "
-                "in public!"
-            )
+            footer = "\n\n---\nCurated by GenAI Pro · https://www.genai-pro.com"
             text += footer
             
         # Apply LinkedIn specific company tags after draft generation is complete
@@ -519,7 +513,7 @@ def draft_social_post(platform, curated_articles):
             f"Key Takeaway: The deployment calculus for engineering teams is moving toward faster, specialized execution.\n\n"
             f"Sources:\n{article.get('link', 'https://genai-pro.com')}\n\n"
             f"#AI #GenerativeAI #Tech #Innovation\n\n"
-            f"---\n🤖 Transparency Note: Generated autonomously by GenAI Pro Agent."
+            f"---\nCurated by GenAI Pro · https://www.genai-pro.com"
         )
         if platform.lower() == "linkedin":
             fallback_text = apply_linkedin_company_tags(fallback_text)
@@ -806,8 +800,8 @@ def _sanitize_web_article(data: dict, allowed_links: list[str]) -> dict:
     clean = lambda s: enforce_allowed_links(str(s).replace("**", "").strip(), allowed_links)  # noqa: E731
     sections = []
     for sec in data.get("sections", []):
-        if isinstance(sec, dict) and sec.get("heading") and sec.get("body"):
-            sections.append({"heading": clean(sec["heading"]), "body": clean(sec["body"])})
+        if isinstance(sec, dict) and sec.get("body"):
+            sections.append({"heading": clean(sec.get("heading", "")), "body": clean(sec["body"])})
     return {
         "title": clean(data.get("title", "GenAI Pro Brief")),
         "dek": clean(data.get("dek", "")),
@@ -830,15 +824,15 @@ def draft_web_article(curated_articles: list[dict]) -> dict:
     allowed_links = [a["link"] for a in curated_articles if a.get("link")]
     prompt = (
         "You are a senior technology journalist writing for GenAI Pro (genai-pro.com), in the crisp, concrete style "
-        "of Ars Technica, The Pragmatic Engineer, and Stratechery.\n\n"
+        "of Ars Technica and The Pragmatic Engineer.\n\n"
         "EDITORIAL RULES (STRICT):\n"
         "- Inverted pyramid: open with a sharp `lead` paragraph (2-3 sentences) stating who did what, why it matters now, "
         "and the concrete detail. Do NOT repeat the headline verbatim.\n"
-        "- Write 2 (at most 3) natural, STORY-SPECIFIC subheadings in `sections` (e.g., 'Why Vendor Concentration Matters "
-        "for Training Data' or 'How the New Context Architecture Cuts Latency'). NEVER use generic template headings like "
-        "'What Happened', 'Technical Breakdown', 'Why It Matters for Engineering Teams', or 'Introduction'.\n"
+        "- In `sections`, write 1-2 short, flowing follow-up paragraphs with `heading` left as an empty string `\"\"` "
+        "(short news briefs read much cleaner without subheadings). NEVER use generic headings like 'What Happened', "
+        "'Technical Breakdown', or 'Why It Matters for Engineering Teams'.\n"
         "- Proportional depth: NEVER pad thin news with generic corporate filler. If the source only reports a few facts, "
-        "write 1-2 short, honest sections instead of repeating the same sentence in different words.\n"
+        "keep the brief tight and honest.\n"
         "- BANNED AI-SLOP PHRASES: 'game-changer', 'revolutionary', 'paradigm shift', 'buckle up', 'rapidly evolving', "
         "'deployment calculus', 'strategic implications', 'in today\\'s fast-paced', 'it remains to be seen', "
         "'How will X impact your team\\'s technical roadmap?'.\n"
@@ -851,10 +845,9 @@ def draft_web_article(curated_articles: list[dict]) -> dict:
         '  "category": "ONE OF: FOUNDATIONAL MODELS | AI AGENTS | AI HARDWARE | ENTERPRISE AI | RESEARCH & BENCHMARKS | MARKET INTELLIGENCE",\n'
         '  "tags": ["3 to 5 concise topic tags without #"],\n'
         '  "sections": [\n'
-        '    {"heading": "Story-specific subheading 1", "body": "2-4 concrete, non-repetitive sentences."},\n'
-        '    {"heading": "Story-specific subheading 2", "body": "2-4 concrete sentences on trade-offs, context, or implications."}\n'
+        '    {"heading": "", "body": "2-4 concrete, non-repetitive sentences expanding on context, specs, or trade-offs."}\n'
         "  ],\n"
-        '  "takeaways": ["3 to 4 distinct, factual bullet points (never duplicating each other)"],\n'
+        '  "takeaways": ["3 to 4 distinct, factual key points (never duplicating each other)"],\n'
         '  "analyst_note": "1-2 crisp sentences giving a grounded editorial bottom line (no generic questions)."\n'
         "}\n\n"
     )
