@@ -24823,5 +24823,43 @@
         "published_date": "2026-12-12T17:27:55+00:00",
         "discovered_at": "2026-12-13T08:16:13.769643+00:00",
         "status": "PENDING"
+    },
+    "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/": {
+        "title": "In 2027, Apple could launch smart glasses and so many iPhones",
+        "source": "TechCrunch AI",
+        "published_date": "2026-12-13T21:51:05+00:00",
+        "discovered_at": "2026-12-13T23:51:43.674334+00:00",
+        "status": "PUBLISHED",
+        "publish_history": {
+            "facebook": "2026-12-13T23:52:31.746116+00:00",
+            "linkedin": "2026-12-13T23:52:48.074624+00:00"
+        },
+        "updated_at": "2026-12-13T23:52:48.074640+00:00"
+    },
+    "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/": {
+        "title": "Claude users’ biggest request is AI safety",
+        "source": "TechCrunch AI",
+        "published_date": "2026-12-13T19:33:17+00:00",
+        "discovered_at": "2026-12-13T23:51:43.674342+00:00",
+        "status": "PUBLISHED",
+        "publish_history": {
+            "facebook": "2026-12-13T23:52:31.756235+00:00",
+            "linkedin": "2026-12-13T23:52:48.088767+00:00"
+        },
+        "updated_at": "2026-12-13T23:52:48.088778+00:00"
+    },
+    "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/": {
+        "title": "There’s more to the AI viking slop that’s circulating the internet",
+        "source": "TechCrunch AI",
+        "published_date": "2026-12-13T16:00:00+00:00",
+        "discovered_at": "2026-12-13T23:51:43.674346+00:00",
+        "status": "PENDING"
+    },
+    "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/": {
+        "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+        "source": "TechCrunch AI",
+        "published_date": "2026-12-13T15:00:00+00:00",
+        "discovered_at": "2026-12-13T23:51:43.674349+00:00",
+        "status": "PENDING"
     }
 }
