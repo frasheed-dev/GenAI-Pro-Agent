@@ -8,7 +8,47 @@ import re
 from datetime import UTC, datetime
 from pathlib import Path
 
+import requests
+
 DEFAULT_FEED_PATH = Path("data/published_feed.json")
+
+
+def fetch_pexels_photo(query: str, api_key: str | None = None) -> dict | None:
+    """Fetch a clean, commercially-licensed landscape editorial photo from Pexels (€0 free tier)."""
+    if api_key is None:
+        from core.config import get_settings
+
+        api_key = get_settings().pexels_api_key
+    if not api_key:
+        return None
+    clean_query = re.sub(r"[^a-zA-Z0-9\s]", " ", query or "artificial intelligence technology").strip()
+    search_terms = " ".join(clean_query.split()[:5]) or "artificial intelligence technology"
+    try:
+        res = requests.get(
+            "https://api.pexels.com/v1/search",
+            headers={"Authorization": api_key},
+            params={"query": search_terms, "per_page": 3, "orientation": "landscape"},
+            timeout=8,
+        )
+        res.raise_for_status()
+        photos = res.json().get("photos") or []
+        if not photos:
+            return None
+        photo = photos[0]
+        src = photo.get("src") or {}
+        url = src.get("large2x") or src.get("large") or src.get("medium")
+        if not url:
+            return None
+        return {
+            "url": url,
+            "type": "image",
+            "alt": photo.get("alt") or search_terms,
+            "credit": f"Photo by {photo.get('photographer', 'Pexels')} on Pexels",
+            "credit_url": photo.get("url") or "https://www.pexels.com",
+        }
+    except Exception as exc:
+        print(f"[Web Feed] Pexels photo lookup skipped: {exc}")
+        return None
 
 
 def slugify(text: str, max_len: int = 72) -> str:
@@ -34,6 +74,7 @@ def build_feed_entry(
     web_article: dict,
     curated_articles: list[dict],
     *,
+    media: dict | None = None,
     media_url: str | None = None,
     media_type: str = "image",
     published_at: str | None = None,
@@ -68,7 +109,7 @@ def build_feed_entry(
         "takeaways": list(web_article.get("takeaways", [])),
         "analyst_note": web_article.get("analyst_note", ""),
         "sources": sources,
-        "media": {"url": media_url, "type": media_type} if media_url else None,
+        "media": media or ({"url": media_url, "type": media_type} if media_url else None),
     }
     return entry
 

@@ -40,6 +40,7 @@ class Settings(BaseSettings):
     openrouter_api_key: str | None = Field(default=None, alias="OPENROUTER_API_KEY")
     github_token: str | None = Field(default=None, alias="GITHUB_TOKEN")
     hf_token: str | None = Field(default=None, alias="HF_TOKEN")
+    pexels_api_key: str | None = Field(default=None, alias="PEXELS_API_KEY")
     together_api_key: str | None = Field(default=None, alias="TOGETHER_API_KEY")
     pollinations_api_key: str | None = Field(default=None, alias="POLLINATIONS_API_KEY")
 

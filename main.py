@@ -19,7 +19,7 @@ from core.llm_processor import curate_articles, draft_social_post, draft_web_art
 from core.state_manager import mark_as_published
 from core.telemetry import setup_tracing, shutdown_tracing, span
 from core.video_generator import compile_video, draft_video_script, generate_audio
-from core.web_feed import build_feed_entry, publish_to_web_feed
+from core.web_feed import build_feed_entry, fetch_pexels_photo, publish_to_web_feed
 from publishers.make_webhook import post_to_make
 
 
@@ -127,13 +127,27 @@ def _run_pipeline(selected_platforms=None, is_autonomous=AUTONOMOUS_MODE):
         print("\n❌ CRITICAL ERROR: Failed to generate universal image metadata from Gemini. Aborting to prevent Make.com errors (scenario requires image).")
         sys.exit(1)
     
+    # --- Stage 3.8: Unified Web Hub Brief (run BEFORE social so posts link directly to genai-pro.com) ---
+    print("\n[Stage 3.8] Drafting full web brief for genai-pro.com...")
+    web_article = draft_web_article(curated)
+    pexels_media = fetch_pexels_photo(web_article.get("image_query") or web_article.get("title", ""))
+    feed_entry = build_feed_entry(web_article, curated, media=pexels_media)
+    web_article_url = f"https://www.genai-pro.com/articles/{feed_entry['slug']}"
+    if is_autonomous:
+        feed_path = publish_to_web_feed(feed_entry)
+        print(f"✅ Published web brief '{feed_entry['slug']}' to {feed_path}")
+    else:
+        os.makedirs("drafts", exist_ok=True)
+        draft_feed_path = publish_to_web_feed(feed_entry, feed_path="drafts/published_feed_draft.json")
+        print(f"🛡️ Saved draft web brief '{feed_entry['slug']}' to {draft_feed_path}")
+
     # --- Platform Posting Loop ---
     for platform in platforms:
         print("\n[Stage 4] Pausing for 15 seconds to respect Gemini Free Tier rate limits...")
         time.sleep(15)
         
         print(f"\n[Stage 4] Drafting {platform} post text...")
-        post_content = draft_social_post(platform, curated)
+        post_content = draft_social_post(platform, curated, web_article_url=web_article_url)
         
         # Check if generation actually succeeded
         if not post_content or "Error generation failed" in post_content:
@@ -173,18 +187,6 @@ def _run_pipeline(selected_platforms=None, is_autonomous=AUTONOMOUS_MODE):
             print("\n---------------------\n")
             print(f"If you approve this, you can manually copy/paste it to {platform}!")
     
-    # --- Stage 6: Unified Web Hub Feed (genai-pro.com) ---
-    print("\n[Stage 6] Drafting longer-form web brief for genai-pro.com...")
-    web_article = draft_web_article(curated)
-    feed_entry = build_feed_entry(web_article, curated)
-    if is_autonomous:
-        feed_path = publish_to_web_feed(feed_entry)
-        print(f"✅ Published web brief '{feed_entry['slug']}' to {feed_path}")
-    else:
-        os.makedirs("drafts", exist_ok=True)
-        draft_feed_path = publish_to_web_feed(feed_entry, feed_path="drafts/published_feed_draft.json")
-        print(f"🛡️ Saved draft web brief '{feed_entry['slug']}' to {draft_feed_path}")
-
     print("\nTo allow me to post automatically next time, set AUTONOMOUS_MODE=True in your .env file.")
 
 if __name__ == "__main__":

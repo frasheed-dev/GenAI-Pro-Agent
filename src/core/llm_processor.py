@@ -347,7 +347,7 @@ def clean_llm_post_text(text: str) -> str:
     return text
 
 @traced("pipeline.draft_post")
-def draft_social_post(platform, curated_articles):
+def draft_social_post(platform, curated_articles, web_article_url=None):
     """
     Drafts a social media post based on the curated articles, tailored for the given platform.
     """
@@ -470,9 +470,12 @@ def draft_social_post(platform, curated_articles):
         # Defense layer 3: drop any URL the model emitted that is not a curated source link
         text = enforce_allowed_links(text, [a["link"] for a in curated_articles])
         
-        # Append concise attribution footer to all platforms except X (due to char limits)
+        # Append concise attribution + website brief link to all platforms except X (due to char limits)
         if not is_x:
-            footer = "\n\n---\nCurated by GenAI Pro · https://www.genai-pro.com"
+            if web_article_url:
+                footer = f"\n\n---\nRead the full brief on GenAI Pro: {web_article_url}"
+            else:
+                footer = "\n\n---\nCurated by GenAI Pro · https://www.genai-pro.com"
             text += footer
             
         # Apply LinkedIn specific company tags after draft generation is complete
@@ -507,13 +510,18 @@ def draft_social_post(platform, curated_articles):
                 bullets.append(dt)
         bullets_block = "\n".join(bullets[:5])
         
+        read_more = (
+            f"---\nRead the full brief on GenAI Pro: {web_article_url}"
+            if web_article_url
+            else "---\nCurated by GenAI Pro · https://www.genai-pro.com"
+        )
         fallback_text = (
             f"{article['title']}\n\n"
             f"{bullets_block}\n\n"
             f"Key Takeaway: The deployment calculus for engineering teams is moving toward faster, specialized execution.\n\n"
             f"Sources:\n{article.get('link', 'https://genai-pro.com')}\n\n"
             f"#AI #GenerativeAI #Tech #Innovation\n\n"
-            f"---\nCurated by GenAI Pro · https://www.genai-pro.com"
+            f"{read_more}"
         )
         if platform.lower() == "linkedin":
             fallback_text = apply_linkedin_company_tags(fallback_text)
@@ -811,49 +819,64 @@ def _sanitize_web_article(data: dict, allowed_links: list[str]) -> dict:
         "sections": sections,
         "takeaways": [clean(b) for b in data.get("takeaways", []) if str(b).strip()][:5],
         "analyst_note": clean(data.get("analyst_note", "")),
+        "image_query": clean(data.get("image_query", ""))[:60],
     }
 
 
 @traced("pipeline.draft_web_article")
-def draft_web_article(curated_articles: list[dict]) -> dict:
-    """Draft a crisp, tech-journalism editorial brief for genai-pro.com readers."""
+def draft_web_article(curated_articles: list[dict], *, fetch_context: bool = True) -> dict:
+    """Draft a substantive 2-part editorial brief (350-500 words) for genai-pro.com readers."""
     set_attrs(article_count=len(curated_articles or []))
     if not curated_articles:
         return _build_fallback_web_article([])
 
     allowed_links = [a["link"] for a in curated_articles if a.get("link")]
+
+    # Enrich thin RSS summaries with safely sanitized source paragraphs when available
+    source_blocks = []
+    for a in curated_articles:
+        summary = a.get("summary", "")
+        full_excerpt = ""
+        if fetch_context and len(summary) < 600 and a.get("link"):
+            from core.fetcher import fetch_article_context
+
+            full_excerpt = fetch_article_context(a["link"])
+        body_text = full_excerpt if len(full_excerpt) > len(summary) else summary
+        source_blocks.append(f"- {a['title']} ({a['source']}): {body_text} [Link: {a['link']}]")
+
     prompt = (
         "You are a senior technology journalist writing for GenAI Pro (genai-pro.com), in the crisp, concrete style "
         "of Ars Technica and The Pragmatic Engineer.\n\n"
         "EDITORIAL RULES (STRICT):\n"
-        "- Inverted pyramid: open with a sharp `lead` paragraph (2-3 sentences) stating who did what, why it matters now, "
-        "and the concrete detail. Do NOT repeat the headline verbatim.\n"
-        "- In `sections`, write 1-2 short, flowing follow-up paragraphs with `heading` left as an empty string `\"\"` "
-        "(short news briefs read much cleaner without subheadings). NEVER use generic headings like 'What Happened', "
-        "'Technical Breakdown', or 'Why It Matters for Engineering Teams'.\n"
-        "- Proportional depth: NEVER pad thin news with generic corporate filler. If the source only reports a few facts, "
-        "keep the brief tight and honest.\n"
+        "- Target length: 350-500 words total (a rewarding 2-3 minute read) whenever the source context supports it. "
+        "Never invent facts or pad thin sources with corporate filler.\n"
+        "- Inverted pyramid `lead`: 2-3 sharp sentences stating who did what, why it matters now, and the concrete detail.\n"
+        "- `takeaways`: 3-4 distinct, high-signal factual bullet points for busy readers who skim first.\n"
+        "- `sections`: EXACTLY 2 flowing body parts (`heading` MUST be empty string `\"\"` — an editorial photo is placed "
+        "between Part 1 and Part 2). Part 1 unpacks the concrete news, specs, and context (2 short paragraphs separated by "
+        "`\\n\\n`). Part 2 covers technical trade-offs, competitive dynamics, or what engineering teams should watch next "
+        "(1-2 short paragraphs separated by `\\n\\n`).\n"
+        "- `image_query`: 2-4 plain visual keywords for a clean editorial stock photo (e.g., 'data center server room', "
+        "'microchip semiconductor macro', 'software engineer coding dark').\n"
         "- BANNED AI-SLOP PHRASES: 'game-changer', 'revolutionary', 'paradigm shift', 'buckle up', 'rapidly evolving', "
-        "'deployment calculus', 'strategic implications', 'in today\\'s fast-paced', 'it remains to be seen', "
-        "'How will X impact your team\\'s technical roadmap?'.\n"
-        "- Grounding: only cite facts, numbers, and names present in the provided news items. No markdown (**bold**) or HTML.\n\n"
+        "'deployment calculus', 'strategic implications', 'in today\\'s fast-paced', 'it remains to be seen'.\n"
+        "- Grounding: only cite facts, numbers, and names present in the provided source text. No markdown (**bold**) or HTML.\n\n"
         "Return STRICTLY a valid JSON object matching this schema:\n"
         "{\n"
         '  "title": "6-13 word concrete journalistic headline",\n'
-        '  "dek": "1-2 sentence subtitle (110-155 characters) explaining the core shift for readers and search snippets",\n'
-        '  "lead": "2-3 sentence opening paragraph with the key facts and context",\n'
+        '  "dek": "1-2 sentence subtitle (110-155 characters) for homepage cards and search snippets",\n'
+        '  "lead": "2-3 sentence opening paragraph with key facts",\n'
         '  "category": "ONE OF: FOUNDATIONAL MODELS | AI AGENTS | AI HARDWARE | ENTERPRISE AI | RESEARCH & BENCHMARKS | MARKET INTELLIGENCE",\n'
         '  "tags": ["3 to 5 concise topic tags without #"],\n'
+        '  "takeaways": ["3 to 4 distinct, factual key points"],\n'
         '  "sections": [\n'
-        '    {"heading": "", "body": "2-4 concrete, non-repetitive sentences expanding on context, specs, or trade-offs."}\n'
+        '    {"heading": "", "body": "Part 1: 2 crisp paragraphs separated by \\n\\n."},\n'
+        '    {"heading": "", "body": "Part 2: 1-2 crisp paragraphs separated by \\n\\n."}\n'
         "  ],\n"
-        '  "takeaways": ["3 to 4 distinct, factual key points (never duplicating each other)"],\n'
-        '  "analyst_note": "1-2 crisp sentences giving a grounded editorial bottom line (no generic questions)."\n'
+        '  "image_query": "2-4 visual stock photo keywords"\n'
         "}\n\n"
     )
-    prompt += format_untrusted_block([
-        f"- {a['title']} ({a['source']}): {a['summary']} [Link: {a['link']}]" for a in curated_articles
-    ])
+    prompt += format_untrusted_block(source_blocks)
 
     try:
         response = generate_with_retry(prompt)

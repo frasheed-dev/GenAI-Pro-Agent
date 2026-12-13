@@ -1,12 +1,43 @@
+import re
 import time
 from datetime import UTC, datetime, timedelta
 
 import feedparser
+import requests
 
 from core.config import RSS_FEEDS
-from core.security import sanitize_articles
+from core.security import detect_injection, is_safe_link, sanitize_articles, sanitize_text
 from core.state_manager import add_articles, load_state
 from core.telemetry import set_attrs, traced
+
+_PARA_RE = re.compile(r"<p\b[^>]*>(.*?)</p>", re.IGNORECASE | re.DOTALL)
+
+
+def fetch_article_context(url: str, max_chars: int = 2800) -> str:
+    """Safely fetch readable paragraph text from a source article to enrich thin RSS teasers.
+
+    Never raises: returns empty string on paywalls, timeouts, or detected prompt injection.
+    """
+    if not is_safe_link(url):
+        return ""
+    try:
+        res = requests.get(
+            url,
+            headers={"User-Agent": "Mozilla/5.0 (compatible; GenAIProBot/1.0; +https://www.genai-pro.com)"},
+            timeout=6,
+        )
+        if res.status_code != 200 or "html" not in res.headers.get("Content-Type", "").lower():
+            return ""
+        paragraphs = []
+        for match in _PARA_RE.findall(res.text):
+            cleaned = sanitize_text(match, 600)
+            if len(cleaned) >= 45 and not detect_injection(cleaned):
+                paragraphs.append(cleaned)
+            if sum(len(p) for p in paragraphs) >= max_chars:
+                break
+        return " ".join(paragraphs)[:max_chars].strip()
+    except Exception:
+        return ""
 
 
 @traced("pipeline.fetch")

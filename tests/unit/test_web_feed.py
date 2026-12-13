@@ -37,9 +37,10 @@ def test_draft_web_article_parses_llm_json_and_strips_foreign_links(monkeypatch:
     })
     monkeypatch.setattr(llm_processor, "generate_with_retry", lambda _p: llm_processor.LLMResponseWrapper(fake_json))
 
-    article = llm_processor.draft_web_article([
-        {"title": "Anthropic Eval", "source": "Anthropic", "summary": "Eval suite", "link": "https://anthropic.com/evals"}
-    ])
+    article = llm_processor.draft_web_article(
+        [{"title": "Anthropic Eval", "source": "Anthropic", "summary": "Eval suite", "link": "https://anthropic.com/evals"}],
+        fetch_context=False,
+    )
     assert article["title"] == "Anthropic Ships Agent Eval Suite"
     assert "**" not in article["title"]
     assert "evil.example" not in article["dek"] and "[link removed]" in article["dek"]
@@ -53,14 +54,17 @@ def test_draft_web_article_deterministic_fallback(monkeypatch: pytest.MonkeyPatc
         "generate_with_retry",
         lambda _p: (_ for _ in ()).throw(RuntimeError("offline")),
     )
-    article = llm_processor.draft_web_article([
-        {
-            "title": "NVIDIA Launches Rubin Accelerator",
-            "source": "Wired AI",
-            "summary": "288 GB HBM3e per GPU. Cuts latency by 40%.",
-            "link": "https://wired.com/rubin",
-        }
-    ])
+    article = llm_processor.draft_web_article(
+        [
+            {
+                "title": "NVIDIA Launches Rubin Accelerator",
+                "source": "Wired AI",
+                "summary": "288 GB HBM3e per GPU. Cuts latency by 40%.",
+                "link": "https://wired.com/rubin",
+            }
+        ],
+        fetch_context=False,
+    )
     assert article["title"] == "NVIDIA Launches Rubin Accelerator"
     assert article["lead"]
     assert "Enterprise AI adoption increasingly rewards" not in str(article)
