@@ -21,7 +21,7 @@ def slugify(text: str, max_len: int = 72) -> str:
 
 def estimate_read_minutes(article: dict) -> int:
     """Estimate reading time in minutes (~200 wpm, minimum 1)."""
-    chunks = [article.get("title", ""), article.get("dek", ""), article.get("analyst_note", "")]
+    chunks = [article.get("title", ""), article.get("dek", ""), article.get("lead", ""), article.get("analyst_note", "")]
     for sec in article.get("sections", []):
         chunks.append(sec.get("heading", ""))
         chunks.append(sec.get("body", ""))
@@ -60,6 +60,7 @@ def build_feed_entry(
         "published_at": now_iso,
         "title": title,
         "dek": web_article.get("dek", ""),
+        "lead": web_article.get("lead", ""),
         "category": str(web_article.get("category", "MARKET INTELLIGENCE")).upper(),
         "tags": list(web_article.get("tags", []))[:5],
         "read_minutes": estimate_read_minutes(web_article),

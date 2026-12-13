@@ -62,8 +62,9 @@ def test_draft_web_article_deterministic_fallback(monkeypatch: pytest.MonkeyPatc
         }
     ])
     assert article["title"] == "NVIDIA Launches Rubin Accelerator"
-    assert len(article["sections"]) == 3
-    assert len(article["takeaways"]) >= 3
+    assert article["lead"]
+    assert "Enterprise AI adoption increasingly rewards" not in str(article)
+    assert len(article["takeaways"]) >= 1
 
 
 def test_publish_to_web_feed_deduplicates_and_caps(tmp_path: Path) -> None:

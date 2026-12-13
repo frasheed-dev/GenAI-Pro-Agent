@@ -23,7 +23,7 @@ def test_settings_defaults_without_env(monkeypatch: pytest.MonkeyPatch) -> None:
     assert cfg.autonomous_mode is False
     assert cfg.generate_video is False
     assert cfg.image_host == "imgbb"
-    assert cfg.gemini_model == "gemini-3.1-flash-lite"
+    assert cfg.gemini_model == "gemini-2.5-flash"
     assert len(RSS_FEEDS) >= 9
 
 

@@ -46,34 +46,121 @@ class LLMResponseWrapper:
 
 def is_prepayment_error(err_str):
     err_lower = str(err_str).lower()
-    return any(k in err_lower for k in ["prepayment credits", "depleted", "billing", "quota", "resourceexhausted", "429"])
+    return any(k in err_lower for k in ["prepayment credits", "depleted", "billing", "quota", "resourceexhausted", "resource_exhausted", "402", "429"])
+
+
+def _openai_compatible_chat(url: str, token: str, model_id: str, prompt: str, extra_headers: dict | None = None):
+    """Call an OpenAI-compatible chat completions endpoint (GitHub Models, Groq, OpenRouter)."""
+    import requests
+
+    headers = {
+        "Authorization": f"Bearer {token}",
+        "Content-Type": "application/json",
+    }
+    if extra_headers:
+        headers.update(extra_headers)
+
+    res = requests.post(
+        url,
+        headers=headers,
+        json={
+            "model": model_id,
+            "messages": [{"role": "user", "content": prompt}],
+            "max_tokens": 1400,
+            "temperature": 0.4,
+        },
+        timeout=30,
+    )
+    res.raise_for_status()
+    data = res.json()
+    choices = data.get("choices") or []
+    if choices:
+        content = choices[0].get("message", {}).get("content", "")
+        if content:
+            return LLMResponseWrapper(content)
+    return None
+
 
 def generate_with_hf_fallback(prompt):
     """
-    Fallback text generation using Hugging Face Free Inference API (chat_completion) when Gemini prepayment/billing limits are hit.
+    Tier-2 free LLM fallback router (GitHub Models -> Groq -> OpenRouter -> Hugging Face).
+    Preserves function name for backward compatibility with existing callers/tests.
     """
-    hf_token = get_settings().hf_token
-    models = [
-        "meta-llama/Llama-3.1-8B-Instruct",
-        "Qwen/Qwen2.5-Coder-32B-Instruct",
-        "mistralai/Mistral-7B-Instruct-v0.3"
-    ]
-    for m in models:
-        try:
-            print(f"[LLM Fallback] Attempting chat completion via Hugging Face ({m})...")
-            from huggingface_hub import InferenceClient
-            client = InferenceClient(token=hf_token)
-            res = client.chat_completion(
-                messages=[{"role": "user", "content": prompt}],
-                model=m,
-                max_tokens=1024
-            )
-            if res and hasattr(res, 'choices') and len(res.choices) > 0:
-                text_out = res.choices[0].message.content
-                if text_out:
-                    return LLMResponseWrapper(text_out)
-        except Exception as ex:
-            print(f"[LLM Fallback] HF model {m} notice: {ex}")
+    cfg = get_settings()
+
+    # 2a. GitHub Models (built-in GITHUB_TOKEN in GitHub Actions with `models: read`, €0/mo)
+    if cfg.github_token:
+        for model_id in ("openai/gpt-4o-mini", "meta/llama-3.3-70b-instruct"):
+            try:
+                print(f"[LLM Fallback] Attempting GitHub Models ({model_id})...")
+                res = _openai_compatible_chat(
+                    "https://models.github.ai/inference/chat/completions",
+                    cfg.github_token,
+                    model_id,
+                    prompt,
+                )
+                if res:
+                    return res
+            except Exception as ex:
+                print(f"[LLM Fallback] GitHub Models {model_id} notice: {ex}")
+
+    # 2b. Groq Free Tier (1,000+ req/day, €0/mo)
+    if cfg.groq_api_key:
+        for model_id in ("llama-3.3-70b-versatile", "llama-3.1-8b-instant"):
+            try:
+                print(f"[LLM Fallback] Attempting Groq ({model_id})...")
+                res = _openai_compatible_chat(
+                    "https://api.groq.com/openai/v1/chat/completions",
+                    cfg.groq_api_key,
+                    model_id,
+                    prompt,
+                )
+                if res:
+                    return res
+            except Exception as ex:
+                print(f"[LLM Fallback] Groq {model_id} notice: {ex}")
+
+    # 2c. OpenRouter Free Models (€0/mo)
+    if cfg.openrouter_api_key:
+        for model_id in ("meta-llama/llama-3.3-70b-instruct:free", "google/gemma-3-27b-it:free"):
+            try:
+                print(f"[LLM Fallback] Attempting OpenRouter ({model_id})...")
+                res = _openai_compatible_chat(
+                    "https://openrouter.ai/api/v1/chat/completions",
+                    cfg.openrouter_api_key,
+                    model_id,
+                    prompt,
+                    extra_headers={"HTTP-Referer": "https://www.genai-pro.com", "X-Title": "GenAI Pro"},
+                )
+                if res:
+                    return res
+            except Exception as ex:
+                print(f"[LLM Fallback] OpenRouter {model_id} notice: {ex}")
+
+    # 2d. Hugging Face Free Inference
+    hf_token = cfg.hf_token
+    if hf_token:
+        models = [
+            "meta-llama/Llama-3.1-8B-Instruct",
+            "Qwen/Qwen2.5-Coder-32B-Instruct",
+        ]
+        for m in models:
+            try:
+                print(f"[LLM Fallback] Attempting chat completion via Hugging Face ({m})...")
+                from huggingface_hub import InferenceClient
+
+                client = InferenceClient(token=hf_token)
+                res = client.chat_completion(
+                    messages=[{"role": "user", "content": prompt}],
+                    model=m,
+                    max_tokens=1024,
+                )
+                if res and hasattr(res, "choices") and len(res.choices) > 0:
+                    text_out = res.choices[0].message.content
+                    if text_out:
+                        return LLMResponseWrapper(text_out)
+            except Exception as ex:
+                print(f"[LLM Fallback] HF model {m} notice: {ex}")
     return None
 
 def is_unretryable_gemini_error(err_msg: str) -> bool:
@@ -664,47 +751,53 @@ def draft_reel_script(curated_articles):
 
 
 def _build_fallback_web_article(curated_articles: list[dict]) -> dict:
-    """Deterministic zero-API web brief builder used when cloud LLMs are unavailable."""
-    lead = curated_articles[0] if curated_articles else {
+    """Clean, zero-slop deterministic web brief used when all cloud LLMs are unavailable."""
+    lead_art = curated_articles[0] if curated_articles else {
         "title": "Generative AI Industry Update",
-        "summary": "Key developments across foundational models and enterprise AI infrastructure.",
+        "summary": "Recent reporting from primary AI research and engineering feeds.",
         "source": "GenAI Pro",
-        "link": "https://genai-pro.com",
+        "link": "https://www.genai-pro.com",
     }
-    title = lead.get("title", "Generative AI Industry Update")
-    summary = lead.get("summary", "").strip()
+    title = lead_art.get("title", "Generative AI Industry Update").strip()
+    source = lead_art.get("source", "Primary Source").strip()
+    summary = re.sub(r"\s+", " ", lead_art.get("summary", "")).strip()
     meta = build_dynamic_image_metadata(f"{title}: {summary}")
 
-    sents = [s.strip() for s in re.split(r"\.\s+|\.\n", summary) if len(s.strip()) > 12]
-    what_happened = summary if summary else f"{title} was announced by {lead.get('source', 'industry sources')}."
-    tech_body = (
-        " ".join(f"{s}." if not s.endswith(".") else s for s in sents[:3])
-        if sents
-        else f"Engineering teams should evaluate how {title} affects latency, throughput, and deployment cost."
+    sents = [s.strip() for s in re.split(r"(?<=[.!?])\s+", summary) if len(s.strip()) > 15]
+    dek = sents[0] if sents else f"Reported by {source}: {title}."
+    lead_para = (
+        f"According to {source}, {summary}"
+        if summary and summary.lower() != title.lower()
+        else f"{source} reported on {title}. Follow the primary source below for the full technical details."
     )
-    why_body = (
-        "Enterprise AI adoption increasingly rewards architectures that pair measurable accuracy gains "
-        "with predictable inference budgets and clear operational guardrails."
-    )
-    takeaways = [f"{b}." if not b.endswith(".") else b for b in meta.get("carousel_bullets", [])[:3]]
+
+    sections = []
+    if len(sents) > 1:
+        sections.append({"heading": f"Key Details from {source}", "body": " ".join(sents[1:])})
     if len(curated_articles) > 1:
-        takeaways.append(f"Related development: {curated_articles[1].get('title', '')}.")
+        other = curated_articles[1]
+        other_sum = re.sub(r"\s+", " ", other.get("summary", "")).strip()
+        sections.append({
+            "heading": f"Also in Today's Feed: {other.get('title', 'Related Story')}",
+            "body": other_sum or f"Reported by {other.get('source', 'industry sources')}.",
+        })
+
+    takeaways = []
+    for item in curated_articles[:3]:
+        t = item.get("title", "").strip()
+        src = item.get("source", "").strip()
+        if t:
+            takeaways.append(f"{t} ({src})." if src else f"{t}.")
 
     return {
         "title": title,
-        "dek": sents[0] + "." if sents and not sents[0].endswith(".") else (sents[0] if sents else title),
+        "dek": dek,
+        "lead": lead_para,
         "category": meta.get("category", "MARKET INTELLIGENCE"),
         "tags": ["GenAI", "AIEngineering", meta.get("category", "AI").title().replace(" ", "")],
-        "sections": [
-            {"heading": "What Happened", "body": what_happened},
-            {"heading": "Technical Breakdown", "body": tech_body},
-            {"heading": "Why It Matters for Engineering Teams", "body": why_body},
-        ],
+        "sections": sections,
         "takeaways": takeaways,
-        "analyst_note": meta.get(
-            "discussion_question",
-            "Teams shipping production AI should benchmark this shift against current latency and cost baselines.",
-        ),
+        "analyst_note": "",
     }
 
 
@@ -718,6 +811,7 @@ def _sanitize_web_article(data: dict, allowed_links: list[str]) -> dict:
     return {
         "title": clean(data.get("title", "GenAI Pro Brief")),
         "dek": clean(data.get("dek", "")),
+        "lead": clean(data.get("lead", "")),
         "category": str(data.get("category", "MARKET INTELLIGENCE")).upper().strip(),
         "tags": [clean(t).lstrip("#") for t in data.get("tags", []) if str(t).strip()][:5],
         "sections": sections,
@@ -728,32 +822,40 @@ def _sanitize_web_article(data: dict, allowed_links: list[str]) -> dict:
 
 @traced("pipeline.draft_web_article")
 def draft_web_article(curated_articles: list[dict]) -> dict:
-    """Draft a longer-form, structured editorial brief for genai-pro.com readers."""
+    """Draft a crisp, tech-journalism editorial brief for genai-pro.com readers."""
     set_attrs(article_count=len(curated_articles or []))
     if not curated_articles:
         return _build_fallback_web_article([])
 
     allowed_links = [a["link"] for a in curated_articles if a.get("link")]
     prompt = (
-        "You are the lead technical editor for GenAI Pro (genai-pro.com). "
-        "Write a concise, high-signal engineering brief for readers who have 2-3 minutes to read a full web article.\n\n"
-        "TONE & STYLE:\n"
-        "- Direct, analytical, technically credible. Zero hype phrases ('game-changer', 'revolutionary', 'paradigm shift', 'buckle up').\n"
-        "- Only state facts, numbers, and product details grounded in the provided news items. Never invent benchmarks.\n"
-        "- No markdown asterisks (**bold**) or HTML tags inside JSON strings.\n\n"
+        "You are a senior technology journalist writing for GenAI Pro (genai-pro.com), in the crisp, concrete style "
+        "of Ars Technica, The Pragmatic Engineer, and Stratechery.\n\n"
+        "EDITORIAL RULES (STRICT):\n"
+        "- Inverted pyramid: open with a sharp `lead` paragraph (2-3 sentences) stating who did what, why it matters now, "
+        "and the concrete detail. Do NOT repeat the headline verbatim.\n"
+        "- Write 2 (at most 3) natural, STORY-SPECIFIC subheadings in `sections` (e.g., 'Why Vendor Concentration Matters "
+        "for Training Data' or 'How the New Context Architecture Cuts Latency'). NEVER use generic template headings like "
+        "'What Happened', 'Technical Breakdown', 'Why It Matters for Engineering Teams', or 'Introduction'.\n"
+        "- Proportional depth: NEVER pad thin news with generic corporate filler. If the source only reports a few facts, "
+        "write 1-2 short, honest sections instead of repeating the same sentence in different words.\n"
+        "- BANNED AI-SLOP PHRASES: 'game-changer', 'revolutionary', 'paradigm shift', 'buckle up', 'rapidly evolving', "
+        "'deployment calculus', 'strategic implications', 'in today\\'s fast-paced', 'it remains to be seen', "
+        "'How will X impact your team\\'s technical roadmap?'.\n"
+        "- Grounding: only cite facts, numbers, and names present in the provided news items. No markdown (**bold**) or HTML.\n\n"
         "Return STRICTLY a valid JSON object matching this schema:\n"
         "{\n"
-        '  "title": "6-14 word journalistic headline",\n'
-        '  "dek": "1-2 sentence executive subtitle summarizing the core shift",\n'
+        '  "title": "6-13 word concrete journalistic headline",\n'
+        '  "dek": "1-2 sentence subtitle (110-155 characters) explaining the core shift for readers and search snippets",\n'
+        '  "lead": "2-3 sentence opening paragraph with the key facts and context",\n'
         '  "category": "ONE OF: FOUNDATIONAL MODELS | AI AGENTS | AI HARDWARE | ENTERPRISE AI | RESEARCH & BENCHMARKS | MARKET INTELLIGENCE",\n'
         '  "tags": ["3 to 5 concise topic tags without #"],\n'
         '  "sections": [\n'
-        '    {"heading": "What Happened", "body": "2-4 crisp sentences explaining the news factually."},\n'
-        '    {"heading": "Technical Breakdown", "body": "2-4 sentences covering architecture, specs, limits, or trade-offs."},\n'
-        '    {"heading": "Why It Matters for Engineering Teams", "body": "2-3 sentences on practical impact for builders and tech leaders."}\n'
+        '    {"heading": "Story-specific subheading 1", "body": "2-4 concrete, non-repetitive sentences."},\n'
+        '    {"heading": "Story-specific subheading 2", "body": "2-4 concrete sentences on trade-offs, context, or implications."}\n'
         "  ],\n"
-        '  "takeaways": ["3 to 5 crisp, factual bullet takeaways"],\n'
-        '  "analyst_note": "1-2 sentence sharp practitioner perspective or forward-looking question."\n'
+        '  "takeaways": ["3 to 4 distinct, factual bullet points (never duplicating each other)"],\n'
+        '  "analyst_note": "1-2 crisp sentences giving a grounded editorial bottom line (no generic questions)."\n'
         "}\n\n"
     )
     prompt += format_untrusted_block([
@@ -767,7 +869,7 @@ def draft_web_article(curated_articles: list[dict]) -> dict:
         if match:
             text = match.group(0)
         parsed = json.loads(text)
-        if isinstance(parsed, dict) and parsed.get("title") and parsed.get("sections"):
+        if isinstance(parsed, dict) and parsed.get("title") and (parsed.get("lead") or parsed.get("sections")):
             return _sanitize_web_article(parsed, allowed_links)
     except Exception as e:
         print(f"[Web Article] Falling back to deterministic brief builder: {e}")
