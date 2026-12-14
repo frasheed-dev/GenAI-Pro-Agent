@@ -59,6 +59,7 @@ class Settings(BaseSettings):
     # Application Modes
     autonomous_mode: bool = Field(default=False, alias="AUTONOMOUS_MODE")
     generate_video: bool = Field(default=False, alias="GENERATE_VIDEO")
+    generate_carousel: bool = Field(default=False, alias="GENERATE_CAROUSEL")
 
     # Visual engine: "legacy" (Pillow compositor) or "animated" (HTML/SVG -> Playwright -> FFmpeg)
     visual_engine: Literal["legacy", "animated"] = Field(default="legacy", alias="VISUAL_ENGINE")

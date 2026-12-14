@@ -11,6 +11,13 @@ from opentelemetry.sdk.trace.export.in_memory_span_exporter import InMemorySpanE
 from core import llm_processor, telemetry
 
 
+@pytest.fixture(autouse=True)
+def _reset_gemini_circuit_breaker():
+    llm_processor._gemini_disabled_for_run = False
+    yield
+    llm_processor._gemini_disabled_for_run = False
+
+
 @pytest.fixture
 def exporter(monkeypatch: pytest.MonkeyPatch) -> InMemorySpanExporter:
     mem = InMemorySpanExporter()

@@ -13,6 +13,7 @@ from core.web_feed import (
     estimate_read_minutes,
     load_web_feed,
     publish_to_web_feed,
+    save_web_media,
     slugify,
 )
 
@@ -98,3 +99,22 @@ def test_publish_to_web_feed_deduplicates_and_caps(tmp_path: Path) -> None:
     loaded = load_web_feed(feed_file)
     assert len(loaded["articles"]) == 1
     assert loaded["articles"][0]["title"] == "Story 2"
+
+
+def test_save_web_media_converts_and_keeps_square_aspect(tmp_path: Path) -> None:
+    from PIL import Image
+
+    src = tmp_path / "clean_bg.png"
+    Image.new("RGB", (1024, 1024), color=(18, 24, 38)).save(src)
+
+    media_dir = tmp_path / "media"
+    media = save_web_media(src, "test-slug", alt="Clean art", media_dir=media_dir)
+    assert media is not None
+    assert media["type"] == "image"
+    assert media["alt"] == "Clean art"
+    assert media["url"].endswith("/test-slug.jpg")
+
+    saved = media_dir / "test-slug.jpg"
+    assert saved.exists()
+    with Image.open(saved) as out_img:
+        assert out_img.size == (960, 960)

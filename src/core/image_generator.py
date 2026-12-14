@@ -335,12 +335,24 @@ def draw_branding(img, draw, img_width, img_height, font_regular_path, font_awes
     draw.text((li_x, social_y), li_icon, font=font_icons, fill=(255, 255, 255, 230))
     draw.text((li_x + font_icons.getlength(li_icon) + li_gap, social_y), li_text, font=font_social, fill=(255, 255, 255, 230))
 
-def create_news_image(image_prompt, headline, output_path="drafts/news_image.png", force_fallback=False):
+def create_news_image(
+    image_prompt,
+    headline,
+    output_path="drafts/news_image.png",
+    force_fallback=False,
+    clean_bg_output_path=None,
+):
     os.makedirs(os.path.dirname(output_path), exist_ok=True)
     
     img = generate_background(image_prompt, force_fallback=force_fallback)
     if not img:
         img = generate_fallback_background(1080, 1350)
+
+    if clean_bg_output_path:
+        clean_dir = os.path.dirname(clean_bg_output_path)
+        if clean_dir:
+            os.makedirs(clean_dir, exist_ok=True)
+        img.convert("RGB").save(clean_bg_output_path)
         
     img = img.resize((1080, 1350))
     img = img.convert("RGBA")

@@ -9,6 +9,12 @@ from core.security import enforce_allowed_links, format_untrusted_block
 from core.telemetry import set_attrs, span, traced
 
 _gemini_client: genai.Client | None = None
+_gemini_disabled_for_run: bool = False
+
+
+def is_gemini_disabled() -> bool:
+    """Return True if Gemini has already hit an auth/quota failure during this run."""
+    return _gemini_disabled_for_run
 
 
 def _get_gemini_client() -> genai.Client:
@@ -71,7 +77,11 @@ def _openai_compatible_chat(url: str, token: str, model_id: str, prompt: str, ex
         },
         timeout=30,
     )
-    res.raise_for_status()
+    if res.status_code >= 400:
+        snippet = (res.text or "").strip().replace("\n", " ")[:240]
+        raise RuntimeError(f"HTTP {res.status_code} from {url}: {snippet or 'empty body'}")
+    if not (res.text or "").strip():
+        raise RuntimeError(f"Empty response body (HTTP {res.status_code}) from {url}")
     data = res.json()
     choices = data.get("choices") or []
     if choices:
@@ -90,7 +100,11 @@ def generate_with_hf_fallback(prompt):
 
     # 2a. GitHub Models (built-in GITHUB_TOKEN in GitHub Actions with `models: read`, €0/mo)
     if cfg.github_token:
-        for model_id in ("openai/gpt-4o-mini", "meta/llama-3.3-70b-instruct"):
+        gh_headers = {
+            "Accept": "application/vnd.github+json",
+            "X-GitHub-Api-Version": "2022-11-28",
+        }
+        for model_id in ("openai/gpt-4.1-mini", "openai/gpt-4o-mini", "meta/llama-3.3-70b-instruct"):
             try:
                 print(f"[LLM Fallback] Attempting GitHub Models ({model_id})...")
                 res = _openai_compatible_chat(
@@ -98,6 +112,7 @@ def generate_with_hf_fallback(prompt):
                     cfg.github_token,
                     model_id,
                     prompt,
+                    extra_headers=gh_headers,
                 )
                 if res:
                     return res
@@ -181,6 +196,16 @@ def generate_with_retry(prompt, max_retries=5, delay=15):
 
 
 def _generate_with_retry(prompt, max_retries, delay, sp):
+    global _gemini_disabled_for_run
+    if _gemini_disabled_for_run:
+        print("[LLM] Gemini disabled earlier in this run; routing directly to fallback tier...")
+        sp.set_attribute("llm.fallback_reason", "gemini_disabled_for_run")
+        fallback_res = generate_with_hf_fallback(prompt)
+        if fallback_res:
+            sp.set_attribute("llm.tier", "tier2_fallback")
+            return fallback_res
+        raise RuntimeError("Gemini disabled for this run and all fallback tiers failed.")
+
     for attempt in range(max_retries):
         try:
             result = _call_gemini(prompt)
@@ -190,8 +215,9 @@ def _generate_with_retry(prompt, max_retries, delay, sp):
         except Exception as e:
             err_msg = str(e)
             if is_unretryable_gemini_error(err_msg):
+                _gemini_disabled_for_run = True
                 print(f"⚠️ [LLM] Gemini Auth/Quota Error: {err_msg[:120]}...")
-                print("[LLM] Skipping retries and switching to Hugging Face Free Inference API fallback...")
+                print("[LLM] Skipping retries and switching to Tier-2 fallback cascade...")
                 sp.set_attribute("llm.fallback_reason", "auth_or_quota")
                 hf_res = generate_with_hf_fallback(prompt)
                 if hf_res:
@@ -210,6 +236,27 @@ def _generate_with_retry(prompt, max_retries, delay, sp):
                     sp.set_attribute("llm.tier", "huggingface")
                     return hf_res
                 raise e
+
+
+_AI_PRIORITY_RE = re.compile(
+    r"\b(?:ai|genai|llm|llms|agent|agents|agentic|gpt|claude|gemini|openai|anthropic|"
+    r"deepmind|nvidia|mistral|llama|model|models|inference|reasoning|training|transformer|"
+    r"copilot|rag|eval|evals|benchmark|neural|safety)\b",
+    re.IGNORECASE,
+)
+
+
+def _select_ai_relevant_fallback(articles: list[dict], limit: int = 2) -> list[dict]:
+    """Rank fetched articles by GenAI/agentic AI keyword hits so Tier-3 fallback avoids gadget noise."""
+    if not articles:
+        return []
+    scored = []
+    for idx, art in enumerate(articles):
+        text = f"{art.get('title', '')} {art.get('summary', '')}"
+        hits = len(set(m.group(0).lower() for m in _AI_PRIORITY_RE.finditer(text)))
+        scored.append((-hits, idx, art))
+    scored.sort(key=lambda item: (item[0], item[1]))
+    return [item[2] for item in scored[:limit]]
 
 @traced("pipeline.curate")
 def curate_articles(articles):
@@ -247,11 +294,11 @@ def curate_articles(articles):
         
         # Filter the original list based on selected indices
         curated = [articles[i] for i in selected_indices if 0 <= i < len(articles)]
-        return curated if curated else articles[:2]
+        return curated if curated else _select_ai_relevant_fallback(articles, limit=2)
     except Exception as e:
         print(f"Error during curation: {e}")
-        print("⚠️ Curation Fallback: Selecting top 2 fetched articles...")
-        return articles[:2]
+        print("⚠️ Curation Fallback: Selecting top 2 AI-relevant fetched articles...")
+        return _select_ai_relevant_fallback(articles, limit=2)
 
 def apply_linkedin_company_tags(text: str) -> str:
     """
@@ -625,8 +672,11 @@ def generate_image_metadata(post_content):
     Takes the drafted social post and asks Gemini to generate metadata for a 3-slide Carousel Deck.
     Enforces a strict journalistic, objective tone—prohibiting hype words like 'BREAKING AI NEWS'.
     """
-    print("Pausing for 15 seconds to respect Gemini Free Tier rate limits...")
-    time.sleep(15)
+    if not is_gemini_disabled():
+        print("Pausing for 15 seconds to respect Gemini Free Tier rate limits...")
+        time.sleep(15)
+    else:
+        print("[LLM] Gemini bypassed this run — skipping 15s rate-limit pause.")
     
     prompt = (
         "Based on the following social media post, generate metadata for a 3-slide Carousel Deck.\n"
@@ -697,8 +747,11 @@ def draft_reel_script(curated_articles):
     if not curated_articles:
         return None
 
-    print("Pausing for 15 seconds to respect Gemini Free Tier rate limits...")
-    time.sleep(15)
+    if not is_gemini_disabled():
+        print("Pausing for 15 seconds to respect Gemini Free Tier rate limits...")
+        time.sleep(15)
+    else:
+        print("[LLM] Gemini bypassed this run — skipping 15s rate-limit pause.")
 
     prompt = (
         "You are an expert short-form video producer (Instagram Reels/TikTok). "

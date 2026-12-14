@@ -15,7 +15,13 @@ from opentelemetry.trace import Status, StatusCode
 from core.config import AUTONOMOUS_MODE, get_settings
 from core.fetcher import fetch_latest_news
 from core.image_generator import create_carousel_deck, create_news_image
-from core.llm_processor import curate_articles, draft_social_post, draft_web_article, generate_image_metadata
+from core.llm_processor import (
+    curate_articles,
+    draft_social_post,
+    draft_web_article,
+    generate_image_metadata,
+    is_gemini_disabled,
+)
 from core.state_manager import mark_as_published
 from core.telemetry import setup_tracing, shutdown_tracing, span
 from core.video_generator import compile_video, draft_video_script, generate_audio
@@ -67,6 +73,7 @@ def _run_pipeline(selected_platforms=None, is_autonomous=AUTONOMOUS_MODE):
     # --- NEW: Generate Global Image & Carousel Deck ---
     print("\n[Stage 3] Generating universal news image & 3-slide Carousel Deck...")
     image_path = None
+    clean_bg_path = None
     carousel_paths = []
     
     # We ask Gemini to generate metadata based purely on the raw curated news facts
@@ -88,14 +95,16 @@ def _run_pipeline(selected_platforms=None, is_autonomous=AUTONOMOUS_MODE):
             if visual.mp4:
                 print(f"✅ Animated assets ready: {visual.gif} | {visual.mp4}")
         else:
+            clean_bg_path = "drafts/news_bg_clean.png"
             image_path = create_news_image(
                 image_prompt=metadata["image_prompt"],
                 headline=metadata["headline"],
-                output_path="drafts/news_image_universal.png"
+                output_path="drafts/news_image_universal.png",
+                clean_bg_output_path=clean_bg_path,
             )
         
-        # Legacy 3-slide carousel uses AI background generators; skipped in animated mode (€0, no image-gen APIs)
-        if cfg.visual_engine != "animated":
+        # Legacy 3-slide carousel is opt-in (GENERATE_CAROUSEL=true) and skipped in animated mode
+        if cfg.generate_carousel and cfg.visual_engine != "animated":
             carousel_paths = create_carousel_deck(metadata, output_dir="drafts")
             print(f"✅ Generated Carousel Deck: {len(carousel_paths)} slides ready in drafts/")
         
@@ -131,9 +140,10 @@ def _run_pipeline(selected_platforms=None, is_autonomous=AUTONOMOUS_MODE):
     print("\n[Stage 3.8] Drafting full web brief for genai-pro.com...")
     web_article = draft_web_article(curated)
     feed_entry = build_feed_entry(web_article, curated)
+    web_media_source = clean_bg_path if (clean_bg_path and os.path.exists(clean_bg_path)) else image_path
     web_media = fetch_pexels_photo(web_article.get("image_query") or web_article.get("title", ""))
-    if not web_media and image_path and is_autonomous:
-        web_media = save_web_media(image_path, feed_entry["slug"], alt=feed_entry["title"])
+    if not web_media and web_media_source and is_autonomous:
+        web_media = save_web_media(web_media_source, feed_entry["slug"], alt=feed_entry["title"])
     if web_media:
         feed_entry["media"] = web_media
     web_article_url = f"https://www.genai-pro.com/articles/{feed_entry['slug']}"
@@ -147,8 +157,11 @@ def _run_pipeline(selected_platforms=None, is_autonomous=AUTONOMOUS_MODE):
 
     # --- Platform Posting Loop ---
     for platform in platforms:
-        print("\n[Stage 4] Pausing for 15 seconds to respect Gemini Free Tier rate limits...")
-        time.sleep(15)
+        if not is_gemini_disabled():
+            print("\n[Stage 4] Pausing for 15 seconds to respect Gemini Free Tier rate limits...")
+            time.sleep(15)
+        else:
+            print("\n[Stage 4] Gemini bypassed this run — skipping 15s rate-limit pause.")
         
         print(f"\n[Stage 4] Drafting {platform} post text...")
         post_content = draft_social_post(platform, curated, web_article_url=web_article_url)
