@@ -90,3 +90,18 @@ def test_engine_falls_back_to_pillow_when_rendering_fails(monkeypatch: pytest.Mo
     assert result.tier == "pillow"
     assert result.png == fake_png
     assert any("template render failed" in n for n in result.notes)
+
+
+def test_templates_use_obsidian_gold_palette_and_static_chrome() -> None:
+    doc = render_template_html(
+        VisualPayload(
+            headline="How *Agents* Route Calls",
+            template=TEMPLATE_FLOW,
+            bullets=["Step 1", "Step 2", "Step 3"],
+        )
+    )
+    assert "#0D1117" in doc and "#F5B82E" in doc
+    assert '<header class="top">' in doc
+    assert '<h1 class="headline">' in doc
+    assert '<footer class="foot">' in doc
+    assert 'data-step="1"' in doc and 'data-grow="1"' in doc
