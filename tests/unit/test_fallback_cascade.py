@@ -145,3 +145,48 @@ def test_curate_articles_fallback_prioritizes_ai_over_gadget_news(monkeypatch: p
     titles = [a["title"] for a in curated]
     assert "In 2027, Apple could launch smart glasses and so many iPhones" not in titles
     assert len(curated) == 2
+
+
+def test_model_candidates_prepends_override_without_duplicates() -> None:
+    defaults = ("openai/gpt-4.1-mini", "openai/gpt-4o-mini")
+    assert llm_processor._model_candidates(None, defaults) == defaults
+    assert llm_processor._model_candidates("openai/gpt-4o-mini", defaults) == (
+        "openai/gpt-4o-mini",
+        "openai/gpt-4.1-mini",
+    )
+    assert llm_processor._model_candidates("custom/model-x", defaults) == (
+        "custom/model-x",
+        "openai/gpt-4.1-mini",
+        "openai/gpt-4o-mini",
+    )
+
+
+def test_generate_with_hf_fallback_uses_nvidia_nim_with_override(monkeypatch: pytest.MonkeyPatch) -> None:
+    from types import SimpleNamespace
+
+    calls: list[tuple[str, str, str]] = []
+    fake_cfg = SimpleNamespace(
+        github_token=None,
+        github_model=None,
+        groq_api_key=None,
+        groq_model=None,
+        nvidia_api_key="nv-test-key",
+        nvidia_model="custom/nemotron-test",
+        openrouter_api_key=None,
+        openrouter_model=None,
+        hf_token=None,
+        hf_model=None,
+    )
+
+    def fake_chat(url: str, token: str, model_id: str, _prompt: str, **_kwargs):
+        calls.append((url, token, model_id))
+        return llm_processor.LLMResponseWrapper("NVIDIA NIM response")
+
+    monkeypatch.setattr(llm_processor, "get_settings", lambda: fake_cfg)
+    monkeypatch.setattr(llm_processor, "_openai_compatible_chat", fake_chat)
+
+    res = llm_processor.generate_with_hf_fallback("hello")
+    assert res is not None and res.text == "NVIDIA NIM response"
+    assert calls == [
+        ("https://integrate.api.nvidia.com/v1/chat/completions", "nv-test-key", "custom/nemotron-test")
+    ]

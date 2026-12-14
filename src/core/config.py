@@ -32,14 +32,20 @@ class Settings(BaseSettings):
         case_sensitive=False,
     )
 
-    # LLM & Media API Keys
+    # LLM & Media API Keys & Optional Model Overrides
     gemini_api_key: str | None = Field(default=None, alias="GEMINI_API_KEY")
     gemini_model: str = Field(default="gemini-2.5-flash", alias="GEMINI_MODEL")
     gemini_image_model: str = Field(default="gemini-2.5-flash-image", alias="GEMINI_IMAGE_MODEL")
-    groq_api_key: str | None = Field(default=None, alias="GROQ_API_KEY")
-    openrouter_api_key: str | None = Field(default=None, alias="OPENROUTER_API_KEY")
     github_token: str | None = Field(default=None, alias="GITHUB_TOKEN")
+    github_model: str | None = Field(default=None, alias="GITHUB_MODEL")
+    groq_api_key: str | None = Field(default=None, alias="GROQ_API_KEY")
+    groq_model: str | None = Field(default=None, alias="GROQ_MODEL")
+    nvidia_api_key: str | None = Field(default=None, alias="NVIDIA_API_KEY")
+    nvidia_model: str | None = Field(default=None, alias="NVIDIA_MODEL")
+    openrouter_api_key: str | None = Field(default=None, alias="OPENROUTER_API_KEY")
+    openrouter_model: str | None = Field(default=None, alias="OPENROUTER_MODEL")
     hf_token: str | None = Field(default=None, alias="HF_TOKEN")
+    hf_model: str | None = Field(default=None, alias="HF_MODEL")
     pexels_api_key: str | None = Field(default=None, alias="PEXELS_API_KEY")
     together_api_key: str | None = Field(default=None, alias="TOGETHER_API_KEY")
     pollinations_api_key: str | None = Field(default=None, alias="POLLINATIONS_API_KEY")

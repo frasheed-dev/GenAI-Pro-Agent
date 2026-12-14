@@ -1,4 +1,5 @@
 import os
+import re
 from io import BytesIO
 from urllib.parse import quote
 
@@ -49,14 +50,33 @@ def generate_fallback_background(width=1080, height=1350):
     img = Image.alpha_composite(img, glow_overlay)
     return img.convert("RGB")
 
+_IMAGE_PROMPT_NOISE_RE = re.compile(
+    r"\b(?:for\s+text\s+contrast|text\s+contrast|no\s+text|no\s+words|no\s+letters|"
+    r"no\s+typography|no\s+captions|no\s+watermarks|no\s+titles|no\s+logos)\b",
+    re.IGNORECASE,
+)
+
+
+def sanitize_image_prompt(prompt: str) -> str:
+    """Strip quoted strings and negative text triggers that cause diffusion models to render ghost text."""
+    cleaned = re.sub(r'["\'][^"\']*["\']', "", str(prompt or ""))
+    cleaned = _IMAGE_PROMPT_NOISE_RE.sub("", cleaned)
+    cleaned = re.sub(r"\s*,\s*,+", ", ", cleaned)
+    cleaned = re.sub(r"\s+", " ", cleaned).strip(" ,.")
+    suffix = "minimalist flat editorial illustration, purely visual geometric composition, quiet dark lower foreground, unbranded, wordless"
+    if not cleaned:
+        return suffix
+    if "wordless" not in cleaned.lower():
+        cleaned = f"{cleaned}, {suffix}"
+    return cleaned
+
+
 def generate_background(prompt, width=1080, height=1350, force_fallback=False):
     if force_fallback:
         print("⚡ Force Fallback requested: Skipping AI services and using programmatic dark bluish background.")
         return generate_fallback_background(width, height)
 
-    # Append strict negative text rules to ensure AI image generators never render ghost text in artwork
-    negative_suffix = ", flat editorial digital illustration, no text, no words, no letters, no typography, no captions, no watermarks, no titles, no logos"
-    clean_prompt = prompt if "no text" in prompt.lower() else f"{prompt}{negative_suffix}"
+    clean_prompt = sanitize_image_prompt(prompt)
 
     from core.config import get_settings
 

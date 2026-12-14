@@ -91,9 +91,17 @@ def _openai_compatible_chat(url: str, token: str, model_id: str, prompt: str, ex
     return None
 
 
+def _model_candidates(override: str | None, defaults: tuple[str, ...]) -> tuple[str, ...]:
+    """Prepend an optional env model override without duplicating default candidates."""
+    cleaned = (override or "").strip()
+    if not cleaned:
+        return defaults
+    return (cleaned, *(m for m in defaults if m != cleaned))
+
+
 def generate_with_hf_fallback(prompt):
     """
-    Tier-2 free LLM fallback router (GitHub Models -> Groq -> OpenRouter -> Hugging Face).
+    Tier-2 free LLM fallback router (GitHub Models -> Groq -> NVIDIA NIM -> OpenRouter -> Hugging Face).
     Preserves function name for backward compatibility with existing callers/tests.
     """
     cfg = get_settings()
@@ -104,7 +112,11 @@ def generate_with_hf_fallback(prompt):
             "Accept": "application/vnd.github+json",
             "X-GitHub-Api-Version": "2022-11-28",
         }
-        for model_id in ("openai/gpt-4.1-mini", "openai/gpt-4o-mini", "meta/llama-3.3-70b-instruct"):
+        gh_models = _model_candidates(
+            cfg.github_model,
+            ("openai/gpt-4.1-mini", "openai/gpt-4o-mini", "meta/llama-3.3-70b-instruct"),
+        )
+        for model_id in gh_models:
             try:
                 print(f"[LLM Fallback] Attempting GitHub Models ({model_id})...")
                 res = _openai_compatible_chat(
@@ -121,7 +133,11 @@ def generate_with_hf_fallback(prompt):
 
     # 2b. Groq Free Tier (1,000+ req/day, €0/mo)
     if cfg.groq_api_key:
-        for model_id in ("llama-3.3-70b-versatile", "llama-3.1-8b-instant"):
+        groq_models = _model_candidates(
+            cfg.groq_model,
+            ("openai/gpt-oss-120b", "llama-3.3-70b-versatile", "llama-3.1-8b-instant"),
+        )
+        for model_id in groq_models:
             try:
                 print(f"[LLM Fallback] Attempting Groq ({model_id})...")
                 res = _openai_compatible_chat(
@@ -135,9 +151,33 @@ def generate_with_hf_fallback(prompt):
             except Exception as ex:
                 print(f"[LLM Fallback] Groq {model_id} notice: {ex}")
 
-    # 2c. OpenRouter Free Models (€0/mo)
+    # 2c. NVIDIA NIM Free Credits (OpenAI-compatible endpoint)
+    if cfg.nvidia_api_key:
+        nvidia_models = _model_candidates(
+            cfg.nvidia_model,
+            ("nvidia/llama-3.1-nemotron-70b-instruct", "meta/llama-3.3-70b-instruct"),
+        )
+        for model_id in nvidia_models:
+            try:
+                print(f"[LLM Fallback] Attempting NVIDIA NIM ({model_id})...")
+                res = _openai_compatible_chat(
+                    "https://integrate.api.nvidia.com/v1/chat/completions",
+                    cfg.nvidia_api_key,
+                    model_id,
+                    prompt,
+                )
+                if res:
+                    return res
+            except Exception as ex:
+                print(f"[LLM Fallback] NVIDIA NIM {model_id} notice: {ex}")
+
+    # 2d. OpenRouter Free Models (€0/mo)
     if cfg.openrouter_api_key:
-        for model_id in ("meta-llama/llama-3.3-70b-instruct:free", "google/gemma-3-27b-it:free"):
+        openrouter_models = _model_candidates(
+            cfg.openrouter_model,
+            ("meta-llama/llama-3.3-70b-instruct:free", "google/gemma-3-27b-it:free"),
+        )
+        for model_id in openrouter_models:
             try:
                 print(f"[LLM Fallback] Attempting OpenRouter ({model_id})...")
                 res = _openai_compatible_chat(
@@ -152,14 +192,14 @@ def generate_with_hf_fallback(prompt):
             except Exception as ex:
                 print(f"[LLM Fallback] OpenRouter {model_id} notice: {ex}")
 
-    # 2d. Hugging Face Free Inference
+    # 2e. Hugging Face Free Inference
     hf_token = cfg.hf_token
     if hf_token:
-        models = [
-            "meta-llama/Llama-3.1-8B-Instruct",
-            "Qwen/Qwen2.5-Coder-32B-Instruct",
-        ]
-        for m in models:
+        hf_models = _model_candidates(
+            cfg.hf_model,
+            ("meta-llama/Llama-3.1-8B-Instruct", "Qwen/Qwen2.5-Coder-32B-Instruct"),
+        )
+        for m in hf_models:
             try:
                 print(f"[LLM Fallback] Attempting chat completion via Hugging Face ({m})...")
                 from huggingface_hub import InferenceClient
@@ -574,6 +614,33 @@ def draft_social_post(platform, curated_articles, web_article_url=None):
             fallback_text = apply_linkedin_company_tags(fallback_text)
         return fallback_text
 
+def _build_wordless_visual_prompt(category: str, clean_title: str) -> str:
+    """Map story keywords into a pure visual metaphor without leaking headlines or negative-text triggers."""
+    text = f"{category} {clean_title}".lower()
+    if any(k in text for k in ("chip", "gpu", "silicon", "semiconductor", "hardware", "processor")):
+        subject = "Interlocking geometric microchips, crisp metallic circuit pathways, and layered translucent silicon wafers suspended in deep space"
+    elif any(k in text for k in ("robot", "drone", "embodied", "humanoid", "delivery", "vehicle")):
+        subject = "Sleek minimalist geometric robotic silhouette traversing abstract architectural grid planes with glowing sensor arcs"
+    elif any(k in text for k in ("glass", "glasses", "headset", "wearable", "vision", "optics")):
+        subject = "Sleek minimalist geometric optical lenses floating above subtle concentric light rings and prism refraction rays"
+    elif any(k in text for k in ("shield", "security", "safety", "cyber", "attack", "defense", "trust", "law")):
+        subject = "Translucent geometric prism shield surrounded by interlocking orbital rings and calm protective light beams"
+    elif any(k in text for k in ("agent", "workflow", "orchestration", "pipeline", "copilot", "node")):
+        subject = "Interconnected luminous geometric nodes and clean curved signal trajectories forming a balanced constellation"
+    elif any(k in text for k in ("model", "llm", "reasoning", "benchmark", "weights", "training", "context")):
+        subject = "Layered crystalline polyhedra and ascending geometric light pillars representing structured computation"
+    elif any(k in text for k in ("cloud", "datacenter", "server", "enterprise", "cluster", "infrastructure")):
+        subject = "Minimalist isometric obsidian glass monoliths linked by fine warm amber fiber optic arcs"
+    else:
+        subject = "Abstract geometric obsidian monoliths and smooth luminous orbital arcs under calm studio lighting"
+
+    return (
+        f"{subject}, deep midnight navy, electric teal, and warm amber palette, "
+        "quiet dark uncluttered lower foreground, flat geometric editorial illustration, "
+        "clean matte finish, purely visual, unbranded, wordless"
+    )
+
+
 def build_dynamic_image_metadata(post_content: str) -> dict:
     """
     Dynamically extracts a story-specific headline, visual image prompt, category, and bullet takeaways
@@ -635,13 +702,8 @@ def build_dynamic_image_metadata(post_content: str) -> dict:
     else:
         category = "MARKET INTELLIGENCE"
         
-    # Dynamic Story-Specific Image Prompt (reflects the real news, never repetitive server racks!)
-    image_prompt = (
-        f"Editorial flat digital illustration representing {clean_title}. "
-        f"Futuristic clean tech atmosphere with deep navy, electric teal, and subtle amber accents. "
-        f"Strong geometric silhouettes, lower 40% darker for text contrast. "
-        f"No text, no words, no letters, no typography, no watermarks, no titles, no logos"
-    )
+    # Dynamic wordless visual metaphor (reflects the topic without headline leakage or ghost-text triggers)
+    image_prompt = _build_wordless_visual_prompt(category, clean_title)
     
     # Dynamic Bullets from summary
     bullets = []
@@ -687,9 +749,11 @@ def generate_image_metadata(post_content):
         "1. 'headline': A punchy 8-12 word headline capturing the primary factual news. "
         "Wrap 1 or 2 core keywords in asterisks for visual highlight (e.g., 'Meta Adjusts *AI Agent* Roadmap Amid *Latency Limits*').\n\n"
         "2. 'category': A 2-3 word neutral, professional category tag in uppercase (e.g., 'ENTERPRISE AI ANALYSIS', 'LLM BENCHMARKS', 'FOUNDATIONAL MODELS', 'AI INFRASTRUCTURE').\n\n"
-        "3. 'image_prompt': A 60-100 word visual description for an AI image generator depicting ONE concrete subject related to the news. "
-        "Flat editorial illustration style with deep navy, teal, and amber accents. Lower 40% darker for text contrast. "
-        "CRITICAL NEGATIVE RULE: Do NOT include any words, text, letters, titles, or typography in the image_prompt or generated artwork. The artwork MUST be purely visual objects and sceneries with zero text.\n\n"
+        "3. 'image_prompt': A 50-80 word purely visual scene description of ONE concrete physical or geometric metaphor "
+        "in flat editorial illustration style (deep midnight navy, electric teal, and warm amber palette, with a quiet "
+        "darker uncluttered lower third). STRICT RULES: describe ONLY abstract objects, light, and composition; NEVER "
+        "quote headlines, name companies/products, depict screens/signs/posters/books/UI panels, mention the word 'text' "
+        "(do not write 'for text contrast'), or append negative word lists like 'no text'; end with 'purely visual, unbranded, wordless'.\n\n"
         "4. 'carousel_bullets': An array of EXACTLY 3 short, factual takeaway bullet points summarizing key details for Slide 2 (10-18 words per bullet).\n\n"
         "5. 'discussion_question': A single thought-provoking, analytical question for Slide 3 inviting executive discussion (e.g., 'How will this roadmap shift impact your team's Q3 deployment plans?').\n\n"
         f"Post Content:\n{format_untrusted_block([post_content])}\n"
@@ -820,8 +884,11 @@ def _build_fallback_web_article(curated_articles: list[dict]) -> dict:
 
     sents = [s.strip() for s in re.split(r"(?<=[.!?])\s+", summary) if len(s.strip()) > 15]
     dek = sents[0] if sents else f"Reported by {source}: {title}."
+    normalized_summary = summary
+    if summary.startswith(("These ", "This ", "The ", "A ", "An ", "It ", "They ", "Researchers ", "Engineers ", "Developers ", "Users ", "Companies ")):
+        normalized_summary = summary[0].lower() + summary[1:]
     lead_para = (
-        f"According to {source}, {summary}"
+        f"According to {source}, {normalized_summary}"
         if summary and summary.lower() != title.lower()
         else f"{source} reported on {title}. Follow the primary source below for the full technical details."
     )
