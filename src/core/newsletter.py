@@ -162,12 +162,14 @@ def send_digest_via_resend(
     text_body: str,
     *,
     api_key: str | None,
-    audience_id: str | None,
+    segment_id: str | None = None,
+    audience_id: str | None = None,
     from_email: str = "GenAI Pro <briefing@genai-pro.com>",
 ) -> bool:
-    """Create and trigger a Resend audience broadcast; returns False cleanly if unconfigured."""
-    if not api_key or not audience_id:
-        print("[Newsletter] RESEND_API_KEY or RESEND_AUDIENCE_ID not set — skipping live send (HTML preview only).")
+    """Create and send a Resend segment broadcast; returns False cleanly if unconfigured."""
+    target_segment = segment_id or audience_id
+    if not api_key or not target_segment:
+        print("[Newsletter] RESEND_API_KEY or RESEND_SEGMENT_ID not set — skipping live send (HTML preview only).")
         return False
 
     headers = {
@@ -178,30 +180,19 @@ def send_digest_via_resend(
         f"{RESEND_API_BASE}/broadcasts",
         headers=headers,
         json={
-            "audience_id": audience_id,
+            "segment_id": target_segment,
             "from": from_email,
             "subject": subject,
             "html": html_body,
             "text": text_body,
+            "send": True,
         },
         timeout=15,
     )
     if create_res.status_code >= 400:
-        raise RuntimeError(f"Resend create broadcast failed ({create_res.status_code}): {create_res.text[:240]}")
+        raise RuntimeError(f"Resend broadcast failed ({create_res.status_code}): {create_res.text[:240]}")
 
-    broadcast_id = (create_res.json() or {}).get("id")
-    if not broadcast_id:
-        raise RuntimeError("Resend broadcast creation returned no broadcast ID.")
-
-    send_res = requests.post(
-        f"{RESEND_API_BASE}/broadcasts/{broadcast_id}/send",
-        headers=headers,
-        json={},
-        timeout=15,
-    )
-    if send_res.status_code >= 400:
-        raise RuntimeError(f"Resend send broadcast failed ({send_res.status_code}): {send_res.text[:240]}")
-
+    broadcast_id = (create_res.json() or {}).get("id") or "queued"
     print(f"[Newsletter] ✅ Broadcast '{broadcast_id}' queued via Resend.")
     return True
 
@@ -228,6 +219,7 @@ def main(argv: list[str] | None = None) -> int:
             html_body,
             text_body,
             api_key=cfg.resend_api_key,
+            segment_id=cfg.resend_segment_id,
             audience_id=cfg.resend_audience_id,
             from_email=cfg.newsletter_from_email,
         )

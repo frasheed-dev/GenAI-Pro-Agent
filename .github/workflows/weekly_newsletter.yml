@@ -35,10 +35,12 @@ jobs:
       - name: Compile Weekly Briefing (and send if configured)
         env:
           RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
+          RESEND_SEGMENT_ID: ${{ secrets.RESEND_SEGMENT_ID }}
           RESEND_AUDIENCE_ID: ${{ secrets.RESEND_AUDIENCE_ID }}
           NEWSLETTER_FROM_EMAIL: ${{ secrets.NEWSLETTER_FROM_EMAIL }}
         run: |
-          if [ -n "$RESEND_API_KEY" ] && [ -n "$RESEND_AUDIENCE_ID" ] && [ "${{ inputs.dry_run }}" != "true" ]; then
+          TARGET_SEG="${RESEND_SEGMENT_ID:-$RESEND_AUDIENCE_ID}"
+          if [ -n "$RESEND_API_KEY" ] && [ -n "$TARGET_SEG" ] && [ "${{ inputs.dry_run }}" != "true" ]; then
             PYTHONPATH=src uv run --no-sync python -m core.newsletter --days 7 --limit 5 --output drafts/newsletter_latest.html --send
           else
             PYTHONPATH=src uv run --no-sync python -m core.newsletter --days 7 --limit 5 --output drafts/newsletter_latest.html

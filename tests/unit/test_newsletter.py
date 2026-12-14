@@ -54,7 +54,7 @@ def test_send_digest_via_resend_skips_without_keys_and_sends_when_configured(
 ) -> None:
     assert (
         newsletter.send_digest_via_resend(
-            "Sub", "<html/>", "txt", api_key=None, audience_id=None
+            "Sub", "<html/>", "txt", api_key=None, segment_id=None
         )
         is False
     )
@@ -72,8 +72,6 @@ def test_send_digest_via_resend_skips_without_keys_and_sends_when_configured(
 
     def fake_post(url: str, json=None, **_kwargs):
         calls.append((url, json or {}))
-        if url.endswith("/broadcasts"):
-            return FakeResp(200, {"id": "bc_123"})
         return FakeResp(200, {"id": "bc_123"})
 
     monkeypatch.setattr(newsletter.requests, "post", fake_post)
@@ -82,8 +80,10 @@ def test_send_digest_via_resend_skips_without_keys_and_sends_when_configured(
         "<html/>",
         "Plain text",
         api_key="re_test_key",
-        audience_id="aud_123",
+        segment_id="seg_123",
     )
     assert sent is True
+    assert len(calls) == 1
     assert calls[0][0] == "https://api.resend.com/broadcasts"
-    assert calls[1][0] == "https://api.resend.com/broadcasts/bc_123/send"
+    assert calls[0][1]["segment_id"] == "seg_123"
+    assert calls[0][1]["send"] is True

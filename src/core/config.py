@@ -83,6 +83,7 @@ class Settings(BaseSettings):
     # Publishing, Newsletter & Image Hosting
     make_webhook_url: str | None = Field(default=None, alias="MAKE_WEBHOOK_URL")
     resend_api_key: str | None = Field(default=None, alias="RESEND_API_KEY")
+    resend_segment_id: str | None = Field(default=None, alias="RESEND_SEGMENT_ID")
     resend_audience_id: str | None = Field(default=None, alias="RESEND_AUDIENCE_ID")
     newsletter_from_email: str = Field(
         default="GenAI Pro <briefing@genai-pro.com>",
