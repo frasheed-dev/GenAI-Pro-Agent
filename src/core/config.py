@@ -46,6 +46,9 @@ class Settings(BaseSettings):
     openrouter_model: str | None = Field(default=None, alias="OPENROUTER_MODEL")
     hf_token: str | None = Field(default=None, alias="HF_TOKEN")
     hf_model: str | None = Field(default=None, alias="HF_MODEL")
+    local_llm_base_url: str | None = Field(default=None, alias="LOCAL_LLM_BASE_URL")
+    local_llm_api_key: str = Field(default="local", alias="LOCAL_LLM_API_KEY")
+    local_llm_model: str | None = Field(default=None, alias="LOCAL_LLM_MODEL")
     pexels_api_key: str | None = Field(default=None, alias="PEXELS_API_KEY")
     together_api_key: str | None = Field(default=None, alias="TOGETHER_API_KEY")
     pollinations_api_key: str | None = Field(default=None, alias="POLLINATIONS_API_KEY")
@@ -66,6 +69,7 @@ class Settings(BaseSettings):
     autonomous_mode: bool = Field(default=False, alias="AUTONOMOUS_MODE")
     generate_video: bool = Field(default=False, alias="GENERATE_VIDEO")
     generate_carousel: bool = Field(default=False, alias="GENERATE_CAROUSEL")
+    agentic_self_critique: bool = Field(default=True, alias="AGENTIC_SELF_CRITIQUE")
 
     # Visual engine: "legacy" (Pillow compositor) or "animated" (HTML/SVG -> Playwright -> FFmpeg)
     visual_engine: Literal["legacy", "animated"] = Field(default="legacy", alias="VISUAL_ENGINE")

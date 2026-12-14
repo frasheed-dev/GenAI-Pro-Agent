@@ -58,7 +58,14 @@ def parse_judge_output(raw: str) -> JudgeResult:
 
 
 def default_llm_call(prompt: str) -> str:
-    from core.llm_processor import extract_text, generate_with_retry
+    from core.config import get_settings
+    from core.llm_processor import _openai_compatible_chat, extract_text, generate_with_retry
+
+    cfg = get_settings()
+    if cfg.local_llm_base_url and cfg.local_llm_model:
+        endpoint = f"{cfg.local_llm_base_url.rstrip('/')}/chat/completions"
+        res = _openai_compatible_chat(endpoint, cfg.local_llm_api_key, cfg.local_llm_model, prompt)
+        return extract_text(res) if res else ""
 
     return extract_text(generate_with_retry(prompt, max_retries=2))
 

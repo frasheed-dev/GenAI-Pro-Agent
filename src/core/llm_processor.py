@@ -547,6 +547,7 @@ def draft_social_post(platform, curated_articles, web_article_url=None):
     ])
 
     print(f"Asking Gemini to draft the {platform.capitalize()} post...")
+    allowed_links = [a["link"] for a in curated_articles]
     try:
         response = generate_with_retry(prompt)
         text = extract_text(response).strip()
@@ -555,7 +556,25 @@ def draft_social_post(platform, curated_articles, web_article_url=None):
         text = clean_llm_post_text(text)
 
         # Defense layer 3: drop any URL the model emitted that is not a curated source link
-        text = enforce_allowed_links(text, [a["link"] for a in curated_articles])
+        text = enforce_allowed_links(text, allowed_links)
+
+        # Phase 5.1: Bounded runtime do-and-judge self-critique pass
+        if get_settings().agentic_self_critique:
+            from core.critic import revise_social_post_if_needed
+
+            source_text = "\n".join(
+                f"- {a.get('title', '')} ({a.get('source', '')}): {a.get('summary', '')}" for a in curated_articles
+            )
+            text, revised = revise_social_post_if_needed(
+                platform,
+                text,
+                source_text,
+                allowed_links,
+                llm_call=lambda p: extract_text(generate_with_retry(p, max_retries=2)),
+                postprocess=lambda t: enforce_allowed_links(clean_llm_post_text(t), allowed_links),
+            )
+            if revised:
+                print(f"[Critic] Revised {platform} post after self-critique check.")
         
         # Append concise attribution + website brief link to all platforms except X (due to char limits)
         if not is_x:
@@ -980,7 +999,9 @@ def draft_web_article(curated_articles: list[dict], *, fetch_context: bool = Tru
         "'microchip semiconductor macro', 'software engineer coding dark').\n"
         "- BANNED AI-SLOP PHRASES: 'game-changer', 'revolutionary', 'paradigm shift', 'buckle up', 'rapidly evolving', "
         "'deployment calculus', 'strategic implications', 'in today\\'s fast-paced', 'it remains to be seen'.\n"
-        "- Grounding: only cite facts, numbers, and names present in the provided source text. No markdown (**bold**) or HTML.\n\n"
+        "- Grounding: only cite facts, numbers, and names present in the provided source text. No markdown (**bold**) or HTML.\n"
+        "- Concise prose (Elements of Style): omit needless words, prefer active voice and concrete verbs/numbers over vague qualifiers, "
+        "and cut hedging filler ('it is worth noting', 'in order to', 'essentially', 'actually').\n\n"
         "Return STRICTLY a valid JSON object matching this schema:\n"
         "{\n"
         '  "title": "6-13 word concrete journalistic headline",\n'
@@ -1006,7 +1027,23 @@ def draft_web_article(curated_articles: list[dict], *, fetch_context: bool = Tru
             text = match.group(0)
         parsed = json.loads(text)
         if isinstance(parsed, dict) and parsed.get("title") and (parsed.get("lead") or parsed.get("sections")):
-            return _sanitize_web_article(parsed, allowed_links)
+            sanitized = _sanitize_web_article(parsed, allowed_links)
+            if get_settings().agentic_self_critique:
+                from core.critic import revise_web_article_if_needed
+
+                def _parse_revised(raw_json: str) -> dict | None:
+                    data = json.loads(raw_json)
+                    return _sanitize_web_article(data, allowed_links) if isinstance(data, dict) else None
+
+                sanitized, revised = revise_web_article_if_needed(
+                    sanitized,
+                    "\n".join(source_blocks),
+                    llm_call=lambda p: extract_text(generate_with_retry(p, max_retries=2)),
+                    parse_and_sanitize=_parse_revised,
+                )
+                if revised:
+                    print("[Critic] Revised web article brief after self-critique check.")
+            return sanitized
     except Exception as e:
         print(f"[Web Article] Falling back to deterministic brief builder: {e}")
 

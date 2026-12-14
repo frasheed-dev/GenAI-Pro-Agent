@@ -1,10 +1,43 @@
 import os
 import random
+import re
 import subprocess
 
 from core.kinetic_captions import generate_kinetic_captions
 from core.llm_processor import extract_text, generate_with_retry
 from core.security import format_untrusted_block
+
+# Spoken pronunciation map for AI acronyms/terms passed to TTS engines (non-destructive to source copy)
+PRONUNCIATION_LEXICON: dict[str, str] = {
+    "QLoRA": "Q LoRA",
+    "LoRA": "Low Rah",
+    "vLLM": "V L L M",
+    "GGUF": "G G U F",
+    "Qwen": "Chwen",
+    "OpenAI": "Open A I",
+    "GenAI": "Gen A I",
+    "LLMs": "L L Ms",
+    "LLM": "L L M",
+    "RAG": "R A G",
+    "MCP": "M C P",
+    "CUDA": "Cooda",
+    "NVIDIA": "Envidia",
+    "HBM3e": "H B M 3 E",
+    "FP8": "F P 8",
+    "OTel": "O Tell",
+    "PyTorch": "Pie Torch",
+    "arXiv": "Archive",
+}
+
+
+def apply_pronunciation_lexicon(text: str, lexicon: dict[str, str] | None = None) -> str:
+    """Replace technical AI acronyms/terms with TTS-friendly spoken forms using exact word boundaries."""
+    mapping = lexicon if lexicon is not None else PRONUNCIATION_LEXICON
+    if not text or not mapping:
+        return text
+    ordered = sorted(mapping, key=len, reverse=True)
+    pattern = re.compile(r"\b(" + "|".join(re.escape(k) for k in ordered) + r")\b")
+    return pattern.sub(lambda m: mapping[m.group(1)], text)
 
 # The two voices approved by the user
 VOICES = [
@@ -104,81 +137,94 @@ def parse_vtt_to_whisper_json(vtt_path):
     return {"segments": segments}
 
 def generate_audio(text, output_path="drafts/voiceover.mp3", subs_path="drafts/subs.ass"):
-    """Uses edge-tts CLI to generate audio/vtt, then converts to Kinetic ASS captions."""
+    """Uses edge-tts CLI with pronunciation lexicon & voice fallback, then converts to Kinetic ASS captions."""
+    spoken_text = apply_pronunciation_lexicon(text)
     voice = random.choice(VOICES)
-    print(f"[Video Engine] Selected Voice: {voice}")
-    
-    os.makedirs(os.path.dirname(output_path), exist_ok=True)
-    
-    vtt_path = subs_path.replace('.ass', '.vtt')
-    
+    voice_attempts = [voice] + [v for v in VOICES if v != voice]
+
+    out_dir = os.path.dirname(output_path)
+    if out_dir:
+        os.makedirs(out_dir, exist_ok=True)
+
+    vtt_path = subs_path.replace(".ass", ".vtt")
+
     import sys
+
     python_exe = sys.executable
-    command = [
-        python_exe, "-m", "edge_tts",
-        "--text", text,
-        "--voice", voice,
-        "--write-media", output_path,
-        "--write-subtitles", vtt_path
-    ]
-    
-    print("[Video Engine] Calling Edge TTS CLI...")
-    subprocess.run(command, check=True)
-    
+    last_err: subprocess.CalledProcessError | None = None
+    for idx, active_voice in enumerate(voice_attempts):
+        print(f"[Video Engine] Selected Voice: {active_voice}")
+        command = [
+            python_exe, "-m", "edge_tts",
+            "--text", spoken_text,
+            "--voice", active_voice,
+            "--write-media", output_path,
+            "--write-subtitles", vtt_path,
+        ]
+        try:
+            print("[Video Engine] Calling Edge TTS CLI...")
+            subprocess.run(command, check=True)
+            last_err = None
+            break
+        except subprocess.CalledProcessError as exc:
+            last_err = exc
+            if idx < len(voice_attempts) - 1:
+                print(f"[Video Engine] TTS voice {active_voice} failed ({exc}); retrying with fallback voice...")
+
+    if last_err is not None:
+        raise last_err
+
     print("[Video Engine] Interpolating VTT to Word-Level JSON...")
     whisper_json = parse_vtt_to_whisper_json(vtt_path)
-    
+
     print("[Video Engine] Generating Kinetic ASS Captions...")
-    generate_kinetic_captions(whisper_json, subs_path, style='karaoke', platform='tiktok')
-    
+    generate_kinetic_captions(whisper_json, subs_path, style="karaoke", platform="tiktok")
+
     return output_path, subs_path
 
-def compile_video(image_path, audio_path, subs_path, output_path="drafts/final_video.mp4"):
-    """
-    Uses ffmpeg to combine image, audio, live waveform, and dynamic center captions.
-    """
-    print("[Video Engine] Stitching image, audio, waveform, and dynamic captions...")
-    
-    # Ensure paths are absolute so ffmpeg doesn't get confused
+
+def build_ffmpeg_command(image_path, audio_path, subs_path, output_path="drafts/final_video.mp4") -> list[str]:
+    """Build FFmpeg args combining -14 LUFS loudness mastering, waveform overlay, and kinetic captions."""
     img_abs = os.path.abspath(image_path)
     aud_abs = os.path.abspath(audio_path)
     out_abs = os.path.abspath(output_path)
-    
-    # Convert backslashes to forward slashes for the subtitle path.
-    # VERY IMPORTANT: FFmpeg on Windows fails to parse absolute paths in ASS/subtitles filters 
-    # if they contain spaces. Use the relative path to bypass the bug.
-    sub_rel = subs_path.replace('\\', '/')
-    
-    # Use the system path for ffmpeg to support both Windows and Linux Github Actions
-    FFMPEG_PATH = "ffmpeg"
-    
-    # Complex Filter Graph:
-    # 1. Create waveform
-    # 2. Overlay waveform below logo (x=40, y=90)
-    # 3. Burn Kinetic ASS Subtitles using the 'ass' filter!
+
+    # Use forward slashes for the relative ASS subtitle path so FFmpeg parses Windows paths cleanly.
+    sub_rel = subs_path.replace("\\", "/")
+
     filter_complex = (
-        f"[1:a]showwaves=s=300x50:mode=cline:colors=white[wave];"
+        f"[1:a]loudnorm=I=-14:TP=-1.5:LRA=11,asplit=2[a_wave][a_norm];"
+        f"[a_wave]showwaves=s=300x50:mode=cline:colors=white[wave];"
         f"[0:v][wave]overlay=40:90[v_out];"
         f"[v_out]ass='{sub_rel}'[final]"
     )
-    
-    command = [
-        FFMPEG_PATH, "-y",
+
+    return [
+        "ffmpeg", "-y",
         "-loop", "1",
         "-i", img_abs,
         "-i", aud_abs,
         "-filter_complex", filter_complex,
         "-map", "[final]",
-        "-map", "1:a",
+        "-map", "[a_norm]",
         "-c:v", "libx264",
         "-tune", "stillimage",
         "-c:a", "aac",
         "-b:a", "192k",
         "-pix_fmt", "yuv420p",
         "-shortest",
-        out_abs
+        out_abs,
     ]
-    
+
+
+def compile_video(image_path, audio_path, subs_path, output_path="drafts/final_video.mp4"):
+    """
+    Uses ffmpeg to combine image, -14 LUFS mastered audio, live waveform, and dynamic center captions.
+    """
+    print("[Video Engine] Stitching image, -14 LUFS audio, waveform, and dynamic captions...")
+    command = build_ffmpeg_command(image_path, audio_path, subs_path, output_path)
+    out_abs = command[-1]
+
     try:
         result = subprocess.run(command, capture_output=True)
         if result.returncode == 0:
