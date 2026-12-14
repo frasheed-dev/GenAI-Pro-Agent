@@ -24853,13 +24853,23 @@
         "source": "TechCrunch AI",
         "published_date": "2026-12-13T16:00:00+00:00",
         "discovered_at": "2026-12-13T23:51:43.674346+00:00",
-        "status": "PENDING"
+        "status": "PUBLISHED",
+        "publish_history": {
+            "facebook": "2026-12-14T01:27:12.803560+00:00",
+            "linkedin": "2026-12-14T01:27:28.724259+00:00"
+        },
+        "updated_at": "2026-12-14T01:27:28.724273+00:00"
     },
     "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/": {
         "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
         "source": "TechCrunch AI",
         "published_date": "2026-12-13T15:00:00+00:00",
         "discovered_at": "2026-12-13T23:51:43.674349+00:00",
-        "status": "PENDING"
+        "status": "PUBLISHED",
+        "publish_history": {
+            "facebook": "2026-12-14T01:27:12.818293+00:00",
+            "linkedin": "2026-12-14T01:27:28.738623+00:00"
+        },
+        "updated_at": "2026-12-14T01:27:28.738631+00:00"
     }
 }
