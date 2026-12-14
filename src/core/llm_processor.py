@@ -624,7 +624,7 @@ def draft_social_post(platform, curated_articles, web_article_url=None):
         fallback_text = (
             f"{article['title']}\n\n"
             f"{bullets_block}\n\n"
-            f"Key Takeaway: The deployment calculus for engineering teams is moving toward faster, specialized execution.\n\n"
+            f"Key Takeaway: Engineering teams should evaluate the concrete benchmarks, latency, and integration trade-offs in the primary report below.\n\n"
             f"Sources:\n{article.get('link', 'https://genai-pro.com')}\n\n"
             f"#AI #GenerativeAI #Tech #Innovation\n\n"
             f"{read_more}"

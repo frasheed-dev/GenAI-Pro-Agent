@@ -8,17 +8,44 @@ from typing import Literal
 from pydantic import Field, field_validator
 from pydantic_settings import BaseSettings, SettingsConfigDict
 
-# Target RSS Feeds
+# Target RSS Feeds (verified live HTTP 200 sources)
 RSS_FEEDS: dict[str, str] = {
+    # Tier 1 — Primary AI Labs & Cloud Engineering Blogs
     "OpenAI": "https://openai.com/news/rss.xml",
-    "Anthropic": "https://www.anthropic.com/feed.xml",
+    "Anthropic": "https://news.google.com/rss/search?q=site:anthropic.com/news+when:14d&hl=en-US&gl=US&ceid=US:en",
+    "Google DeepMind": "https://deepmind.google/blog/rss.xml",
     "Google AI": "https://blog.research.google/feeds/posts/default?alt=rss",
-    "TechCrunch AI": "https://techcrunch.com/category/artificial-intelligence/feed/",
-    "VentureBeat AI": "https://venturebeat.com/category/ai/feed/",
-    "The Verge AI": "https://www.theverge.com/rss/artificial-intelligence/index.xml",
-    "Wired AI": "https://www.wired.com/feed/category/ai/latest/rss",
-    "AI News": "https://www.artificialintelligence-news.com/feed/",
+    "Hugging Face Blog": "https://huggingface.co/blog/feed.xml",
+    "NVIDIA Blog": "https://blogs.nvidia.com/feed/",
+    "AWS ML Blog": "https://aws.amazon.com/blogs/machine-learning/feed/",
+    # Tier 2 — Credible Wire & Technical Journalism
+    "Reuters": "https://news.google.com/rss/search?q=site:reuters.com+(AI+OR+OpenAI+OR+Anthropic+OR+NVIDIA)+when:3d&hl=en-US&gl=US&ceid=US:en",
+    "Ars Technica AI": "https://arstechnica.com/ai/feed/",
     "MIT Tech Review AI": "https://www.technologyreview.com/topic/artificial-intelligence/feed/",
+    "The Decoder": "https://the-decoder.com/feed/",
+    "Simon Willison": "https://simonwillison.net/atom/everything/",
+    # Tier 3 — General Tech Coverage (capped per run)
+    "The Verge AI": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+    "TechCrunch AI": "https://techcrunch.com/category/artificial-intelligence/feed/",
+}
+
+# Credibility weights used alongside freshness to keep primary labs & wires ahead of general blogs
+SOURCE_PRIORITY: dict[str, int] = {
+    "OpenAI": 3,
+    "Anthropic": 3,
+    "Google DeepMind": 3,
+    "Google AI": 3,
+    "Hugging Face Blog": 3,
+    "Hugging Face Papers": 3,
+    "NVIDIA Blog": 3,
+    "AWS ML Blog": 3,
+    "Reuters": 2,
+    "Ars Technica AI": 2,
+    "MIT Tech Review AI": 2,
+    "The Decoder": 2,
+    "Simon Willison": 2,
+    "The Verge AI": 1,
+    "TechCrunch AI": 1,
 }
 
 

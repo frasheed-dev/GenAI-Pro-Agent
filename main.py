@@ -161,7 +161,8 @@ def _run_pipeline(selected_platforms=None, is_autonomous=AUTONOMOUS_MODE):
             print("\n[Stage 4] Pausing for 15 seconds to respect Gemini Free Tier rate limits...")
             time.sleep(15)
         else:
-            print("\n[Stage 4] Gemini bypassed this run — skipping 15s rate-limit pause.")
+            print("\n[Stage 4] Gemini bypassed this run — pausing 3s to respect Tier-2 rate limits...")
+            time.sleep(3)
         
         print(f"\n[Stage 4] Drafting {platform} post text...")
         post_content = draft_social_post(platform, curated, web_article_url=web_article_url)
