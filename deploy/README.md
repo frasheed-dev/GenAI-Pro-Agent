@@ -3,6 +3,8 @@
 This guide deploys the containerized agent as a serverless **GCP Cloud Run Job** triggered by **Cloud Scheduler**, backed by **Google Cloud Storage** (`STATE_BACKEND=gcs`), **Secret Manager**, and **Cloud Trace** (`OTEL_EXPORTER=gcp`).
 
 > **Cost profile:** At 3 runs/day (~30–60 s each, 1 vCPU / 1 GiB), execution falls well inside the GCP Cloud Run + Cloud Scheduler + GCS Always Free quotas (**€0/month**).
+>
+> **No local `gcloud` required:** Open **[GCP Cloud Shell](https://shell.cloud.google.com/)** (`gcloud`, `sed`, and `git` are pre-installed), clone the repo (`git clone https://github.com/frasheed-dev/GenAI-Pro-Agent.git && cd GenAI-Pro-Agent`), and run every command below directly from Cloud Shell.
 
 ---
 
@@ -59,7 +61,7 @@ gcloud projects add-iam-policy-binding "${PROJECT_ID}" \
 ## 3. Store Secrets in Secret Manager
 
 ```bash
-for NAME in GEMINI_API_KEY HF_TOKEN MAKE_WEBHOOK_URL IMGBB_API_KEY; do
+for NAME in GEMINI_API_KEY GROQ_API_KEY HF_TOKEN MAKE_WEBHOOK_URL IMGBB_API_KEY; do
   gcloud secrets create "${NAME}" --replication-policy="automatic" 2>/dev/null || true
   gcloud secrets add-iam-policy-binding "${NAME}" \
     --member="serviceAccount:${SA_EMAIL}" \
@@ -68,6 +70,7 @@ done
 
 # Add secret values (avoid shell history by reading from stdin or files)
 printf '%s' "$GEMINI_API_KEY"   | gcloud secrets versions add GEMINI_API_KEY --data-file=-
+printf '%s' "$GROQ_API_KEY"     | gcloud secrets versions add GROQ_API_KEY --data-file=-
 printf '%s' "$HF_TOKEN"         | gcloud secrets versions add HF_TOKEN --data-file=-
 printf '%s' "$MAKE_WEBHOOK_URL" | gcloud secrets versions add MAKE_WEBHOOK_URL --data-file=-
 printf '%s' "$IMGBB_API_KEY"    | gcloud secrets versions add IMGBB_API_KEY --data-file=-
@@ -95,8 +98,11 @@ Replace `YOUR_GCP_PROJECT_ID` in `deploy/cloudrun-job.yaml` (or render via `sed`
 sed "s/YOUR_GCP_PROJECT_ID/${PROJECT_ID}/g" deploy/cloudrun-job.yaml > /tmp/cloudrun-job.rendered.yaml
 gcloud run jobs replace /tmp/cloudrun-job.rendered.yaml --region="${REGION}"
 
-# Smoke test one manual execution
-gcloud run jobs execute genai-pro-agent --region="${REGION}" --wait
+# Safe dry-run smoke test first (verifies GCS state, Groq/LLM & Cloud Trace without social posts)
+gcloud run jobs execute genai-pro-agent --region="${REGION}" --update-env-vars=AUTONOMOUS_MODE=false --wait
+
+# Optional: full live execution once verified
+# gcloud run jobs execute genai-pro-agent --region="${REGION}" --wait
 ```
 
 Create a Cloud Scheduler trigger (00:00, 10:00, 20:00 UTC):

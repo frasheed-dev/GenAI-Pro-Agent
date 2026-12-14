@@ -42,6 +42,11 @@ spec:
                     secretKeyRef:
                       name: GEMINI_API_KEY
                       key: latest
+                - name: GROQ_API_KEY
+                  valueFrom:
+                    secretKeyRef:
+                      name: GROQ_API_KEY
+                      key: latest
                 - name: HF_TOKEN
                   valueFrom:
                     secretKeyRef:
