@@ -80,8 +80,14 @@ class Settings(BaseSettings):
     together_api_key: str | None = Field(default=None, alias="TOGETHER_API_KEY")
     pollinations_api_key: str | None = Field(default=None, alias="POLLINATIONS_API_KEY")
 
-    # Publishing & Image Hosting
+    # Publishing, Newsletter & Image Hosting
     make_webhook_url: str | None = Field(default=None, alias="MAKE_WEBHOOK_URL")
+    resend_api_key: str | None = Field(default=None, alias="RESEND_API_KEY")
+    resend_audience_id: str | None = Field(default=None, alias="RESEND_AUDIENCE_ID")
+    newsletter_from_email: str = Field(
+        default="GenAI Pro <briefing@genai-pro.com>",
+        alias="NEWSLETTER_FROM_EMAIL",
+    )
     image_host: Literal["imgbb", "dropbox", "catbox"] = Field(default="imgbb", alias="IMAGE_HOST")
     imgbb_api_key: str | None = Field(default=None, alias="IMGBB_API_KEY")
     dropbox_access_token: str | None = Field(default=None, alias="DROPBOX_ACCESS_TOKEN")

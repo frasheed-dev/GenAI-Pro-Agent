@@ -1,0 +1,52 @@
+name: Weekly Newsletter Digest
+
+on:
+  schedule:
+    # Weekly Sunday briefing at 14:00 UTC
+    - cron: '0 14 * * 0'
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: 'Preview HTML artifact only without sending email broadcast'
+        required: false
+        default: true
+        type: boolean
+
+permissions:
+  contents: read
+
+jobs:
+  weekly-digest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v5
+
+      - name: Install uv
+        uses: astral-sh/setup-uv@v6
+        with:
+          enable-cache: true
+
+      - name: Install Python dependencies
+        run: uv sync --frozen --no-dev
+
+      - name: Compile Weekly Briefing (and send if configured)
+        env:
+          RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
+          RESEND_AUDIENCE_ID: ${{ secrets.RESEND_AUDIENCE_ID }}
+          NEWSLETTER_FROM_EMAIL: ${{ secrets.NEWSLETTER_FROM_EMAIL }}
+        run: |
+          if [ -n "$RESEND_API_KEY" ] && [ -n "$RESEND_AUDIENCE_ID" ] && [ "${{ inputs.dry_run }}" != "true" ]; then
+            PYTHONPATH=src uv run --no-sync python -m core.newsletter --days 7 --limit 5 --output drafts/newsletter_latest.html --send
+          else
+            PYTHONPATH=src uv run --no-sync python -m core.newsletter --days 7 --limit 5 --output drafts/newsletter_latest.html
+          fi
+
+      - name: Upload Newsletter HTML Preview
+        uses: actions/upload-artifact@v4
+        with:
+          name: weekly-newsletter-preview
+          path: drafts/newsletter_latest.html
+          retention-days: 14
