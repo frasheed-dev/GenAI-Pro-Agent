@@ -24871,5 +24871,17 @@
             "linkedin": "2026-12-14T01:27:28.738623+00:00"
         },
         "updated_at": "2026-12-14T01:27:28.738631+00:00"
+    },
+    "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/": {
+        "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+        "source": "MIT Tech Review AI",
+        "published_date": "2026-12-14T10:00:00+00:00",
+        "discovered_at": "2026-12-14T15:22:59.018401+00:00",
+        "status": "PUBLISHED",
+        "publish_history": {
+            "facebook": "2026-12-14T15:24:26.170951+00:00",
+            "linkedin": "2026-12-14T15:24:28.309645+00:00"
+        },
+        "updated_at": "2026-12-14T15:24:28.309664+00:00"
     }
 }

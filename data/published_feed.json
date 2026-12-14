@@ -1,8 +1,54 @@
 {
   "version": 1,
   "site": "https://genai-pro.com",
-  "updated_at": "2026-12-14T01:26:56.814498+00:00",
+  "updated_at": "2026-12-14T15:24:17.538562+00:00",
   "articles": [
+    {
+      "id": "2026-12-14-pharma-pays-millions-for-ai-clones-of-real-doctors",
+      "slug": "2026-12-14-pharma-pays-millions-for-ai-clones-of-real-doctors",
+      "published_at": "2026-12-14T15:24:17.522857+00:00",
+      "title": "Pharma Pays Millions for AI Clones of Real Doctors",
+      "dek": "Startups train digital twins of physicians for $500‑hour interviews, letting drug makers poll thousands of doctor personas for a fraction of traditional market‑research costs.",
+      "lead": "Startups such as Brox are paying doctors $500 an hour to build AI clones that mimic their prescribing habits. Pharma giants like Pfizer buy access to these digital twins for $2 million a year, using them to query treatment preferences at scale. The model promises faster, cheaper insight but hinges on how faithfully the clones reproduce real doctors’ judgments.",
+      "category": "ENTERPRISE AI",
+      "tags": [
+        "AI doctor clones",
+        "pharma market research",
+        "digital twins",
+        "healthcare AI",
+        "startup funding"
+      ],
+      "read_minutes": 2,
+      "sections": [
+        {
+          "heading": "",
+          "body": "The business hinges on turning a physician’s expertise into a conversational AI model. Doctors sit for an hour‑long interview, then continue training via phone calls with an AI agent. In exchange, oncologists earn roughly $3,000 per clone and dermatologists a bit less, while the startups charge pharmaceutical firms up to $2 million a year for unlimited access to the resulting digital twins. Brox, the most visible player, reports over 1,000 doctors on its platform and counts Pfizer among its customers. The clones are queried on everything from preferred cancer regimens to prescribing patterns for GLP‑1 drugs, giving pharma a rapid, cost‑effective alternative to traditional market‑research panels that cost billions annually.\n\nBeyond Brox, a wave of simulation startups—Simile, Aaru, and others—have secured hundreds of millions in funding to expand AI‑driven population modeling. They market the ability to simulate not only physicians but also patient subgroups, such as vaccine skeptics and migraine sufferers. The promise is a “super‑rapid” research loop: companies can test messaging, dosing strategies, or new indications by polling thousands of virtual experts in minutes rather than weeks of in‑person interviews."
+        },
+        {
+          "heading": "",
+          "body": "Technical and ethical concerns loom large. Fidelity remains unproven; a clone may echo a doctor’s past statements but could misrepresent responses to novel scenarios, undermining the value of the data. Bias in the training interview—whether the physician is candid or constrained—can propagate into the model, skewing market insights. Competitors may seek to differentiate by integrating real‑time clinical data or by offering transparent validation metrics, raising the bar for accuracy.\n\nEngineering teams building these twins must grapple with data privacy, consent, and the regulatory landscape around synthetic medical opinions. As pharma leans more on AI‑driven research, the industry will watch for rigorous validation studies that demonstrate a clone’s predictive power before the model becomes a standard market‑research tool."
+        }
+      ],
+      "takeaways": [
+        "Brox has signed up more than 1,000 physicians, paying oncologists about $3,000 each to train a clone and slightly less for dermatologists.",
+        "Pharma clients pay $2 million annually for top‑tier access to the doctor clones, enabling rapid polling on drugs ranging from cancer therapies to GLP‑1 weight‑loss agents.",
+        "Simile, Aaru and similar startups have attracted hundreds of millions of dollars in venture capital to build population‑scale AI simulations for research.",
+        "The core risk is fidelity: early studies show it is hard to confirm whether a clone’s responses reliably predict a real doctor’s choices on novel questions."
+      ],
+      "analyst_note": "",
+      "sources": [
+        {
+          "name": "MIT Tech Review AI",
+          "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+          "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/"
+        }
+      ],
+      "media": {
+        "url": "https://raw.githubusercontent.com/frasheed-dev/GenAI-Pro-Agent/main/data/media/2026-12-14-pharma-pays-millions-for-ai-clones-of-real-doctors.jpg",
+        "type": "image",
+        "alt": "Pharma Pays Millions for AI Clones of Real Doctors"
+      }
+    },
     {
       "id": "2026-12-14-there-s-more-to-the-ai-viking-slop-that-s-circulating-the-internet",
       "slug": "2026-12-14-there-s-more-to-the-ai-viking-slop-that-s-circulating-the-internet",
