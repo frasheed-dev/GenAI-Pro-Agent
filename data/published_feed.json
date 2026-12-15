@@ -1,8 +1,59 @@
 {
   "version": 1,
   "site": "https://genai-pro.com",
-  "updated_at": "2026-12-14T15:24:17.538562+00:00",
+  "updated_at": "2026-12-15T07:10:20.937858+00:00",
   "articles": [
+    {
+      "id": "2026-12-15-openai-s-skydive-and-google-s-gemini-agent-debut-as-ai-powered-desktop-a",
+      "slug": "2026-12-15-openai-s-skydive-and-google-s-gemini-agent-debut-as-ai-powered-desktop-a",
+      "published_at": "2026-12-15T07:10:20.918996+00:00",
+      "title": "OpenAI’s Skydive and Google’s Gemini Agent debut as AI‑powered desktop assistants",
+      "dek": "OpenAI rolls Skydive out to macOS Pro users while Google launches the free Gemini Agent in its app, each promising real‑time, cross‑app automation for everyday workflows.",
+      "lead": "OpenAI introduced Skydive, a voice‑ and text‑driven interface that manipulates macOS apps at more than ten times the speed of prior ChatGPT computer‑use features. At the same time, Google began rolling the Gemini Agent to Gemini app users in the US, Canada, Australia and South Korea, letting the assistant read email, edit Drive files and even pay bills on command. Both launches aim to shift AI from chat‑only to hands‑on productivity tools.",
+      "category": "AI AGENTS",
+      "tags": [
+        "OpenAI",
+        "Google",
+        "AI assistants",
+        "productivity",
+        "GPT-6"
+      ],
+      "read_minutes": 3,
+      "sections": [
+        {
+          "heading": "",
+          "body": "Skydive turns natural language into mouse clicks, keystrokes and on‑screen annotations. Users launch it from a new icon in the bottom‑left corner of the ChatGPT desktop client, then dictate or type tasks ranging from “apply a layer mask in Photoshop” to “compile a weekly report in Sheets.” The system begins work on the first step while the user continues describing the request, and it can pause, redraw overlays, or change text colors on the fly. OpenAI cites a ten‑fold speed improvement over its earlier computer‑use capability, a gain attributed to faster model inference and tighter alignment in the GPT‑6 family.\n\nGoogle’s Gemini Agent builds a continuous conversation that persists across mobile, web, macOS and Windows. After opting into Personal Intelligence, the agent can read and send email, pull documents from Drive, schedule calendar events, and even complete purchases with Google Pay. Android users receive beta support for sending messages through Google Messages, and the agent can retrieve passwords from Google Password Manager when a login screen appears. Proactive alerts—such as reminding a user of an unpaid invoice—appear automatically, and users can override behavior with a single corrective prompt."
+        },
+        {
+          "heading": "",
+          "body": "From an engineering perspective, Skydive’s real‑time overlay demands low‑latency screen capture and input injection pipelines, which may limit its near‑term rollout to macOS where Apple’s accessibility APIs are well‑documented. Porting to Windows will require comparable hooks and could expose a larger attack surface, so security audits will be critical.\n\nGoogle’s approach leans on its existing cloud infrastructure and the Agent Compute Engine, allowing the heavy model work to stay off‑device while the client handles UI actions. The trade‑off is increased reliance on network connectivity and the need for granular privacy controls, especially as the agent can act on email and payment data. Teams building similar assistants should watch how OpenAI balances on‑device responsiveness with cloud inference, and how Google’s permission model scales across its ecosystem."
+        }
+      ],
+      "takeaways": [
+        "Skydive is available today in the ChatGPT desktop app for macOS to all Pro users outside the EEA, UK and Switzerland, and to Business Premium users worldwide.",
+        "The interface leverages the GPT‑6 model family to execute screen actions, overlay graphics, and switch between voice and text without waiting for a full request.",
+        "Google’s Gemini Agent launches in the Gemini app for four regions, integrating with Personal Intelligence to access Gmail, Drive, Calendar, Messages and Google Pay after user permission.",
+        "Both agents operate inside secure virtual machines; OpenAI emphasizes real‑time feedback loops, while Google highlights proactive suggestions and credential handling via Password Manager."
+      ],
+      "analyst_note": "",
+      "sources": [
+        {
+          "name": "OpenAI",
+          "title": "Meet Skydive",
+          "url": "https://openai.com/index/meet-skydive"
+        },
+        {
+          "name": "Ars Technica AI",
+          "title": "The free Gemini Agent begins rolling out in Gemini app today",
+          "url": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/"
+        }
+      ],
+      "media": {
+        "url": "https://raw.githubusercontent.com/frasheed-dev/GenAI-Pro-Agent/main/data/media/2026-12-15-openai-s-skydive-and-google-s-gemini-agent-debut-as-ai-powered-desktop-a.jpg",
+        "type": "image",
+        "alt": "OpenAI’s Skydive and Google’s Gemini Agent debut as AI‑powered desktop assistants"
+      }
+    },
     {
       "id": "2026-12-14-pharma-pays-millions-for-ai-clones-of-real-doctors",
       "slug": "2026-12-14-pharma-pays-millions-for-ai-clones-of-real-doctors",
