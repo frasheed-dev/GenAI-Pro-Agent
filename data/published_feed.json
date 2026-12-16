@@ -1,8 +1,59 @@
 {
   "version": 1,
   "site": "https://genai-pro.com",
-  "updated_at": "2026-12-15T07:10:20.937858+00:00",
+  "updated_at": "2026-12-16T04:35:10.374233+00:00",
   "articles": [
+    {
+      "id": "2026-12-16-google-opens-gemini-ai-on-macos-and-expands-free-pilot-for-scientific-re",
+      "slug": "2026-12-16-google-opens-gemini-ai-on-macos-and-expands-free-pilot-for-scientific-re",
+      "published_at": "2026-12-16T04:35:10.302666+00:00",
+      "title": "Google opens Gemini AI on macOS and expands free pilot for scientific research",
+      "dek": "Gemini models are now free for desktop tasks on Macs in the US, India, Japan and Korea, while a separate pilot lets over 10,000 scientists use the same agents for quantum proofs and protein design.",
+      "lead": "Google announced that Gemini’s computer‑use feature is free for personal macOS users in four countries, letting the model pull data from PDFs, edit images and draft listings without a subscription. At the same time DeepMind released new case studies showing more than 10,000 researchers in a free‑access pilot using Gemini agents to verify quantum proofs, predict protein structures and accelerate open‑source simulations.",
+      "category": "ENTERPRISE AI",
+      "tags": [
+        "Gemini",
+        "Google AI",
+        "scientific research",
+        "desktop automation",
+        "free access"
+      ],
+      "read_minutes": 2,
+      "sections": [
+        {
+          "heading": "",
+          "body": "Google’s Gemini app for macOS now runs in a background window that shows a live preview of generated output. Users can ask the model to pull specifications from a PDF and populate web forms, compare shipping quotes, batch‑edit portrait files, or scan a folder of photos to draft resale listings. The update also adds chat‑file creation, side‑by‑side previews of generated documents, and direct connections to Apple’s Mail, Notes, Reminders, Calendar and Messages apps. The feature, which launched last month for paid tiers, is free for personal accounts in the United States, India, Japan and Korea.\n\nIn parallel, DeepMind published case studies of its Gemini agents deployed through the Google Antigravity platform. Researchers in quantum physics, enzyme engineering and materials science are using the agents to write analysis scripts, run simulations and validate results against formal proofs. The pilot, now open to more than 10,000 scientists at no cost, reports faster turnaround on open‑source simulators—days instead of weeks—and higher accuracy in protein‑structure predictions that feed wet‑lab experiments."
+        },
+        {
+          "heading": "",
+          "body": "The desktop rollout lowers the barrier for everyday productivity, but teams should monitor latency and privacy implications of sending local file content to a cloud model. Enterprises may need to enforce data‑handling policies when using Gemini for confidential documents.\n\nFor research groups, the free pilot demonstrates how agentic AI can offload repetitive coding and data‑processing steps, yet the underlying scientific validation still relies on domain experts. Future updates that tighten integration with lab instrumentation or provide on‑premise model variants could further reduce dependence on external compute resources."
+        }
+      ],
+      "takeaways": [
+        "Gemini’s macOS app now offers free computer‑use capabilities for users over 18 in the US, India, Japan and Korea, adding PDF spec extraction, batch photo editing and live Google Docs/Sheets editing.",
+        "The free desktop feature replaces a paid‑only rollout that previously required AI Plus, Pro or Ultra subscriptions.",
+        "DeepMind’s Gemini pilot includes more than 10,000 scientists who employ agentic workflows for formally verified quantum proofs, protein‑structure prediction and open‑source simulation speed‑ups.",
+        "Both releases emphasize integration with native apps—Mail, Notes, Reminders, Calendar and Messages on macOS—and with Windows features like local‑folder access and screen sharing."
+      ],
+      "analyst_note": "",
+      "sources": [
+        {
+          "name": "Google DeepMind",
+          "title": "How Gemini 4 is helping scientists accelerate their research",
+          "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/"
+        },
+        {
+          "name": "The Verge AI",
+          "title": "Gemini’s computer use is now free on Mac",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free"
+        }
+      ],
+      "media": {
+        "url": "https://raw.githubusercontent.com/frasheed-dev/GenAI-Pro-Agent/main/data/media/2026-12-16-google-opens-gemini-ai-on-macos-and-expands-free-pilot-for-scientific-re.jpg",
+        "type": "image",
+        "alt": "Google opens Gemini AI on macOS and expands free pilot for scientific research"
+      }
+    },
     {
       "id": "2026-12-15-openai-s-skydive-and-google-s-gemini-agent-debut-as-ai-powered-desktop-a",
       "slug": "2026-12-15-openai-s-skydive-and-google-s-gemini-agent-debut-as-ai-powered-desktop-a",
