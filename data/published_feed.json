@@ -1,8 +1,59 @@
 {
   "version": 1,
   "site": "https://genai-pro.com",
-  "updated_at": "2026-12-16T04:35:10.374233+00:00",
+  "updated_at": "2026-12-16T19:44:13.164154+00:00",
   "articles": [
+    {
+      "id": "2026-12-16-meta-rolls-out-muse-ai-assistant-beta-on-its-smart-glasses",
+      "slug": "2026-12-16-meta-rolls-out-muse-ai-assistant-beta-on-its-smart-glasses",
+      "published_at": "2026-12-16T19:44:13.147249+00:00",
+      "title": "Meta rolls out Muse AI assistant beta on its smart glasses",
+      "dek": "Meta begins US beta of Muse on Ray‑Ban and Oakley smart glasses, letting users trigger tasks and switch assistants, but key features and privacy safeguards remain limited.",
+      "lead": "Meta has started a US beta of Muse, its conversational AI, on Ray‑Ban Meta and Oakley smart glasses. The rollout lets users wake the glasses with Muse’s name and issue commands such as setting reminders or adding calendar events. The beta is limited to a core set of experiences and excludes music integration, live AI, autocapture and navigation.",
+      "category": "AI AGENTS",
+      "tags": [
+        "Meta",
+        "Muse",
+        "smart glasses",
+        "AI assistant",
+        "beta rollout"
+      ],
+      "read_minutes": 2,
+      "sections": [
+        {
+          "heading": "",
+          "body": "Meta’s beta launch targets a focused set of use cases. Users can say “Hey Muse” to activate the assistant, then ask the glasses to set a sale reminder while browsing a store window, request the next step in a travel plan, or add an event spotted on a flyer to their calendar. Muse can continue a task across devices, for example editing a document on the glasses and reviewing changes on a phone. The feature is limited to Ray‑Ban Meta Gen 2, Gen 3, Ray‑Ban Meta Audio, Oakley Meta HSTN and Vanguard frames.\n\nThe rollout omits several high‑profile capabilities. Music integration, Live AI, autocapture and navigation experiences are not yet supported. Users must choose between Muse and Meta AI in the glasses settings, as only one assistant can be active at a time. Early testing by The Verge notes that the Muse Spark model performs adequately on simple queries but often misinterprets more complex commands, and the amount of personal data the assistant can access has sparked privacy questions."
+        },
+        {
+          "heading": "",
+          "body": "From a technical standpoint, Muse relies on the Spark large‑language model tuned for on‑device inference, which explains its competence with straightforward tasks but limited handling of multi‑step reasoning. Engineers will need to balance model size, latency, and battery impact while expanding feature coverage. Integrating richer modalities such as live video capture or navigation will likely require tighter coupling with Meta’s broader AI stack and more aggressive on‑device processing.\n\nCompetitively, Muse joins a growing field of wearable AI assistants, including Apple’s Vision Pro voice features and Google’s upcoming Lens AI. Developers should monitor Meta’s approach to cross‑device continuity and its privacy safeguards, as regulatory scrutiny of on‑body data collection intensifies. The beta’s performance and user feedback will shape whether Muse can move beyond a novelty to a viable productivity tool on smart glasses."
+        }
+      ],
+      "takeaways": [
+        "Muse beta is available on Ray‑Ban Meta Gen 2, Gen 3, Ray‑Ban Meta Audio, Oakley Meta HSTN and Vanguard devices.",
+        "Supported actions include reminders, shopping prompts, travel itinerary steps and calendar entry creation from visual cues.",
+        "Only one AI assistant can run at a time; users must toggle between Muse and Meta AI in settings.",
+        "The underlying Muse Spark model handles basic queries but struggles with complex, multi‑step commands, raising privacy concerns over data access."
+      ],
+      "analyst_note": "",
+      "sources": [
+        {
+          "name": "The Verge AI",
+          "title": "You can talk to Muse on Meta’s AI smart glasses now",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse"
+        },
+        {
+          "name": "Google DeepMind",
+          "title": "Lyria 4: Evolving music generation into co-production",
+          "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/"
+        }
+      ],
+      "media": {
+        "url": "https://raw.githubusercontent.com/frasheed-dev/GenAI-Pro-Agent/main/data/media/2026-12-16-meta-rolls-out-muse-ai-assistant-beta-on-its-smart-glasses.jpg",
+        "type": "image",
+        "alt": "Meta rolls out Muse AI assistant beta on its smart glasses"
+      }
+    },
     {
       "id": "2026-12-16-google-opens-gemini-ai-on-macos-and-expands-free-pilot-for-scientific-re",
       "slug": "2026-12-16-google-opens-gemini-ai-on-macos-and-expands-free-pilot-for-scientific-re",
