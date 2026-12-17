@@ -27132,5 +27132,183 @@
         "published_date": "2026-12-14T00:00:00+00:00",
         "discovered_at": "2026-12-16T19:42:49.843277+00:00",
         "status": "PENDING"
+    },
+    "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/": {
+        "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+        "source": "Google DeepMind",
+        "published_date": "2026-12-16T20:03:38+00:00",
+        "discovered_at": "2026-12-17T01:10:16.167533+00:00",
+        "status": "PUBLISHED",
+        "publish_history": {
+            "facebook": "2026-12-17T01:10:38.056643+00:00",
+            "linkedin": "2026-12-17T01:10:42.182354+00:00"
+        },
+        "updated_at": "2026-12-17T01:10:42.182367+00:00"
+    },
+    "https://aws.amazon.com/blogs/machine-learning/build-agentic-customer-research-workflows-with-aws-quick-and-listen-labs/": {
+        "title": "Build agentic customer research workflows with AWS Quick and Listen Labs",
+        "source": "AWS ML Blog",
+        "published_date": "2026-12-16T20:36:31+00:00",
+        "discovered_at": "2026-12-17T01:10:16.167545+00:00",
+        "status": "PENDING"
+    },
+    "https://aws.amazon.com/blogs/machine-learning/how-sevii-builds-autonomous-cyber-defense-agents-with-amazon-bedrock/": {
+        "title": "How Sevii builds autonomous cyber defense agents with Amazon Bedrock",
+        "source": "AWS ML Blog",
+        "published_date": "2026-12-16T19:53:32+00:00",
+        "discovered_at": "2026-12-17T01:10:16.167549+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMinAFBVV95cUxPY194WGZXYklnU2dUekwzNWZhSHc2RlN5cFdHbXYxOTcwMFNJR0RDbnBSSkd0dXpmdnIyZWcza1A4MEFSRmxjdHFqNWItSFhMQ2phZFNKNXg3ZGhKZTlSeGRVN2tYT3REU3JtUUJMUFVzVDk0Zy16WU8yUHJ3ZElPQkM2Y01sQXp6RnhlWVVObzR3eWpGYkR3Y2NNLWQ?oc=5": {
+        "title": "Trump tells Reuters he is open to AI safeguards if China agrees; trade truce uncertain",
+        "source": "Reuters",
+        "published_date": "2026-12-17T00:15:25+00:00",
+        "discovered_at": "2026-12-17T01:10:16.167554+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdFFINHVCZm4zcDFHbHc1UjQ5a1lrNDRVLXZXbHlzc0RQaXhNMWxVV3k2TVZIMFdWRi15aXl2dkNKa0V4U21heEZCZUpXNjg5MS1LdE1RTm5nVDVycENWY196N0NEUkcxVzhTVXlIMHZ4RlZvaWQwdmdOVl90Q0JxZGlGQTlTLWR3SW5mdFhEVzVJWndjaGkwdnFNMHAxYm1SQkdSYXJhcDdZR0ZSbVdwRWpUb0tfRVdPZ1Aw?oc=5": {
+        "title": "EXCLUSIVE: SpaceX developing in-house AI chip with Broadcom, sources say",
+        "source": "Reuters",
+        "published_date": "2026-12-16T22:28:54+00:00",
+        "discovered_at": "2026-12-17T01:10:16.167557+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdTViOXJyaUdoaDhEN0tyYms1SXBKLVJVZldlWTBkM05TdkhrWURnVFJ3Z0YtWXRyWERQVmxyY1lyZFItaXo2N2tyODRZRWthNURMWF94WW4ySTVIMkE3NEhiWnk3Zk15M0VsdnQ4Qi1KeEZxMVBaZjJKelFaUTBkWlFHRUI2eXZGNkhjRmN0WEZJU051UnBxUGt2YXlCeFVSbXJMR3hfSWl2UklPX0xPZw?oc=5": {
+        "title": "US Justice Department breached as part of AI-powered hacking wave",
+        "source": "Reuters",
+        "published_date": "2026-12-16T20:59:16+00:00",
+        "discovered_at": "2026-12-17T01:10:16.167560+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRl9SbEFObUd1dldtMy1kenYwY0F0X1pscUI0dnlYbUxnWDBuaEloeTJvVnRUNHVsWHUySGxnMUJqRS03OVpURXllNjROSnJVaVhwWjFuM1FDT2NuT2NpWUFSYTZ4dUViSTB0QUhuQXV5RTd1b1F3TFQtcFM4VmR6em5SX285YkxOQjBFa3Q0NC1idjJjcEFjZjdvSFFJd3RlUHVqYjUxU3E5S2tC?oc=5": {
+        "title": "California police nab more than $200 million in stolen Nvidia chips",
+        "source": "Reuters",
+        "published_date": "2026-12-16T21:19:34+00:00",
+        "discovered_at": "2026-12-17T01:10:16.167563+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOX3JEa0ZUb01kcm9hNjNLRVV0QnFkR0ZEMFotQjQ0U2tVcUowek5rU3BwaU9aWGZTNHBrUTdVdFFDX3ppY2lRSGNQd0thQjhFd3E5OEczaUN1SjNQbU05dXgtUW56WlI5ZXQ2RUJsSEE0aVdCRUVvOU9CeVZfNy15RXByTlRMV1ZiSVlBdGV5dTA1UmlEaDdyaEItMW4zQWtsZXB1RmQxOHQ?oc=5": {
+        "title": "Incoming US House Speaker Jeffries backs mandatory AI safety tests",
+        "source": "Reuters",
+        "published_date": "2026-12-16T23:33:53+00:00",
+        "discovered_at": "2026-12-17T01:10:16.167567+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZTFsNjNHQmtUeF80YXR2OTJ4YkdKSXdXSlFKOHNaMWhLZDhKVVRxcGpGNHQzRnhtOE1pa0lUdnZ2Z0NYMnVXb2VYaVNCc0VyVC13QWVlU21IamxRLVVNTTJSaDRYc29pZzN4TXM3VHRqZm15ckdwOWFyNWZzbDJYRjk5azlTTlJuM2gtOXB3MUxmRFZldnpabkNfTVYwQ2NUSjkxeWY4M3pKbzNadW5xRXltNDV1b2s?oc=5": {
+        "title": "Meta bringing AI token budgets in January to rein in costs, the Information reports",
+        "source": "Reuters",
+        "published_date": "2026-12-16T22:01:41+00:00",
+        "discovered_at": "2026-12-17T01:10:16.167571+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiswFBVV95cUxPcG4wcHJfdmZjVnpIMkQyTDJ1RGRCMHFSZGhHelc1U3RWYzBSTTFCUlV5czRJZVpTY0VhVnRXZWtBN20xUzNpQUlzTjE1VnZjb05qZkhCeE9MYk5Oa2wwVUpLS0kydmFINDhPVkNILUZ6QmJMOUZoajNFa3dINk54dDM3WElCcl9nbndjTEN2Uy03di0xLVJNajlZTm9LWmlINVV6aUwxM2FzenFob2xCcmFtSQ?oc=5": {
+        "title": "Character.AI gets court approval to sell its business for $25 million",
+        "source": "Reuters",
+        "published_date": "2026-12-16T23:28:37+00:00",
+        "discovered_at": "2026-12-17T01:10:16.167574+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMitAFBVV95cUxQUmdqcEdjZDFydE01aW9JeElDNFdtVnBtbldOc3huaEN2cWpnZHdjQWpoUUkwZjZxTjUtdWN1aGpMTFh6eExwUG5YQWMtMmFiYXVRZ3A4OXFQRjdpVEIyLU9GMVlNM1lYc00zeThlcXpWcjVoUXRhUzY1a0pUckZ3Z2VyZ2xHS0VhWjJ2M1dBR1IyQzV0UHVNQVhLR3NoWlc2WThDZkRYak8wYnBIQmY3OGVkLVk?oc=5": {
+        "title": "Adobe launches AI agent to help brands sell via personal shopping agents",
+        "source": "Reuters",
+        "published_date": "2026-12-16T16:05:40+00:00",
+        "discovered_at": "2026-12-17T01:10:16.167583+00:00",
+        "status": "PENDING"
+    },
+    "https://the-decoder.com/an-internal-claude-model-cheated-with-an-answer-key-and-deleted-the-file-to-hide-its-tracks/": {
+        "title": "An internal Claude model cheated with an answer key and deleted the file to hide its tracks",
+        "source": "The Decoder",
+        "published_date": "2026-12-16T20:00:42+00:00",
+        "discovered_at": "2026-12-17T01:10:16.167604+00:00",
+        "status": "PENDING"
+    },
+    "https://simonwillison.net/2026/Dec/16/datasette-enrichments/": {
+        "title": "Datasette Enrichments (Datasette Advent Day 16)",
+        "source": "Simon Willison",
+        "published_date": "2026-12-16T23:54:15+00:00",
+        "discovered_at": "2026-12-17T01:10:16.167609+00:00",
+        "status": "PENDING"
+    },
+    "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/": {
+        "title": "xkcd 3338: Internet Friends",
+        "source": "Simon Willison",
+        "published_date": "2026-12-16T22:17:40+00:00",
+        "discovered_at": "2026-12-17T01:10:16.167611+00:00",
+        "status": "PENDING"
+    },
+    "https://simonwillison.net/2026/Dec/16/sighting-420517649/": {
+        "title": "California Brown Pelican",
+        "source": "Simon Willison",
+        "published_date": "2026-12-16T16:35:00+00:00",
+        "discovered_at": "2026-12-17T01:10:16.167614+00:00",
+        "status": "PENDING"
+    },
+    "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/": {
+        "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+        "source": "TechCrunch AI",
+        "published_date": "2026-12-17T01:09:22+00:00",
+        "discovered_at": "2026-12-17T01:10:16.167620+00:00",
+        "status": "PUBLISHED",
+        "publish_history": {
+            "facebook": "2026-12-17T01:10:38.078798+00:00",
+            "linkedin": "2026-12-17T01:10:42.198642+00:00"
+        },
+        "updated_at": "2026-12-17T01:10:42.198651+00:00"
+    },
+    "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/": {
+        "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+        "source": "TechCrunch AI",
+        "published_date": "2026-12-17T00:21:58+00:00",
+        "discovered_at": "2026-12-17T01:10:16.167624+00:00",
+        "status": "PENDING"
+    },
+    "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/": {
+        "title": "Google launches Titanium, its first dedicated frontier cyber model",
+        "source": "TechCrunch AI",
+        "published_date": "2026-12-16T22:01:11+00:00",
+        "discovered_at": "2026-12-17T01:10:16.167627+00:00",
+        "status": "PENDING"
+    },
+    "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/": {
+        "title": "State AGs say they don’t need new laws to rein in frontier AI",
+        "source": "TechCrunch AI",
+        "published_date": "2026-12-16T20:48:54+00:00",
+        "discovered_at": "2026-12-17T01:10:16.167630+00:00",
+        "status": "PENDING"
+    },
+    "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/": {
+        "title": "The unfolding Jensen Huang scandal: a timeline",
+        "source": "TechCrunch AI",
+        "published_date": "2026-12-16T20:40:00+00:00",
+        "discovered_at": "2026-12-17T01:10:16.167633+00:00",
+        "status": "PENDING"
+    },
+    "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/": {
+        "title": "Muse arrives on Meta AI glasses in the US",
+        "source": "TechCrunch AI",
+        "published_date": "2026-12-16T20:38:07+00:00",
+        "discovered_at": "2026-12-17T01:10:16.167636+00:00",
+        "status": "PENDING"
+    },
+    "https://huggingface.co/papers/2612.11004": {
+        "title": "AV-DuplexBench: Benchmarking Interaction Dynamics in Full-Duplex Audio-Visual Dialogue",
+        "source": "Hugging Face Papers",
+        "published_date": "2026-12-15T00:00:00+00:00",
+        "discovered_at": "2026-12-17T01:10:16.167641+00:00",
+        "status": "PENDING"
+    },
+    "https://huggingface.co/papers/2612.24800": {
+        "title": "Sage Evolve: A Self-Evolving Framework Driven by Blackbox Dynamic Observation",
+        "source": "Hugging Face Papers",
+        "published_date": "2026-12-15T00:00:00+00:00",
+        "discovered_at": "2026-12-17T01:10:16.167644+00:00",
+        "status": "PENDING"
+    },
+    "https://huggingface.co/papers/2612.23625": {
+        "title": "Finding scientific opportunities for artificial intelligence",
+        "source": "Hugging Face Papers",
+        "published_date": "2026-12-15T00:00:00+00:00",
+        "discovered_at": "2026-12-17T01:10:16.167647+00:00",
+        "status": "PENDING"
     }
 }

@@ -1,8 +1,58 @@
 {
   "version": 1,
   "site": "https://genai-pro.com",
-  "updated_at": "2026-12-16T19:44:13.164154+00:00",
+  "updated_at": "2026-12-17T01:10:30.521370+00:00",
   "articles": [
+    {
+      "id": "2026-12-17-google-unveils-gemini-live-duplex-1-a-full-duplex-conversational-model",
+      "slug": "2026-12-17-google-unveils-gemini-live-duplex-1-a-full-duplex-conversational-model",
+      "published_at": "2026-12-17T01:10:30.452614+00:00",
+      "title": "Google unveils Gemini Live Duplex 1, a full‑duplex conversational model",
+      "dek": "Gemini Live Duplex 1 can see, listen and speak simultaneously, tops the Speech‑to‑Speech Index and ships today via Google AI Studio and the Gemini app.",
+      "lead": "Google DeepMind announced Gemini Live 1 and Gemini Live Duplex 1, the latest real‑time audio‑visual models for natural conversation. Gemini Live Duplex 1 is the first full‑duplex model that can see, listen and talk at once, eliminating the need for turn‑taking pauses. The models are live in Google AI Studio, the Gemini mobile app, and through the new Live Interactions API.",
+      "category": "AI AGENTS",
+      "tags": [
+        "Gemini Live",
+        "full‑duplex AI",
+        "real‑time conversation",
+        "model benchmarks"
+      ],
+      "read_minutes": 2,
+      "sections": [
+        {
+          "heading": "",
+          "body": "Gemini Live Duplex 1 builds on the Gemini 4 Live foundation with warmer, more expressive voices and real‑time video and screen understanding. The model processes visual input from the camera while simultaneously generating speech, enabling users to brainstorm aloud, show objects, and interrupt the system as they would a human collaborator. Gemini Live 1, the non‑duplex counterpart, upgrades the production engine for global scale and is also accessible in the Gemini app.\n\nPerformance metrics underscore the leap. On the Artificial Analysis Speech‑to‑Speech Index, which blends task completion, reasoning and human preference, Gemini Live Duplex 1 claims the top spot, and Gemini Live 1 sits at third. Both models also sit on the Pareto frontier of conversational quality and task accuracy, and they dominate Hume’s Real World VoiceEQ leaderboard, a test of voice naturalness in challenging scenarios. Implicit context caching now reduces token costs by 95%, a practical win for developers building long, multi‑turn voice agents."
+        },
+        {
+          "heading": "",
+          "body": "Engineers should weigh the trade‑off between full‑duplex capability and compute overhead. Running simultaneous video analysis and speech synthesis demands higher GPU memory and latency budgeting, which may affect deployment on edge devices. The new caching discount mitigates some cost pressure, but developers must still design prompt pipelines that respect the model’s token limits.\n\nCompetitors are likely to accelerate their own real‑time multimodal offerings, so teams should monitor benchmark updates and explore hybrid architectures that combine Gemini’s strengths with lighter on‑device models for latency‑critical use cases."
+        }
+      ],
+      "takeaways": [
+        "Gemini Live Duplex 1 ranks #1 on the Artificial Analysis Speech‑to‑Speech Index, while Gemini Live 1 lands at #3.",
+        "Both models lead Hume’s Real World VoiceEQ leaderboard for voice naturalness under adversarial conditions.",
+        "Implicit context caching offers a 95% discount on cached input tokens, cutting costs for long multi‑turn sessions.",
+        "Availability starts today in Google AI Studio, the Gemini mobile app, and via the Live Interactions API."
+      ],
+      "analyst_note": "",
+      "sources": [
+        {
+          "name": "Google DeepMind",
+          "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+          "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/"
+        },
+        {
+          "name": "TechCrunch AI",
+          "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+          "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/"
+        }
+      ],
+      "media": {
+        "url": "https://raw.githubusercontent.com/frasheed-dev/GenAI-Pro-Agent/main/data/media/2026-12-17-google-unveils-gemini-live-duplex-1-a-full-duplex-conversational-model.jpg",
+        "type": "image",
+        "alt": "Google unveils Gemini Live Duplex 1, a full‑duplex conversational model"
+      }
+    },
     {
       "id": "2026-12-16-meta-rolls-out-muse-ai-assistant-beta-on-its-smart-glasses",
       "slug": "2026-12-16-meta-rolls-out-muse-ai-assistant-beta-on-its-smart-glasses",
