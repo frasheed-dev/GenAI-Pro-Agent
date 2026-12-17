@@ -1,8 +1,51 @@
 {
   "version": 1,
   "site": "https://genai-pro.com",
-  "updated_at": "2026-12-17T01:10:30.521370+00:00",
+  "updated_at": "2026-12-17T16:09:26.707683+00:00",
   "articles": [
+    {
+      "id": "2026-12-17-advancing-frontier-cyber-defense-with-gemini-titanium",
+      "slug": "2026-12-17-advancing-frontier-cyber-defense-with-gemini-titanium",
+      "published_at": "2026-12-17T16:09:26.694942+00:00",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "dek": "Advancing frontier cyber defense with Gemini Titanium",
+      "lead": "Google DeepMind reported on Advancing frontier cyber defense with Gemini Titanium. Follow the primary source below for the full technical details.",
+      "category": "MARKET INTELLIGENCE",
+      "tags": [
+        "GenAI",
+        "AIEngineering",
+        "MarketIntelligence"
+      ],
+      "read_minutes": 1,
+      "sections": [
+        {
+          "heading": "Also in Today's Feed: Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation",
+          "body": "We introduce PixVerse-Omni, to the best of our knowledge, the world's first video model to natively generate 90-second videos at 2K resolution. A single backbone supports generation and editing from text, images, and multimodal references without task- or modality-based routing to separate specialist models. PixVerse Omni-One, our multimodal architecture, runs on the OmniCore computational engine. For spatiotemporal contexts exceeding one million tokens, Flow-Adaptive Sparse Attention controls which tokens exchange information, while Pix-MoE selects experts for each visual token. A dual-branch design preserves local detail and global coherence at up to 99% video attention sparsity. Progressive multimodal training improves compositional control, perceptual fidelity, and preference alignment. A co-designed inference stack integrates hardware-native sparse kernels, statistically calibrated NVFP4 expert execution, and overlapped sequence parallelism, reducing serving compute cost by approximately 60% relative to the full-precision baseline while maintaining audiovisual quality. PixVerse-Omni supports up to 40 shots with sub-second temporal control and accepts up to 30 images, 5 video c"
+        }
+      ],
+      "takeaways": [
+        "Advancing frontier cyber defense with Gemini Titanium (Google DeepMind).",
+        "Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation (Hugging Face Papers)."
+      ],
+      "analyst_note": "",
+      "sources": [
+        {
+          "name": "Google DeepMind",
+          "title": "Advancing frontier cyber defense with Gemini Titanium",
+          "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/"
+        },
+        {
+          "name": "Hugging Face Papers",
+          "title": "Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation",
+          "url": "https://huggingface.co/papers/2612.25958"
+        }
+      ],
+      "media": {
+        "url": "https://raw.githubusercontent.com/frasheed-dev/GenAI-Pro-Agent/main/data/media/2026-12-17-advancing-frontier-cyber-defense-with-gemini-titanium.jpg",
+        "type": "image",
+        "alt": "Advancing frontier cyber defense with Gemini Titanium"
+      }
+    },
     {
       "id": "2026-12-17-google-unveils-gemini-live-duplex-1-a-full-duplex-conversational-model",
       "slug": "2026-12-17-google-unveils-gemini-live-duplex-1-a-full-duplex-conversational-model",

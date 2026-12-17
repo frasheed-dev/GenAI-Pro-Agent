@@ -26727,7 +26727,12 @@
         "source": "Google DeepMind",
         "published_date": "2026-12-16T16:00:35+00:00",
         "discovered_at": "2026-12-16T19:42:49.843089+00:00",
-        "status": "PENDING"
+        "status": "PUBLISHED",
+        "publish_history": {
+            "facebook": "2026-12-17T16:09:34.129257+00:00",
+            "linkedin": "2026-12-17T16:09:44.812123+00:00"
+        },
+        "updated_at": "2026-12-17T16:09:44.812141+00:00"
     },
     "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security": {
         "title": "Hugging Face Memo Series",
@@ -27309,6 +27314,312 @@
         "source": "Hugging Face Papers",
         "published_date": "2026-12-15T00:00:00+00:00",
         "discovered_at": "2026-12-17T01:10:16.167647+00:00",
+        "status": "PENDING"
+    },
+    "https://openai.com/business/customer-stories/perfectted": {
+        "title": "PerfectTed is making AI everyone’s advantage",
+        "source": "OpenAI",
+        "published_date": "2026-12-17T00:00:00+00:00",
+        "discovered_at": "2026-12-17T16:08:09.596906+00:00",
+        "status": "PENDING"
+    },
+    "https://huggingface.co/blog/smolswarm": {
+        "title": "SmolSwarm: learning to collaborate through self-distillation",
+        "source": "Hugging Face Blog",
+        "published_date": "2026-12-17T00:00:00+00:00",
+        "discovered_at": "2026-12-17T16:08:09.596922+00:00",
+        "status": "PENDING"
+    },
+    "https://aws.amazon.com/blogs/machine-learning/where-to-split-large-models-across-gpu-nodes-part-1-training/": {
+        "title": "Where to split large models across GPU nodes, Part 1: Training",
+        "source": "AWS ML Blog",
+        "published_date": "2026-12-17T16:07:20+00:00",
+        "discovered_at": "2026-12-17T16:08:09.596926+00:00",
+        "status": "PENDING"
+    },
+    "https://aws.amazon.com/blogs/machine-learning/where-to-split-large-models-across-gpu-nodes-part-2-inference/": {
+        "title": "Where to split large models across GPU nodes, Part 2: Inference",
+        "source": "AWS ML Blog",
+        "published_date": "2026-12-17T16:07:06+00:00",
+        "discovered_at": "2026-12-17T16:08:09.596929+00:00",
+        "status": "PENDING"
+    },
+    "https://aws.amazon.com/blogs/machine-learning/from-baseline-to-best-model-customizing-and-hosting-models-with-sagemaker-ai-optimizer/": {
+        "title": "From baseline to best model: Customizing and hosting models with SageMaker AI optimizer",
+        "source": "AWS ML Blog",
+        "published_date": "2026-12-17T16:02:12+00:00",
+        "discovered_at": "2026-12-17T16:08:09.596931+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdzdJaUdCUWV3VDJLTjQ3NVFTZGh6MGd0S2gwX2F6ejlDbUk3RzB0bS1fQ0NsNzhLT3RyTlREeG1qZ0Z4WktIc25lcFNqemh0SU0yWUpIWXF3RG5nYW50aGVWdHZ4ZFpxS3F1TWtfUkJ6V25wb0lYVEhWWHdJMlRQbXdDWHRQdzI2Zk1kOEpBZWFXVkNsRC1kNzFYTkNIWG95UEV4SDBVMEt4YUNJUll6LWdkX0s?oc=5": {
+        "title": "EXCLUSIVE: US Senate panel threatens to compel Nvidia board to testify on China chip exports",
+        "source": "Reuters",
+        "published_date": "2026-12-17T14:54:23+00:00",
+        "discovered_at": "2026-12-17T16:08:09.596937+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMixwFBVV95cUxPVWRfaG1iZzZjaXIxc0lSdEhyYXRVT1VTQjhKdEQycDRUMGU1RmZGMWxUV0pETlczVDhEQlFSTlBpY2JoZEpsampLRFBWR2VzTDg4Y3lmUTJRVjBkanhHNkthdkpjMUFrbEd0SFdCNUk3dWhPS3loZU5QSm5ET1d2a2NnSU5iTUp5QmExd2cxR05rQ1cyTlZqVXF0OVpGY0xUVXdoWWtOWUI0VlZVSHo3cG81RUc3ZVNhM21TNFdmOEN3bnRsbXQw?oc=5": {
+        "title": "Top Democrat probes whether DOJ, FBI shielded Nvidia CEO in chip-smuggling case",
+        "source": "Reuters",
+        "published_date": "2026-12-17T10:52:30+00:00",
+        "discovered_at": "2026-12-17T16:08:09.596939+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiygFBVV95cUxQUnRCaHhrZHJjWmlhX3pJdUVGV2VyUlRxX0xIN3phQ01RNXVPeGxxcGE2a0IxNUctTmJlQUgyQlpTX3FJVU1lR2VkVjZJaHhHRTlLSHVueFJhWXBkaHdhNkxXejJYUUdrdWVmUlhoT0xmYUxmLUZGUmlybTA3dGhMM0s5UWw3R3gtZHpFdE9VVFpZS0hpOWlqdVBVNlpxMl9OSmF6Ny1nUG5hNVpqVGZCV1V0SGFHbWc0RmNxMDlmNDhCYXVLRExDdFFR?oc=5": {
+        "title": "Nvidia's H200 is most advanced chip US will sell to China but limit will rise, Bessent says",
+        "source": "Reuters",
+        "published_date": "2026-12-17T09:40:18+00:00",
+        "discovered_at": "2026-12-17T16:08:09.596942+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMjgzZE03NmFIYUtfSlVEWXNhaGtaTm1iejItVGtNaGp6aW1LUGVVMUtndXVtYTdQTmljamRINmVZZ1JCb1JmbmZJUXE5Nkd4aTc5RVh4aFJoTmxHa2ZlTzJlekdybUdjX2VCcnV0Y1VlVjh3b0Fid2VSbHltS3NLYjh4bkpEdlZOYU5xYzdsQzdmRm9FOUx6Vkk4cmdLdlNXZGh2c3d1QjN0VjNiTzVKZVFGZw?oc=5": {
+        "title": "Commerce Secretary Lutnick expects indictment of key figure in Nvidia scandal",
+        "source": "Reuters",
+        "published_date": "2026-12-17T15:35:39+00:00",
+        "discovered_at": "2026-12-17T16:08:09.596944+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiowFBVV95cUxNOHpJRXhpMDM1Snl4VHZPTUFvTUhHaHI5MFRZaTRYcEppN0VsZUxSSkdfZG5vXzFmcG5EWnR6allqRXJiUTR1VHFWNmlqNkVLalZtMmJIYkVjMlJLUGo1dEtHY3NkYVB0Z2FtZkhiOWNWVGVaUUV3aXZtMjF0U25wTUhqMHdZVDI3amdDMU5GbVJmZUc3b3NiWkJtR1ZoMURJaUhN?oc=5": {
+        "title": "Music labels seek to overturn OpenAI's landmark court win in India",
+        "source": "Reuters",
+        "published_date": "2026-12-17T11:47:50+00:00",
+        "discovered_at": "2026-12-17T16:08:09.596946+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMixAFBVV95cUxOd1RtX1VUZjAzWEJkWXlILUp2RmNzSWFuTllvMVQwRU9FRzE3XzFLVlVWVjNHUWhKY1dDd05QMUdUWDVlOXpoeHpXZ2EzMUJPd1RDcUJDU0xkX3ZteXRjZi1ra2R5ak1icm1uZThtbHR2QkIxU2tPRXdadEFMeXBQVG04bFh1UGpGcUR0SDk3RzV6bGtDOElqVHdsZHpyb21UT083dHdESDdXaGktY3MtWU5qM2RyLUZDcFBsVXE4dzVXakFt?oc=5": {
+        "title": "Foxconn cooperating with police after reported Nvidia chip theft in Taiwan",
+        "source": "Reuters",
+        "published_date": "2026-12-17T11:49:38+00:00",
+        "discovered_at": "2026-12-17T16:08:09.596949+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMivAFBVV95cUxNeUkzREEwLTZtc1RQSHZ4YkwyZktpWG5VWUdLUkNNSUJLQTFEZ1M0ellSYUNGaWppT0VvOG5aNk9heklkYnI0bTgyS3ItUEY1LUdtTnc4MjJMS210a2dzSDFPVDQ0RzdWbWRlV1RfbFF2RmRHQndBZjNaTk1idUxjRmN2UHBYampfb3NHX0FQRFBNQVBVYUI1RFo4aXJ5QW5mZU82N3NyNktVUHdvbmwxU1AwUGJLRkg0cFprXw?oc=5": {
+        "title": "Anthropic halts work with AI data startup Mercor after cyberattack, Forbes reports",
+        "source": "Reuters",
+        "published_date": "2026-12-17T04:18:08+00:00",
+        "discovered_at": "2026-12-17T16:08:09.596951+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiygFBVV95cUxONUJ4QXBDRXlxUWllXzBYX21FempTWmM5SkFPYXB2amFHTGhzVXhJdHN5eFVmRGlEV3RVVTl1UVowNUFZYjFlY21rOHBwOG10X0JjZVBoTTJaNWc5a2p2SUx5dEphSnc2NXFxX2tpUGhaV3p6S1ZuWjc5U0NHUVFhaUVyMF90djdDbVJTdGZNaDlNT2JVVW52VWVBZFNXZ1hjUU41TlotV2JjcVpMV05CdU9ZaXRuazdhR1F2eFRtdWJXOWtrMGpPRUJB?oc=5": {
+        "title": "Cantor Fitzgerald defends Nvidia trades ahead of Lutnick hearing in US Senate",
+        "source": "Reuters",
+        "published_date": "2026-12-17T05:20:37+00:00",
+        "discovered_at": "2026-12-17T16:08:09.596953+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiugFBVV95cUxNeWdsSWt5TEhQb0dsRElmSGJ0OVUxUng2WTBCRk1BTF9yZkVUT2pFY3BydnZ6dUs5dEVGOEVFUWwxeFlMVkNDRkljbGpQU3gzNy13eEdNSm1tNkswal96YmZpc3kxWlZkU0FWSmZpamMwbldLcTZERFgyaXY1WHRqMERqR1dNSFRuTmlZWldVSi1IMVJyc1FEQW5mUUJ2RTVod1NxaEhJbzczcWtfVnBpNFc0UFk3dXRVc0E?oc=5": {
+        "title": "Chinese companies hunt for access to AI chips in cat-and-mouse game with US",
+        "source": "Reuters",
+        "published_date": "2026-12-17T12:02:49+00:00",
+        "discovered_at": "2026-12-17T16:08:09.596955+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbHM5eWlGX2o4RU9vcW9kS2hkVU5GV00tb3REUzhxeE1DUW9RMEtHRUpJdUdXYUxzX1Q0LUVBM1Awc3prZ3JCVWstSktBNFF6dXJBa2VVeHFDUkFtVGxrYjloeUUtUkdiSWplbmpWb0hMa3NnNVlaa0ppTUZFUDRsaWZyOUQ0cS1EbTdxQS04TDU0SDVlZXhOMG9yTEZneDYzRkdDUXhGa25NR2xHQlpkOGJjQTRkQQ?oc=5": {
+        "title": "Airlines turn to AI to boost ticket revenue, raising fears over fares and privacy",
+        "source": "Reuters",
+        "published_date": "2026-12-17T12:37:25+00:00",
+        "discovered_at": "2026-12-17T16:08:09.596962+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMijgFBVV95cUxNeHFqTlVyQVlNV2hBRi1GZWx0ckVEVUxsNlhrRDlBSXdiMDJDMm1rTzRVTDQ2bnA4RWt5MVRKM1VHcDh3a3hIZWNkWVVlT1VhdTVFaFNnY2Q2VmVKVzdNQzRrb19RMHNPVy13Mml5a1JTWS1sTXJhUnAxZDZOQlhyTjNudGx5X3J0TjNFYmxB?oc=5": {
+        "title": "What's in Andy Burnham's 10-year plan for Britain, and is it achievable?",
+        "source": "Reuters",
+        "published_date": "2026-12-17T12:23:01+00:00",
+        "discovered_at": "2026-12-17T16:08:09.596966+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRTg2ZmNGOVJIOHk1N1VlZ19kc0FnX2N4d0ozU0JQMUY1eHA3TDgwa2hTRjhLeDA1NE1lcXVaZmp4MGV5Tm5Ya0NoU0dsd3ZOSHZxNFZ6S1Vpc25oeEx3Qm05Z3FWWi0xYUR3Q0F3UU56OFY2azY0WFg1dlBaMHhnZExFSHZYVENMc204YnNLYnBaVHJUdTNSUWdBaW1hd3pibHFwTVYyWVNyTWs?oc=5": {
+        "title": "S&P 500, Nasdaq jump 2% as chips extend rally; Lutnick testimony in focus",
+        "source": "Reuters",
+        "published_date": "2026-12-17T15:28:29+00:00",
+        "discovered_at": "2026-12-17T16:08:09.596968+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMixwFBVV95cUxNMmk3SGxQTkt3TTJJbm1wVmpJNjVCZTNzTXljNGJjSi1BMVlrOG5fWDlBWG13N1dQRWE1M3h6bFN6UjIyemFDR2luTnNaLVozdlR6UW5mdzl1OEk4VHRfa1ZnSkJhTWJMWGhOU2RMc1RFdnlDVmZxV3pXV0Ezd00tOEdXdl91S0xmcXo1LTlqcW8yTWkySXJULVVIZmN6cWZkQVAxeV8zLXFOaThPVEhDNnFmRllBRXRQb1RaVExzcWRMek80UHJn?oc=5": {
+        "title": "Trump says Amazon, Microsoft will be allowed to sign White House Accord",
+        "source": "Reuters",
+        "published_date": "2026-12-17T01:36:33+00:00",
+        "discovered_at": "2026-12-17T16:08:09.596971+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcm5HRWhxeGY3bmNPNEhjc0hZOWxpNzcyX0h4TURHMVV1N3UxaWIzLVpUOTVUS2w2S1MyQllfdnNfUk5NQjdhTHV5d2xId3dQVkZLRU4wUGhoX3dvUjVtZ2VvLVhrNWc3Nm1yTUpBYWVzQlpiTTNmbmdQMDhLSmQwaXZrWmpjQ3ViMHNQVHV3Y0R2WElQazVhM3JZcXY3dmsyd0ZqMHFoVTN3dHNHOXNPbmU0MzA?oc=5": {
+        "title": "Italy's Seco sees AI boom driving revenue up 39% in 2027",
+        "source": "Reuters",
+        "published_date": "2026-12-16T17:37:22+00:00",
+        "discovered_at": "2026-12-17T16:08:09.596976+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMie0FVX3lxTE9oZkpad2NhVl9Jc3cwMjZMWW9VWmpiUXF6a1BnQWs3bUFpMW9aTUJvejZ4Q3JWQkZDZDVVRWg0WGNVSzcyRXZsWEVrSTRCaGhfOU1BekwzX3JqODBPc1BEdW9pUS1JUjl6bzc5QkdVRnMtNmN3N0FQby0yQQ?oc=5": {
+        "title": "ECB readies hike after pound downed by BoE rate hold",
+        "source": "Reuters",
+        "published_date": "2026-12-17T13:11:40+00:00",
+        "discovered_at": "2026-12-17T16:08:09.596980+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNWnlpek9oU01SN05kS3VoRHV1d3RpdURXM2hQVl84NUg2NWdjb2dBSlZQYTZvbExVeXpyR3NQd3d3Z09XdHItVmRoLWRkTTNYRVlwV3ZkWWZBM08yWF92cDJlWVh3dHZlV1N2TUZ6Nk05d0JVVF95MFdPZnZNdWt6cEs5dFFxR1VsOVhmTUpFcnA4RmNuNllJTlROT2Vfc19TZFdhVzZnWm9fMmtkWkw0R0pEakFkRW4tVzROU1J0Q2hZRGZfVEMzTA?oc=5": {
+        "title": "AI startup Mistral receives France guarantee for €229 million infrastructure loan",
+        "source": "Reuters",
+        "published_date": "2026-12-15T17:23:43+00:00",
+        "discovered_at": "2026-12-17T16:08:09.596983+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMivwFBVV95cUxNLWp3NTdWWHo3N0YzY0RZcEJEZE5kZWRLcUh2OG5EcGFzSUhHY2l0LXRQV3RsVFFLdlJzLTdtSGRNU1JveU0xdEM1TTA5bzFoTWIzTGVKWHlyM1hQT0NBV3dFRFhUTDQtQldsdFk5alJVYmcwRlBzS1FBVnJldktfV2JUVF9HTUVOQjBNSFhrQ2xqLTIyejcyaXJlaTJ6WDk3VUZGUnZMSVo5OF9QeS1LcTlpRG81NzA0b0thX3hPOA?oc=5": {
+        "title": "Physical Intelligence launches new model after raising $1.5 billion in new round, source says",
+        "source": "Reuters",
+        "published_date": "2026-12-16T19:57:28+00:00",
+        "discovered_at": "2026-12-17T16:08:09.596992+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVG1hMGRFbHpFYTFvQndYZmlmMUNKZTZsancyaFhWNEM5QVN5elN1RlR5Vlk3MmNER05MdEFXN3NJOUNobWF1dDRyMHp4UW9xT2F4dmlzbVdLLWdyTDdvR0d1U1FjOHliQTV2aDRzd0pYZG9ieUZHdmc3akVfaHRSbks3Ulpma3ZhejRMejlQWWNtdGFsczdrNUJlS3loaWdMY2ZoQXpB?oc=5": {
+        "title": "COMMENTARY: Trading Day: Stocks bounce back, dollar surges",
+        "source": "Reuters",
+        "published_date": "2026-12-16T22:05:07+00:00",
+        "discovered_at": "2026-12-17T16:08:09.596994+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSE03NHJJdHVUNGsyR0stRWlhazc5QjF5TFBwVGxmaTRfQ1p3N2xzSUhnLWhmQ25jd29mZmVNLVFUb2oyYjRkN0Joa21vMnptZUlkd0RMQ3F6UkhIZ0ZfZDRDTU5fdUFXSk1NRmMxYjlwU2MwRW5mVWQ4aVV0aEV1X25jM3REcjVFbmRLNld1S2plb0dSQlRZMHhKczBRel9iTXdsZnRlajM0RnVlSFlKZkgwRHA?oc=5": {
+        "title": "Bessent says dollar will still be world's reserve currency in 25 years",
+        "source": "Reuters",
+        "published_date": "2026-12-16T20:40:42+00:00",
+        "discovered_at": "2026-12-17T16:08:09.596996+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQXc2MWREc2hIWVNlTDFOdVpETXFmT1g1eFBpVjdMZ3d4RTc4ZExYRGNUbmFXLVU0WTZnRmZiUnFqeXU4UEtHYzdyd293bm5CbjBXeXZvc183RHAyekQxRFRjRzV5ODRXbFFwVWVwMHBHNFpUSVdwNl92d1ZxWG1aVDhKdEFoVmhWRS03R1ZiOXRlX0ZGRnBXdmhQTHFWbjJTWFVwVkh6NkFaeFc2QUlUWDhRMFd6Q0FV?oc=5": {
+        "title": "US, Canadian box office roared back in 2026 as media underwent transformation",
+        "source": "Reuters",
+        "published_date": "2026-12-17T13:47:12+00:00",
+        "discovered_at": "2026-12-17T16:08:09.596999+00:00",
+        "status": "PENDING"
+    },
+    "https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/": {
+        "title": "Open models had a moment this year: Here's what you need to know about them.",
+        "source": "Ars Technica AI",
+        "published_date": "2026-12-17T12:00:05+00:00",
+        "discovered_at": "2026-12-17T16:08:09.597002+00:00",
+        "status": "PENDING"
+    },
+    "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/": {
+        "title": "These 10 charts show what changed in AI in 2026",
+        "source": "MIT Tech Review AI",
+        "published_date": "2026-12-17T09:40:09+00:00",
+        "discovered_at": "2026-12-17T16:08:09.597005+00:00",
+        "status": "PENDING"
+    },
+    "https://the-decoder.com/ai-models-uncover-earliest-known-shakespeare-court-document-from-1593-in-digitized-legal-records/": {
+        "title": "AI models uncover earliest known Shakespeare court document from 1593 in digitized legal records",
+        "source": "The Decoder",
+        "published_date": "2026-12-17T15:19:58+00:00",
+        "discovered_at": "2026-12-17T16:08:09.597008+00:00",
+        "status": "PENDING"
+    },
+    "https://the-decoder.com/physical-intelligence-reveals-new-robotic-model-%cf%801-hitting-a-nearly-seven-minute-task-horizon/": {
+        "title": "Physical Intelligence reveals new robotic model π1, hitting a nearly seven-minute task horizon",
+        "source": "The Decoder",
+        "published_date": "2026-12-17T15:06:45+00:00",
+        "discovered_at": "2026-12-17T16:08:09.597010+00:00",
+        "status": "PENDING"
+    },
+    "https://the-decoder.com/gpt-6-3-astra-helps-a-tsinghua-researcher-build-a-theoretical-attack-on-widely-used-web-and-bitcoin-encryption/": {
+        "title": "GPT-6.3 Astra helps a Tsinghua researcher build a theoretical attack on widely used web and Bitcoin encryption",
+        "source": "The Decoder",
+        "published_date": "2026-12-17T12:47:00+00:00",
+        "discovered_at": "2026-12-17T16:08:09.597012+00:00",
+        "status": "PENDING"
+    },
+    "https://the-decoder.com/openais-dynamic-weird-machine-programming-lets-ai-adapt-cyberattacks-in-real-time/": {
+        "title": "OpenAI's \"Dynamic Weird Machine Programming\" lets AI adapt cyberattacks in real time",
+        "source": "The Decoder",
+        "published_date": "2026-12-17T12:03:01+00:00",
+        "discovered_at": "2026-12-17T16:08:09.597014+00:00",
+        "status": "PENDING"
+    },
+    "https://the-decoder.com/google-releases-gemini-live-1-and-gemini-live-duplex-1-for-voice-and-video-conversations/": {
+        "title": "Google releases Gemini Live 1 and Gemini Live Duplex 1 for voice and video conversations",
+        "source": "The Decoder",
+        "published_date": "2026-12-17T11:56:38+00:00",
+        "discovered_at": "2026-12-17T16:08:09.597016+00:00",
+        "status": "PENDING"
+    },
+    "https://the-decoder.com/google-pays-1-billion-and-finally-lets-schools-opt-out-of-ai-search-after-ftc-privacy-settlement/": {
+        "title": "Google pays $1 billion and finally lets schools opt out of AI search after FTC privacy settlement",
+        "source": "The Decoder",
+        "published_date": "2026-12-17T10:49:51+00:00",
+        "discovered_at": "2026-12-17T16:08:09.597018+00:00",
+        "status": "PENDING"
+    },
+    "https://the-decoder.com/reports-detail-a-1-2-billion-taiwan-pipeline-funneling-banned-nvidia-blackwell-ultra-chips-to-china/": {
+        "title": "Reports detail a $1.2 billion Taiwan pipeline funneling banned Nvidia Blackwell Ultra chips to China",
+        "source": "The Decoder",
+        "published_date": "2026-12-17T10:27:01+00:00",
+        "discovered_at": "2026-12-17T16:08:09.597021+00:00",
+        "status": "PENDING"
+    },
+    "https://the-decoder.com/meta-launches-muse-video-2-and-muse-image-2-ai-models/": {
+        "title": "Meta launches Muse Video 2 and Muse Image 2 AI models",
+        "source": "The Decoder",
+        "published_date": "2026-12-17T09:33:28+00:00",
+        "discovered_at": "2026-12-17T16:08:09.597023+00:00",
+        "status": "PENDING"
+    },
+    "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption": {
+        "title": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
+        "source": "The Verge AI",
+        "published_date": "2026-12-17T15:00:00+00:00",
+        "discovered_at": "2026-12-17T16:08:09.597027+00:00",
+        "status": "PENDING"
+    },
+    "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law": {
+        "title": "Who’s responsible for what an AI agent does with your money? No one’s sure",
+        "source": "The Verge AI",
+        "published_date": "2026-12-17T13:30:00+00:00",
+        "discovered_at": "2026-12-17T16:08:09.597029+00:00",
+        "status": "PENDING"
+    },
+    "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/": {
+        "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
+        "source": "TechCrunch AI",
+        "published_date": "2026-12-17T15:21:16+00:00",
+        "discovered_at": "2026-12-17T16:08:09.597032+00:00",
+        "status": "PENDING"
+    },
+    "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/": {
+        "title": "Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’",
+        "source": "TechCrunch AI",
+        "published_date": "2026-12-17T14:30:22+00:00",
+        "discovered_at": "2026-12-17T16:08:09.597034+00:00",
+        "status": "PENDING"
+    },
+    "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/": {
+        "title": "How Higgsfield built a fast-growing business around AI video",
+        "source": "TechCrunch AI",
+        "published_date": "2026-12-17T04:53:24+00:00",
+        "discovered_at": "2026-12-17T16:08:09.597036+00:00",
+        "status": "PENDING"
+    },
+    "https://huggingface.co/papers/2612.25958": {
+        "title": "Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation",
+        "source": "Hugging Face Papers",
+        "published_date": "2026-12-16T00:00:00+00:00",
+        "discovered_at": "2026-12-17T16:08:09.597042+00:00",
+        "status": "PUBLISHED",
+        "publish_history": {
+            "facebook": "2026-12-17T16:09:34.138966+00:00",
+            "linkedin": "2026-12-17T16:09:44.821864+00:00"
+        },
+        "updated_at": "2026-12-17T16:09:44.821875+00:00"
+    },
+    "https://huggingface.co/papers/2612.26075": {
+        "title": "Harmonizing Past and Present: Streaming Video Understanding via Complementary On-Policy Self-Distillation",
+        "source": "Hugging Face Papers",
+        "published_date": "2026-12-16T00:00:00+00:00",
+        "discovered_at": "2026-12-17T16:08:09.597043+00:00",
+        "status": "PENDING"
+    },
+    "https://huggingface.co/papers/2612.21769": {
+        "title": "Pull-Push Vector Quantization: Learning Every Code without Auxiliary Losses",
+        "source": "Hugging Face Papers",
+        "published_date": "2026-12-15T00:00:00+00:00",
+        "discovered_at": "2026-12-17T16:08:09.597045+00:00",
         "status": "PENDING"
     }
 }
