@@ -26022,7 +26022,12 @@
         "source": "Google DeepMind",
         "published_date": "2026-12-15T09:55:26+00:00",
         "discovered_at": "2026-12-16T04:34:47.531976+00:00",
-        "status": "PENDING"
+        "status": "PUBLISHED",
+        "publish_history": {
+            "facebook": "2026-12-17T23:14:05.431177+00:00",
+            "linkedin": "2026-12-17T23:14:09.423703+00:00"
+        },
+        "updated_at": "2026-12-17T23:14:09.423712+00:00"
     },
     "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model": {
         "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
@@ -27620,6 +27625,368 @@
         "source": "Hugging Face Papers",
         "published_date": "2026-12-15T00:00:00+00:00",
         "discovered_at": "2026-12-17T16:08:09.597045+00:00",
+        "status": "PENDING"
+    },
+    "https://openai.com/index/global-post-election-report": {
+        "title": "Global post-election report",
+        "source": "OpenAI",
+        "published_date": "2026-12-17T17:00:00+00:00",
+        "discovered_at": "2026-12-17T23:12:41.055676+00:00",
+        "status": "PENDING"
+    },
+    "https://huggingface.co/blog/nvidia/nemotron-decide-handoff": {
+        "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+        "source": "Hugging Face Blog",
+        "published_date": "2026-12-17T22:51:03+00:00",
+        "discovered_at": "2026-12-17T23:12:41.055689+00:00",
+        "status": "PUBLISHED",
+        "publish_history": {
+            "facebook": "2026-12-17T23:14:05.418792+00:00",
+            "linkedin": "2026-12-17T23:14:09.411863+00:00"
+        },
+        "updated_at": "2026-12-17T23:14:09.411874+00:00"
+    },
+    "https://huggingface.co/blog/allenai/molmo3-vllm": {
+        "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+        "source": "Hugging Face Blog",
+        "published_date": "2026-12-17T19:24:18+00:00",
+        "discovered_at": "2026-12-17T23:12:41.055692+00:00",
+        "status": "PENDING"
+    },
+    "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2": {
+        "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+        "source": "Hugging Face Blog",
+        "published_date": "2026-12-17T17:52:43+00:00",
+        "discovered_at": "2026-12-17T23:12:41.055695+00:00",
+        "status": "PENDING"
+    },
+    "https://huggingface.co/blog/mapping-evaluation-ecosystem": {
+        "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+        "source": "Hugging Face Blog",
+        "published_date": "2026-12-17T00:00:00+00:00",
+        "discovered_at": "2026-12-17T23:12:41.055697+00:00",
+        "status": "PENDING"
+    },
+    "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/": {
+        "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
+        "source": "NVIDIA Blog",
+        "published_date": "2026-12-17T17:00:35+00:00",
+        "discovered_at": "2026-12-17T23:12:41.055701+00:00",
+        "status": "PENDING"
+    },
+    "https://aws.amazon.com/blogs/machine-learning/build-and-refine-dashboards-through-conversation-in-aws-quick/": {
+        "title": "Build and refine dashboards through conversation in AWS Quick",
+        "source": "AWS ML Blog",
+        "published_date": "2026-12-17T21:02:54+00:00",
+        "discovered_at": "2026-12-17T23:12:41.055703+00:00",
+        "status": "PENDING"
+    },
+    "https://aws.amazon.com/blogs/machine-learning/agent-driven-mlops-at-gs-caltex-with-amazon-sagemaker-ai-part-2/": {
+        "title": "Agent-driven MLOps at GS Caltex with Amazon SageMaker AI, part 2",
+        "source": "AWS ML Blog",
+        "published_date": "2026-12-17T18:31:34+00:00",
+        "discovered_at": "2026-12-17T23:12:41.055705+00:00",
+        "status": "PENDING"
+    },
+    "https://aws.amazon.com/blogs/machine-learning/how-operations-teams-use-aws-quick-to-achieve-operational-excellence/": {
+        "title": "How operations teams use AWS Quick to achieve operational excellence",
+        "source": "AWS ML Blog",
+        "published_date": "2026-12-17T18:12:48+00:00",
+        "discovered_at": "2026-12-17T23:12:41.055707+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbHZkV3owd1B2cE5PWEJFenpUUHBwaEVRc1AtWGQwS1BYeVJuVnB4MU5XZ1N3RFFxVzBNSDRnalV2TVh0ckl1c0RYMWVZVDZkSGxoYzlGbmJGRXVFVmFjbFZCZFNIRDR1dFI5dWZNOWkwMUtVX2lqSUZPM2d6dWUtV1pwd2s1anBTN3Q5VzVBekMwVHNfWENub3pqMWw2ekViTU01TTBIYzVUa1pfdXEzRHhEXzBQWl8ySFE?oc=5": {
+        "title": "Anthropic offers scientists up to $100 million in grants to test biology 'conjectures'",
+        "source": "Reuters",
+        "published_date": "2026-12-17T18:40:32+00:00",
+        "discovered_at": "2026-12-17T23:12:41.055713+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSjZFbFN3SkxqbFZLclZWam5sa3JaYmdJcWMxZGtYOE4xOTJxU2Uxb0hJYUdVUkxkUl9wMXhhV0FyNElyZldRb1JqNG1wYUx2WEh2YWRDMndicXlOazdsOGxma0Z4OTdvOWVCaHd4cXJXZHRkWGE4T292aGZVY1hJWmlHdXFEWXdvaTN5YktwTjVWTlZrcWQ1cnZuX1JYVWJXQllScmxNZWNNSkhodWU5b1k4bXQ?oc=5": {
+        "title": "Anthropic rolls out dictation tool for desktop, expands language support",
+        "source": "Reuters",
+        "published_date": "2026-12-17T18:05:30+00:00",
+        "discovered_at": "2026-12-17T23:12:41.055715+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONmJLemlPaE03SzVpaGVvSWNBaGZ3SDZ4MXZMa09fc2pjVW9FZ292WGl5aEZlQ3hQNHVOSTB6REdoNUl3MGIwMFNXN2diZG16eFM0WHdMV3ZMWGhMd3FydU9VWTJlR3VUTVA1SVhHSmVfOHRCYWJyRUloWHgwdE5ZSkQ1T0NhRk16RzgtZEJvNlhaZFpzYmlWM0RkcXZzOFE2N2dBb2xfSVQ?oc=5": {
+        "title": "Nvidia shares jump as Lutnick defends China chip controls",
+        "source": "Reuters",
+        "published_date": "2026-12-17T19:11:30+00:00",
+        "discovered_at": "2026-12-17T23:12:41.055717+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMisgFBVV95cUxOX0JaTkYzRHlMY1IwbkpVSXI5bkhqaDhsWThNOUQ2THVVVUVnckkxMjFRdDhGOEp2bGxBaXdEV1FhNDBVT2U3cEoxUWFPbE5qdVUyXzVRRjBSMTBQRGp4UkI4M3RHOTg2akQ3UkxPQTVJV3pEMHFaaTJsLXBmUEdyNlJtUjJ4enBNNE5RbzIxR0dRdFJieHV5UTUzZUxCM0Y0azdabGRsTzBwd0Z1WjU2Wkdn?oc=5": {
+        "title": "Takeaways: Republicans turn on Trump ally Lutnick, defy president over Epstein",
+        "source": "Reuters",
+        "published_date": "2026-12-17T20:46:11+00:00",
+        "discovered_at": "2026-12-17T23:12:41.055719+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMisgFBVV95cUxPWktuTzFxLW05VVE4R0cwemlUb3J3X2tfT29UYnlITXpvSzRlY0h0cEJDc3NnM3dTbTh1Vy1RWm5BOTFkaGo4RGN5TjduMkNwSEROLWJSSkpmbk5fQ2JUU2g0MHEyNExScjc5NzBRSlBzYUFWZ3lhMU1FV2VYcFBid0QxSTQtZG1RbXp1T1p5VjJmLWlvNkQzZUlkWlVSSC1QZTJ5QWhNLXBWSGZiaWRNM2xR?oc=5": {
+        "title": "Newsweek files class action against OpenAI over AI training",
+        "source": "Reuters",
+        "published_date": "2026-12-17T17:13:22+00:00",
+        "discovered_at": "2026-12-17T23:12:41.055721+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMivAFBVV95cUxPdlhuOVprS28zSkEzUUVMenVwNjhDWDZuNmt0am9VeTdENWR3SnBYcTR3VzExOVdXSTZoNXhVbTJFeGw0djZoR25xaTRUMmgwNzJlYU9BVXZxdVUwN1JzLVhEXzBja0pUeHNNQnVkY0NLYnRNOFVYbDNzV2JuS0RSUzVfZm9MVFRVTkNNb1dtZHQyLXdkOHFFYmE5M2FaRlNycWhEeElnWXhmaW96N2NwU0VlRGxQcGpCT0J1LQ?oc=5": {
+        "title": "Meta plans enterprise version of Muse AI assistant in first half of 2027, The Information reports",
+        "source": "Reuters",
+        "published_date": "2026-12-17T20:05:43+00:00",
+        "discovered_at": "2026-12-17T23:12:41.055723+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiswFBVV95cUxQYTdGWTJRak1QNnFvSFNuVFBqUmEwMUMxbXRIQ1lRWkZtck5LaWZtckViNzE2WkRFT2xYd25sZWJSclBfX2Fxa0J2NkRJUlFoR0xsQVBTX1ZFOW5xbTZEbmYxbmFpT0IxZU8xT2Rmb2cwR3kyVGRJTUZkUlNENVdYWENNd2lqc0FWLThDQjZsbkZXUkd4V2ZCOWlrekVpWlBsd0dOVE1hZTRfU3ZlYmlfRXBHVQ?oc=5": {
+        "title": "Who said what at Senate questioning of Commerce Secretary Lutnick",
+        "source": "Reuters",
+        "published_date": "2026-12-17T18:39:56+00:00",
+        "discovered_at": "2026-12-17T23:12:41.055734+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMEpEX0xha3FWUWNyQUR6Q3lrOTVKUFNmN1ZYTTR0ZWdlbGhWU3E5MWcxLVFjYkVKTTNzWUpBNmZsMTBwVkhQUmNlODdvY0ZGT2UybGR6UDA3eVZOdUU3dHZjVGE1Q1N5NjQwQ2VYVjZzdG1DNlBmQ0I4TDdRZk9qR1QwMExUTUdpS1Z0eVFkLXV4aDVRZ3EtTjZKam01S2pSMGMzc3hYYlJUeTQtVVV2NUxfZkNaQQ?oc=5": {
+        "title": "Explainer: Five questions US lawmakers are likely to ask Lutnick involving Nvidia",
+        "source": "Reuters",
+        "published_date": "2026-12-17T12:00:28+00:00",
+        "discovered_at": "2026-12-17T23:12:41.055738+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZ3N6NUJ6X3I5eVEzbTVDUTYxY2JKN01GaXpoRVJNNXE3TEg0T0RMWWJkQWRpQURtVEQwQTExcVNwTFNXNGZTd1lfUkdPYnREN1VaM1dkVDh1M0R2SWNacjBhUkZYU3VWSlZWcE1NOG03SV9ZUTlsMklsdFVuUWlQTEtqR1hGdFhtc3NlSEUzbm4yb3o5TXRMOW05Tjg0NjhwcmMxZHZIQTVlVzlzaVhRcVlmNGtlRk5zekpEeA?oc=5": {
+        "title": "Microsoft 365 Copilot quarterly subscriber growth slows sharply, The Information reports",
+        "source": "Reuters",
+        "published_date": "2026-12-17T18:24:27+00:00",
+        "discovered_at": "2026-12-17T23:12:41.055751+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMirwFBVV95cUxPa09nN2NkVEFMc29vc0JTMlViQkRzdFo5dDFpa2JkeUNKM1BCb2NJek5oenVLY3dfbE9NOE1EcFRNREZNWU84a2VuNjhLWmtJRVpRcnN1azRodGZrMmdhb3VfYUM0LXhnUl9yMTJKOEY3cVk3QWFTNkljVEpwc2h4OTdIRlQzcFlIWlVFZXhaV3hxT185X1RhMmN1M0tIdFhhY0tOLW1kV2JESFIwS1J3?oc=5": {
+        "title": "Lutnick's close friendship with Trump tested at contentious Senate hearing",
+        "source": "Reuters",
+        "published_date": "2026-12-17T20:33:14+00:00",
+        "discovered_at": "2026-12-17T23:12:41.055754+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiPEFVX3lxTE8tZ2hNa2FhcURvbGFUZGY4clA5d1FnWlJWbnIzV2dfOFVDdDRNQ25lY2s2dzFLV2ZYRHBldA?oc=5": {
+        "title": "Reuters | Breaking International News & Views",
+        "source": "Reuters",
+        "published_date": "2026-12-17T20:38:46+00:00",
+        "discovered_at": "2026-12-17T23:12:41.055755+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNbUNQN05ab0RtTV9QaWNjSjU5V2haT1o4RmtyRmVNLU5JT0FJZjh1cEp3VmZLWnJ1M1dGemIxQXdpd2tuMF8zVzJWYzNMMGEyenNGNnBMLVMyOG5YUjdiZmhtcFlpSVRmaDhmZjJtcnQ2UVdjSjI2blFpcThYV0ZaaUE3Yi1TY0J5LXZqMnh5UnB6V214T1BEU3c1OWNLcERCWEtyTlI3ZW5fUmNlUjA0cnFSbm94Zm5hcGVob3Z3SmM3QQ?oc=5": {
+        "title": "PODCAST: Trump vetoes Epstein bill, Lutnick chip grilling, Amazon drivers and Nordic air power",
+        "source": "Reuters",
+        "published_date": "2026-12-17T11:28:38+00:00",
+        "discovered_at": "2026-12-17T23:12:41.055757+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbDRKNG1HVmZYeWRQLU5oN2U2MGEzNDhxbTgxVk9pa1ZtTWc4YmJZTnkzWnZfSE1LZjFxV2VPQmRYd3M3VlhweDdXQ0xTc045UnJDTTZudHd2RmNVN3F6WGNJek9jSDVBcnRtTnVCZWp2VnhrZmt2RVZQVTZia0dteVZ2eURDbjFPYllLTkFGdm9OenNOSEtKMjhreGY1bzF3YVZpTQ?oc=5": {
+        "title": "Micron deepens US chipmaking push with $25 billion New York investment",
+        "source": "Reuters",
+        "published_date": "2026-12-17T16:39:46+00:00",
+        "discovered_at": "2026-12-17T23:12:41.055759+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRVBUTTBmaGh2VWFjSzZMa0VXSzBuRU95YVVkVlJkY0FvbmNDSjl0OTZrYy1LenBFNk0zbGg5cW9OdzJjNTRUWFpqaFZFY253THNxek5GSHcwUFZya2lzeFB6VU5DZDc5cXNlU1pualZ3bzI5UU9IS3BoVmE3bHhXdllfdzBSSGl3M0FkNXYzTXVWSHluR2hHR3c4Rkp3Vk1WV25yR09CODBxS3NCR2hIWA?oc=5": {
+        "title": "US bank stocks endure worst rout in decades as pitfalls multiply",
+        "source": "Reuters",
+        "published_date": "2026-12-17T17:05:26+00:00",
+        "discovered_at": "2026-12-17T23:12:41.055761+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZDRWbzlVUUcwaU5vcUNYZUFqQUwyampnZ2VCckxpLUNxOFlMem5odVVyVjJSQ3dlWXJBSnUtbEtBTmxLeDZLcFgtZDBRLXlSNVVXakNVdEx1aF9xWGdPemxoWEZrbTZqbjR0U1I5UXRRdXpoeVNiUi1JTEhFM2tJVEhyeXFNWXE3Wi1Db0t2MA?oc=5": {
+        "title": "Lutnick says chip-tracking requirement in the works",
+        "source": "Reuters",
+        "published_date": "2026-12-17T21:28:57+00:00",
+        "discovered_at": "2026-12-17T23:12:41.055763+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTHNPaXlrbWYyT0JRcnlydXJwNEFCWG1CSThHVGViZGdoSFhQWHJCYmNFZ0w1OHFnbmRCU3JkUzA5WTE2dExnenI1LUQ4cTVxMlBiZVNVNEl0Ulp0Y0dnT19ZUTJyQU9mZVN6NzI2ckF1UkRqSnVIdXJGQnlHTU1SeHJmazdtU3NYV09SS1BEci1aNFlGc0YwN015R080UWpvMlBfNlVwSWNRcXVEcHJmNnN1WmdKZw?oc=5": {
+        "title": "French investment manager Ardian hit by 'major' cybersecurity incident",
+        "source": "Reuters",
+        "published_date": "2026-12-17T17:21:30+00:00",
+        "discovered_at": "2026-12-17T23:12:41.055766+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMingFBVV95cUxPaFZWSGZtNk92bkZrQ1B2Ujk2aUxCT0d5S3VLZGJwU1MtVk5SaHFmdUFNVV9wdVpLOWNqSDNGQWhBOXk4c053WGJJYm9YZXdfWWFoMjVxdEdjVnJWa2tYNUd5dDFRMkNmSVJZSkVRRlFIdDlmMWVzVWo2bERkN1Z3MG9CQUdfbVpoc2xYR05fMUYyekdkSjZvTDhoakpnUQ?oc=5": {
+        "title": "J.P.Morgan, Jefferies lower S&P 500 targets as market rally loses steam",
+        "source": "Reuters",
+        "published_date": "2026-12-15T10:47:37+00:00",
+        "discovered_at": "2026-12-17T23:12:41.055769+00:00",
+        "status": "PENDING"
+    },
+    "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/": {
+        "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
+        "source": "Ars Technica AI",
+        "published_date": "2026-12-17T21:45:45+00:00",
+        "discovered_at": "2026-12-17T23:12:41.055771+00:00",
+        "status": "PENDING"
+    },
+    "https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/": {
+        "title": "LG announces \"AI sidekick\" software for its 2027 monitors",
+        "source": "Ars Technica AI",
+        "published_date": "2026-12-17T19:18:22+00:00",
+        "discovered_at": "2026-12-17T23:12:41.055773+00:00",
+        "status": "PENDING"
+    },
+    "https://the-decoder.com/claudes-new-quick-write-feature-lets-you-dictate-into-almost-any-desktop-app/": {
+        "title": "Claude's new Quick Write feature lets you dictate into almost any desktop app",
+        "source": "The Decoder",
+        "published_date": "2026-12-17T20:02:05+00:00",
+        "discovered_at": "2026-12-17T23:12:41.055777+00:00",
+        "status": "PENDING"
+    },
+    "https://the-decoder.com/suspected-ai-powered-cyberattacks-continue-to-hit-the-private-sector-and-us-government/": {
+        "title": "Suspected AI-powered cyberattacks continue to hit the private sector and US government",
+        "source": "The Decoder",
+        "published_date": "2026-12-17T19:25:53+00:00",
+        "discovered_at": "2026-12-17T23:12:41.055779+00:00",
+        "status": "PENDING"
+    },
+    "https://the-decoder.com/anthropic-publishes-hundreds-of-ai-generated-biology-hypotheses/": {
+        "title": "Anthropic publishes hundreds of AI-generated biology hypotheses",
+        "source": "The Decoder",
+        "published_date": "2026-12-17T18:39:41+00:00",
+        "discovered_at": "2026-12-17T23:12:41.055781+00:00",
+        "status": "PENDING"
+    },
+    "https://the-decoder.com/arm-and-anthropic-want-one-standard-for-ai-agents-in-robotics-and-industry/": {
+        "title": "Arm and Anthropic want one standard for AI agents in robotics and industry",
+        "source": "The Decoder",
+        "published_date": "2026-12-17T17:41:20+00:00",
+        "discovered_at": "2026-12-17T23:12:41.055783+00:00",
+        "status": "PENDING"
+    },
+    "https://the-decoder.com/google-finance-lands-on-iphone-with-ai-answers-about-your-portfolio/": {
+        "title": "Google Finance lands on iPhone with AI answers about your portfolio",
+        "source": "The Decoder",
+        "published_date": "2026-12-17T17:00:48+00:00",
+        "discovered_at": "2026-12-17T23:12:41.055785+00:00",
+        "status": "PENDING"
+    },
+    "https://the-decoder.com/openais-donut-shaped-ai-speaker-reportedly-slips-to-march-or-april-amid-supply-chain-issues/": {
+        "title": "OpenAI's donut-shaped AI speaker reportedly slips to March or April amid supply chain issues",
+        "source": "The Decoder",
+        "published_date": "2026-12-17T16:53:32+00:00",
+        "discovered_at": "2026-12-17T23:12:41.055787+00:00",
+        "status": "PENDING"
+    },
+    "https://simonwillison.net/2026/Dec/17/datasette-paper/": {
+        "title": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)",
+        "source": "Simon Willison",
+        "published_date": "2026-12-17T21:14:21+00:00",
+        "discovered_at": "2026-12-17T23:12:41.055790+00:00",
+        "status": "PENDING"
+    },
+    "https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2/": {
+        "title": "datasette-enrichments-re2 0.2a0",
+        "source": "Simon Willison",
+        "published_date": "2026-12-17T01:02:01+00:00",
+        "discovered_at": "2026-12-17T23:12:41.055792+00:00",
+        "status": "PENDING"
+    },
+    "https://simonwillison.net/2026/Dec/17/re2-pyodide/": {
+        "title": "re2-pyodide v1.1.20261208",
+        "source": "Simon Willison",
+        "published_date": "2026-12-17T00:42:42+00:00",
+        "discovered_at": "2026-12-17T23:12:41.055794+00:00",
+        "status": "PENDING"
+    },
+    "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing": {
+        "title": "Congress found a guy they’re madder at than Jensen Huang",
+        "source": "The Verge AI",
+        "published_date": "2026-12-17T21:56:23+00:00",
+        "discovered_at": "2026-12-17T23:12:41.055799+00:00",
+        "status": "PENDING"
+    },
+    "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine": {
+        "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
+        "source": "The Verge AI",
+        "published_date": "2026-12-17T18:53:08+00:00",
+        "discovered_at": "2026-12-17T23:12:41.055801+00:00",
+        "status": "PENDING"
+    },
+    "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation": {
+        "title": "You can use Claude to dictate text in other apps and websites now",
+        "source": "The Verge AI",
+        "published_date": "2026-12-17T18:12:25+00:00",
+        "discovered_at": "2026-12-17T23:12:41.055802+00:00",
+        "status": "PENDING"
+    },
+    "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/": {
+        "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+        "source": "TechCrunch AI",
+        "published_date": "2026-12-17T22:16:36+00:00",
+        "discovered_at": "2026-12-17T23:12:41.055806+00:00",
+        "status": "PENDING"
+    },
+    "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/": {
+        "title": "Mercor acknowledges customers paused projects after security incident",
+        "source": "TechCrunch AI",
+        "published_date": "2026-12-17T20:58:38+00:00",
+        "discovered_at": "2026-12-17T23:12:41.055808+00:00",
+        "status": "PENDING"
+    },
+    "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/": {
+        "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+        "source": "TechCrunch AI",
+        "published_date": "2026-12-17T20:52:29+00:00",
+        "discovered_at": "2026-12-17T23:12:41.055810+00:00",
+        "status": "PENDING"
+    },
+    "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/": {
+        "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+        "source": "TechCrunch AI",
+        "published_date": "2026-12-17T19:55:41+00:00",
+        "discovered_at": "2026-12-17T23:12:41.055812+00:00",
+        "status": "PENDING"
+    },
+    "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/": {
+        "title": "Small pipes could be a big business—if Autofac can automate it",
+        "source": "TechCrunch AI",
+        "published_date": "2026-12-17T19:30:32+00:00",
+        "discovered_at": "2026-12-17T23:12:41.055814+00:00",
+        "status": "PENDING"
+    },
+    "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/": {
+        "title": "Mistral takes aim at China’s open AI dominance with two new models",
+        "source": "TechCrunch AI",
+        "published_date": "2026-12-17T18:29:37+00:00",
+        "discovered_at": "2026-12-17T23:12:41.055815+00:00",
+        "status": "PENDING"
+    },
+    "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/": {
+        "title": "Lovable now lets you vibe-code native iOS and Android apps",
+        "source": "TechCrunch AI",
+        "published_date": "2026-12-17T18:09:35+00:00",
+        "discovered_at": "2026-12-17T23:12:41.055817+00:00",
+        "status": "PENDING"
+    },
+    "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/": {
+        "title": "Meta’s Muse wants to be the voice of your app",
+        "source": "TechCrunch AI",
+        "published_date": "2026-12-17T18:00:31+00:00",
+        "discovered_at": "2026-12-17T23:12:41.055819+00:00",
+        "status": "PENDING"
+    },
+    "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/": {
+        "title": "Claude will now let you trigger tasks and write emails by voice",
+        "source": "TechCrunch AI",
+        "published_date": "2026-12-17T18:00:08+00:00",
+        "discovered_at": "2026-12-17T23:12:41.055821+00:00",
+        "status": "PENDING"
+    },
+    "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/": {
+        "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
+        "source": "TechCrunch AI",
+        "published_date": "2026-12-17T17:42:57+00:00",
+        "discovered_at": "2026-12-17T23:12:41.055822+00:00",
+        "status": "PENDING"
+    },
+    "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/": {
+        "title": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
+        "source": "TechCrunch AI",
+        "published_date": "2026-12-17T17:00:00+00:00",
+        "discovered_at": "2026-12-17T23:12:41.055824+00:00",
         "status": "PENDING"
     }
 }

@@ -1,8 +1,59 @@
 {
   "version": 1,
   "site": "https://genai-pro.com",
-  "updated_at": "2026-12-17T16:09:26.707683+00:00",
+  "updated_at": "2026-12-17T23:13:58.440715+00:00",
   "articles": [
+    {
+      "id": "2026-12-17-gemini-decision-2-launches-with-faster-multimodal-scoring-nvidia-shows-a",
+      "slug": "2026-12-17-gemini-decision-2-launches-with-faster-multimodal-scoring-nvidia-shows-a",
+      "published_at": "2026-12-17T23:13:58.425919+00:00",
+      "title": "Gemini Decision 2 Launches with Faster Multimodal Scoring; NVIDIA Shows Agent Cost Cuts Using Nemotron 3.5 Decision",
+      "dek": "Google rolls out Gemini Decision 2 at $0.10 per million tokens, delivering sub‑200 ms latency on multimodal inputs, while NVIDIA’s fine‑tuned Nemotron 3.5 Decision trims API spend by up to 44% in coding agents.",
+      "lead": "Google announced Gemini Decision 2, a multimodal decision model that scores inputs in milliseconds for a flat $0.10 per million tokens. At the same time, NVIDIA demonstrated that a fine‑tuned Nemotron 3.5 Decision can trigger model handoffs in coding agents, cutting API costs by roughly 44% without major loss in solve rate.",
+      "category": "ENTERPRISE AI",
+      "tags": [
+        "decision models",
+        "multimodal AI",
+        "Gemini",
+        "Nemotron",
+        "agent handoff"
+      ],
+      "read_minutes": 2,
+      "sections": [
+        {
+          "heading": "",
+          "body": "Gemini Decision 2 arrives in Google AI Studio and Gemini for Business as a direct‑output decision model. Unlike generative LLMs that emit token streams, it ingests a single multimodal payload and returns a vector of probability scores for each posed question. Pricing matches the earlier Gemini Decision 1 at $0.10 per million input tokens, with no charge for output tokens. Early adopters have already logged more than 30 billion decisions through the API, and internal Google teams report replacing custom classifiers with Gemini Decision 2 for contract review, support‑call routing, and video compliance checks.\n\nNVIDIA’s recent blog details a fine‑tuned Nemotron 3.5 Decision model embedded in the Switchyard agent framework. The model watches each tool turn, scores a READY probability, and triggers a one‑way handoff to a smaller, cheaper model when confidence exceeds a threshold. Experiments on 1,727 coding trajectories across 1,338 SWE‑rebench tasks showed average API spend dropping from $0.22 to $0.08 per run—a 65% reduction—while maintaining comparable solve rates. The handoff logic was trained on over 98,000 labeled examples derived from human‑annotated turn‑by‑turn decisions."
+        },
+        {
+          "heading": "",
+          "body": "Engineers adopting Gemini Decision 2 should benchmark latency and accuracy on their specific multimodal workloads, as the model’s 256K context window and rubric‑scoring gains may not translate uniformly across domains. The flat‑rate pricing encourages high‑volume usage, but cost‑effectiveness still hinges on the number of questions per request; batching hundreds of queries yields the best per‑decision economics.\n\nNVIDIA’s handoff approach highlights a growing pattern: decision‑oriented models can act as lightweight gatekeepers, routing tasks to cheaper specialists. Teams building autonomous agents may replicate this pattern by training a readiness detector on their own tool‑call logs, balancing cost savings against the modest drop in solve rate observed on benchmark suites."
+        }
+      ],
+      "takeaways": [
+        "Gemini Decision 2 ties for the top spot on the Artificial Analysis Decision Index with a score of 79 and latency of 120‑170 ms per request.",
+        "The model supports text, image, audio, video, and PDF inputs and returns probability scores for hundreds of yes/no, multiple‑choice, or rubric questions in a single forward pass.",
+        "NVIDIA’s Switchyard integration uses Nemotron 3.5 Decision to detect when a smaller model can take over, reducing average API cost from $0.22 to $0.08 per run (65% drop).",
+        "On benchmark suites Terminal‑Bench 2.1 and DeepSWE 1.1, the handoff strategy saved 44.2% and 39.0% of API spend respectively, with solve‑rate penalties of only 2.95 and 2.95 percentage points."
+      ],
+      "analyst_note": "",
+      "sources": [
+        {
+          "name": "Hugging Face Blog",
+          "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+          "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff"
+        },
+        {
+          "name": "Google DeepMind",
+          "title": "Gemini Decision 2: A frontier decision model",
+          "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/"
+        }
+      ],
+      "media": {
+        "url": "https://raw.githubusercontent.com/frasheed-dev/GenAI-Pro-Agent/main/data/media/2026-12-17-gemini-decision-2-launches-with-faster-multimodal-scoring-nvidia-shows-a.jpg",
+        "type": "image",
+        "alt": "Gemini Decision 2 Launches with Faster Multimodal Scoring; NVIDIA Shows Agent Cost Cuts Using Nemotron 3.5 Decision"
+      }
+    },
     {
       "id": "2026-12-17-advancing-frontier-cyber-defense-with-gemini-titanium",
       "slug": "2026-12-17-advancing-frontier-cyber-defense-with-gemini-titanium",
