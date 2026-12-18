@@ -1,8 +1,59 @@
 {
   "version": 1,
   "site": "https://genai-pro.com",
-  "updated_at": "2026-12-18T15:59:36.663321+00:00",
+  "updated_at": "2026-12-18T23:14:31.892340+00:00",
   "articles": [
+    {
+      "id": "2026-12-18-aws-adds-z-ai-s-glm-5-4-to-bedrock-as-google-rolls-out-gemini-helium",
+      "slug": "2026-12-18-aws-adds-z-ai-s-glm-5-4-to-bedrock-as-google-rolls-out-gemini-helium",
+      "published_at": "2026-12-18T23:14:31.880976+00:00",
+      "title": "AWS adds Z.ai’s GLM 5.4 to Bedrock as Google rolls out Gemini Helium",
+      "dek": "Amazon Bedrock now hosts Z.ai’s coding‑focused GLM 5.4, while Google introduces Gemini Helium, a faster, cheaper model aimed at routine workflows and AI agents.",
+      "lead": "Amazon Web Services announced the availability of Z.ai’s GLM 5.4 on its Bedrock platform, targeting coding and multi‑step reasoning tasks. At the same time, Google launched Gemini Helium, a model optimized for everyday work and parallel AI agents, promising lower latency and cost than its predecessor Gemini 4 Hydrogen. Both releases aim to tighten the pricing‑performance gap for enterprise AI workloads.",
+      "category": "ENTERPRISE AI",
+      "tags": [
+        "GLM 5.4",
+        "Gemini Helium",
+        "AWS Bedrock",
+        "AI agents",
+        "model pricing"
+      ],
+      "read_minutes": 2,
+      "sections": [
+        {
+          "heading": "",
+          "body": "AWS integrated Z.ai’s GLM 5.4 into Bedrock as a managed, pay‑per‑token service. The model’s loop‑transformer architecture reuses a 28‑layer block for a second pass, refining outputs without duplicating weights. In addition to text, GLM 5.4 now accepts image and video inputs, expanding its use cases to design, game, and video generation. Bedrock keeps inference within the AWS data boundary, applying a zero‑operator‑access security model that prevents Z.ai from seeing prompts, completions, or logs.\n\nGoogle’s Gemini Helium is positioned as the default model for the new Gemini agent and for routine coding tasks. Helium’s “reasoning” setting lets developers trade latency for depth; at the default level it reaches Hydrogen’s highest intelligence score with roughly 40% fewer output tokens. Pricing mirrors Hydrogen at $1.50 per million input and $7.50 per million output tokens, but benchmark results show Helium outpacing Hydrogen across Code Arena, SWE‑sweep, HLE‑Diamond, and multi‑step agent exams. The model also handles up to 1 million tokens, making it suitable for large, complex documents such as image‑classification archives."
+        },
+        {
+          "heading": "",
+          "body": "From an engineering perspective, GLM 5.4’s loop transformer reduces parameter count but adds a second inference pass, which may increase latency for latency‑sensitive services. Teams must weigh the benefit of refined outputs against the extra compute cycle, especially when operating at scale.\n\nGemini Helium’s cost‑effective token usage and parallel‑agent design suggest a shift toward modular AI pipelines, where a fast, cheap model handles high‑throughput tasks while larger models tackle open‑ended reasoning. Organizations should monitor how Helium’s reasoning settings interact with tool‑calling frameworks and evaluate Bedrock’s cross‑region inference profiles for latency versus data‑sovereignty requirements."
+        }
+      ],
+      "takeaways": [
+        "GLM 5.4 uses a loop transformer that runs a shared 28‑layer block twice, adding image and video inputs absent in GLM 5.3.",
+        "Gemini Helium matches Hydrogen’s top‑setting intelligence while using about 40% fewer output tokens and costs $1.50 per million input and $7.50 per million output tokens.",
+        "Both models support a 1 million‑token context window, enabling processing of very long documents and codebases.",
+        "Google’s Helium scores higher than Hydrogen on Code Arena, SWE‑sweep, and multi‑step agent benchmarks, while AWS highlights zero‑operator‑access data security for Bedrock inference."
+      ],
+      "analyst_note": "",
+      "sources": [
+        {
+          "name": "AWS ML Blog",
+          "title": "Introducing GLM 5.4 on Amazon Bedrock",
+          "url": "https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock/"
+        },
+        {
+          "name": "The Decoder",
+          "title": "Google launches Gemini Helium, a fast new AI model for everyday work and AI agents",
+          "url": "https://the-decoder.com/google-launches-gemini-helium-a-fast-new-ai-model-for-everyday-work-and-ai-agents/"
+        }
+      ],
+      "media": {
+        "url": "https://raw.githubusercontent.com/frasheed-dev/GenAI-Pro-Agent/main/data/media/2026-12-18-aws-adds-z-ai-s-glm-5-4-to-bedrock-as-google-rolls-out-gemini-helium.jpg",
+        "type": "image",
+        "alt": "AWS adds Z.ai’s GLM 5.4 to Bedrock as Google rolls out Gemini Helium"
+      }
+    },
     {
       "id": "2026-12-18-anthropic-offers-100-million-grants-to-test-claude-s-biology-conjectures",
       "slug": "2026-12-18-anthropic-offers-100-million-grants-to-test-claude-s-biology-conjectures",

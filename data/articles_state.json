@@ -28288,5 +28288,239 @@
         "published_date": "2026-12-16T19:04:53+00:00",
         "discovered_at": "2026-12-18T15:58:18.908911+00:00",
         "status": "PENDING"
+    },
+    "https://openai.com/index/human-oversight-of-ai-research": {
+        "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+        "source": "OpenAI",
+        "published_date": "2026-12-18T11:30:00+00:00",
+        "discovered_at": "2026-12-18T23:13:11.061540+00:00",
+        "status": "PENDING"
+    },
+    "https://openai.com/index/how-we-built-intelligent-ui": {
+        "title": "How we built Intelligent UI in ChatGPT",
+        "source": "OpenAI",
+        "published_date": "2026-12-18T08:00:00+00:00",
+        "discovered_at": "2026-12-18T23:13:11.061552+00:00",
+        "status": "PENDING"
+    },
+    "https://openai.com/index/introducing-gpt-live-1-2": {
+        "title": "Introducing GPT-Live-1.2 with full-duplex video",
+        "source": "OpenAI",
+        "published_date": "2026-12-18T08:00:00+00:00",
+        "discovered_at": "2026-12-18T23:13:11.061556+00:00",
+        "status": "PENDING"
+    },
+    "https://openai.com/index/faster-inference-with-etched": {
+        "title": "From better models to faster inference with Etched",
+        "source": "OpenAI",
+        "published_date": "2026-12-18T00:00:00+00:00",
+        "discovered_at": "2026-12-18T23:13:11.061558+00:00",
+        "status": "PENDING"
+    },
+    "https://openai.com/index/market-beyond-your-means": {
+        "title": "Market beyond your means",
+        "source": "OpenAI",
+        "published_date": "2026-12-18T00:00:00+00:00",
+        "discovered_at": "2026-12-18T23:13:11.061561+00:00",
+        "status": "PENDING"
+    },
+    "https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock/": {
+        "title": "Introducing GLM 5.4 on Amazon Bedrock",
+        "source": "AWS ML Blog",
+        "published_date": "2026-12-18T19:10:24+00:00",
+        "discovered_at": "2026-12-18T23:13:11.061567+00:00",
+        "status": "PUBLISHED",
+        "publish_history": {
+            "facebook": "2026-12-18T23:14:36.743083+00:00",
+            "linkedin": "2026-12-18T23:14:44.165759+00:00"
+        },
+        "updated_at": "2026-12-18T23:14:44.165778+00:00"
+    },
+    "https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations/": {
+        "title": "Set numeric targets in Amazon SageMaker AI inference recommendations",
+        "source": "AWS ML Blog",
+        "published_date": "2026-12-18T18:44:55+00:00",
+        "discovered_at": "2026-12-18T23:13:11.061570+00:00",
+        "status": "PENDING"
+    },
+    "https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore/": {
+        "title": "Understanding AI agent costs: Agent-level cost visibility with Amazon Bedrock AgentCore",
+        "source": "AWS ML Blog",
+        "published_date": "2026-12-18T18:17:12+00:00",
+        "discovered_at": "2026-12-18T23:13:11.061572+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMivAFBVV95cUxOcFBRLVIyUTU5LVM5blZGWDUxNWpyUHFSQ3p0bmlMV2FWSFM2aDE4ZUlncjczRDM3dHN5TVhhREtDdnhlWm1vQ3ljcDdpVy1YNkdoWlIwTklReEV4RWx5U1hpclZQOGVTVVZhMTQ4RUoybHhTc2puTEhsZGc0TXdUNjdqYlY0djVnN08zTlJ3enhVV1dZdEt1UW9nendnbGtSSjRtbXZHSkpCR0V3M3gwT2dFOG9pWGlzakp5Yg?oc=5": {
+        "title": "Microsoft speeds up post-quantum encryption overhaul after NSA warning on AI threats",
+        "source": "Reuters",
+        "published_date": "2026-12-18T17:10:31+00:00",
+        "discovered_at": "2026-12-18T23:13:11.061577+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMFBQRFpmRnhkUm1pcWJZLUlPTWxnUW1nQ1pyT0dnVHJNcUhIS0JFcGpwV0s5Q0ZMbWktYnVIbkFnMVhLYVhhS1o5QTdyZ0xGc3pqUlliM1FzVktPdExhUGEwcXFudVYwa0xsWi1ZWHdJS21vY0w4bWJXVkpyM3AwYkx5RmFod1JYVlFibUU1bkNaLVVna1NwcE9YZVM3ZlhsSDl6REpoYjhOblppZHRrTEQ0Wi1Zdw?oc=5": {
+        "title": "Schumer says putting guardrails on AI will top Democrats' agenda in new Congress",
+        "source": "Reuters",
+        "published_date": "2026-12-18T19:10:09+00:00",
+        "discovered_at": "2026-12-18T23:13:11.061579+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbFlZNE00UFc2SjI1TzlYTjkwMTVFeGJaSlcxZS1NcVNKQllmdDd5UUtOTkxuZk5JX1QwWi1PQ1lodkdwRHdxenhja05NaG5fRVFGSXlCZnk0dC1mZjQ3MWVFMHpucVYyVFZMVDBUdHBENGxuLW83Sjc1UDBGRWNUbnN0Qk1mdUxiXzh4amFFdFRFQXNxRkNtam5QakJNVlZMdThnMFRGTTR0R3dDaHROcU5WMTRCM3lGRDNna19QOUVBRjZqNHc?oc=5": {
+        "title": "OpenAI says its researchers often can't tell what their AI tools decided, even on key choices",
+        "source": "Reuters",
+        "published_date": "2026-12-18T21:13:51+00:00",
+        "discovered_at": "2026-12-18T23:13:11.061581+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPV1Q3RndyU1EyYlMtc1Q0SThsbTRfYlk5TDN5VTJvMGxaeUxTYkpOYVg5X19QY1pVWWkyNW5pM0puSGpiUF9SUkU0Nkk5QU56YTZjRXJkVUo1dU96M0R2dWZicS1UWW9jUEJ2LUVkVkZIT0F3TV91dVpBcXFkQ1RBMmE1alBSeDI3Wnl0WGJNdFJiem0xMGpXUkhrcnZTSTRvUWNNcEw3RUZ5UjU3eS1JS0c5SThfbGVYNHRv?oc=5": {
+        "title": "US current account widens sharply in third quarter as AI spending boosts imports",
+        "source": "Reuters",
+        "published_date": "2026-12-18T14:35:10+00:00",
+        "discovered_at": "2026-12-18T23:13:11.061590+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMitgFBVV95cUxQN1o2M3U4SlI5VTI2MENHcV9ZYkZybWhNRlRRRjJtRTZwT01Ec09NVG9Na1lIU01uRlZFSVl2ak4wckdRend2aXlvY3ZSWnRQWU1YU05tYXB4M0pta0FvTEFxNHgyeWo3bHMxTW5SS1MzUmt0OE1OQkRFUW04VDIyUzRncHdxVVV3Q3ByTU1oRHROa0t2eVdMRU9nY3REenBfdFIyOTNobEp1VlhiNlc1ZnU1X1R0dw?oc=5": {
+        "title": "AI boom fuels stronger Dutch economic growth, central bank says",
+        "source": "Reuters",
+        "published_date": "2026-12-18T10:35:36+00:00",
+        "discovered_at": "2026-12-18T23:13:11.061594+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMivAFBVV95cUxQT05hTHJzNmFvb1lqb191cmhLQXVQZU4ydF8wSUJocXNvei1SRUNMc1h2S0ctQ1RwTXo4dGRMamVMTDhYc2xEak5EVTR0MjJPeXR0aVRYUWFaa2FNMXF1SjR1WUszNmtYR3p5XzRkWHFWWk0tTDVCOEZGZVYtNUhZTnR5Z0tzSTF3YTZIMFBsVkRUMXNOQTRlR3dwNmV1YnFCS2VUbXFWYldpYjYxNGVmUG9UU1c1cVVXNFlIcw?oc=5": {
+        "title": "South Korea eyes AI exports as foreign interest grows, deputy PM says",
+        "source": "Reuters",
+        "published_date": "2026-12-18T07:13:16+00:00",
+        "discovered_at": "2026-12-18T23:13:11.061597+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNnhrMDg0TjVlaGVDYWVmSk9qZExOamlaZGxwcHlDbFpCYlZqcEZXSFdRY1AtMy1LR2JOdUpHX0VDY3lBX1ZJdWdNa0JTUk9wN3o5NUdheFk4Z1E5MS1HTGVFaHlDT3dCV1hDWVdPQVA0OERIWEtuZUdnUDdVTU5QS1RDOVNoZXVmQjVLN1FNR3ZKYnFLWm1BdlUwUTdOc09IZlpGa2lfZUJ4SXM?oc=5": {
+        "title": "Trump administration blacklists Megaspeed unit",
+        "source": "Reuters",
+        "published_date": "2026-12-18T18:31:14+00:00",
+        "discovered_at": "2026-12-18T23:13:11.061609+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcUZ2RDNfcXZPbkpRem55UzRlSEpneTh0T3JTem02dnRpcXJRMmllY2FlZGc4RG9yeWhzenFocERYdUc5X1h0ZnhaU0hsay1lUFV0UHcxYnhLWFdWMWZBUWd2ZjNTQ09vcXRITVVVYm9pWGMzZW5kNDQzZXpYcmpzM3Q5RlhJTS1FU2NhVU5uTmFmQjFDVjBTWW0yMk5fUzQ?oc=5": {
+        "title": "Bank of Japan raises rates to 31-year high, signals more hikes as yen risks mount",
+        "source": "Reuters",
+        "published_date": "2026-12-17T21:02:00+00:00",
+        "discovered_at": "2026-12-18T23:13:11.061613+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMisgFBVV95cUxNN1hBazB1UW96RGNvb251T003bTlOZ1Fkcm05S3NneTVqT1VnNmRTeUdvVVoyU2dUNjA5RnpGZTFMVFZGelBpRW5xdU15ZS1teXh1Qlo2bTlOeGxwUERheDVfNlpYdHhWa0ozSFBhM254NnlPdERScTdwYlF6WGhUTEd3UU9qRE02a3YtV3J2dGttM3JUa0E1Mm5NRk0zQkVQbnlHVVdUMWVkc285UTlwMkR3?oc=5": {
+        "title": "Micron slides as consumer market weakness, looming data-center regulations cloud outlook",
+        "source": "Reuters",
+        "published_date": "2026-12-18T14:55:35+00:00",
+        "discovered_at": "2026-12-18T23:13:11.061617+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMitwFBVV95cUxNeHZvdzd5TWNhQUlZa1BvcXlWdklqdWFhYzBrd2VRbUxzLWFaQU1rT3pVc1gzY1VXUGMxeFRCdnpSekVhOW8wNDJiNXhGVDFQdVE2Vlh4d2R2Q3IxT3N4ck1sUS00TVE4dGtQSVV4YTdQNXE3V1JXLWI0WFdxUDJ5M21fZlMweDVUa0hwWjE4RnpNa2NyNWZvTFB0VUxvNVhRUGdSek5mVVNMa1NDU1ZXclJydkxXVUE?oc=5": {
+        "title": "Lutnick blames Trump's trade team for shelving blacklisting of Chinese firms",
+        "source": "Reuters",
+        "published_date": "2026-12-17T17:51:46+00:00",
+        "discovered_at": "2026-12-18T23:13:11.061620+00:00",
+        "status": "PENDING"
+    },
+    "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/": {
+        "title": "Mom sues Google, says Gemini urged teen daughter to run away",
+        "source": "Ars Technica AI",
+        "published_date": "2026-12-18T21:59:31+00:00",
+        "discovered_at": "2026-12-18T23:13:11.061622+00:00",
+        "status": "PENDING"
+    },
+    "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/": {
+        "title": "Drone swarm talks like dolphins to hide military comms while hunting subs",
+        "source": "Ars Technica AI",
+        "published_date": "2026-12-18T17:59:32+00:00",
+        "discovered_at": "2026-12-18T23:13:11.061624+00:00",
+        "status": "PENDING"
+    },
+    "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/": {
+        "title": "Anthropic wants to solve biology. It needs scientists’ help.",
+        "source": "Ars Technica AI",
+        "published_date": "2026-12-18T17:00:22+00:00",
+        "discovered_at": "2026-12-18T23:13:11.061627+00:00",
+        "status": "PENDING"
+    },
+    "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/": {
+        "title": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
+        "source": "Ars Technica AI",
+        "published_date": "2026-12-18T16:33:45+00:00",
+        "discovered_at": "2026-12-18T23:13:11.061629+00:00",
+        "status": "PENDING"
+    },
+    "https://the-decoder.com/microsoft-moves-up-its-quantum-safe-encryption-deadline-to-the-end-of-2027-citing-ai-risks/": {
+        "title": "Microsoft moves up its quantum-safe encryption deadline to the end of 2027, citing AI risks",
+        "source": "The Decoder",
+        "published_date": "2026-12-18T19:14:55+00:00",
+        "discovered_at": "2026-12-18T23:13:11.061634+00:00",
+        "status": "PENDING"
+    },
+    "https://the-decoder.com/google-launches-gemini-helium-a-fast-new-ai-model-for-everyday-work-and-ai-agents/": {
+        "title": "Google launches Gemini Helium, a fast new AI model for everyday work and AI agents",
+        "source": "The Decoder",
+        "published_date": "2026-12-18T18:34:29+00:00",
+        "discovered_at": "2026-12-18T23:13:11.061636+00:00",
+        "status": "PUBLISHED",
+        "publish_history": {
+            "facebook": "2026-12-18T23:14:36.754470+00:00",
+            "linkedin": "2026-12-18T23:14:44.177064+00:00"
+        },
+        "updated_at": "2026-12-18T23:14:44.177081+00:00"
+    },
+    "https://the-decoder.com/gpt-live-1-2-lets-chatgpt-see-hear-and-speak-at-the-same-time/": {
+        "title": "GPT-Live-1.2 lets ChatGPT see, hear, and speak at the same time",
+        "source": "The Decoder",
+        "published_date": "2026-12-18T17:43:37+00:00",
+        "discovered_at": "2026-12-18T23:13:11.061637+00:00",
+        "status": "PENDING"
+    },
+    "https://simonwillison.net/2026/Dec/18/search-open-data-portals/": {
+        "title": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
+        "source": "Simon Willison",
+        "published_date": "2026-12-18T21:31:00+00:00",
+        "discovered_at": "2026-12-18T23:13:11.061640+00:00",
+        "status": "PENDING"
+    },
+    "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control": {
+        "title": "ChatGPT’s Skydive voice control is now on Windows",
+        "source": "The Verge AI",
+        "published_date": "2026-12-18T23:04:08+00:00",
+        "discovered_at": "2026-12-18T23:13:11.061645+00:00",
+        "status": "PENDING"
+    },
+    "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust": {
+        "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+        "source": "The Verge AI",
+        "published_date": "2026-12-18T22:37:33+00:00",
+        "discovered_at": "2026-12-18T23:13:11.061647+00:00",
+        "status": "PENDING"
+    },
+    "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/": {
+        "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+        "source": "TechCrunch AI",
+        "published_date": "2026-12-18T22:19:44+00:00",
+        "discovered_at": "2026-12-18T23:13:11.061650+00:00",
+        "status": "PENDING"
+    },
+    "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/": {
+        "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+        "source": "TechCrunch AI",
+        "published_date": "2026-12-18T20:48:26+00:00",
+        "discovered_at": "2026-12-18T23:13:11.061652+00:00",
+        "status": "PENDING"
+    },
+    "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/": {
+        "title": "OpenAI adds live video chat to ChatGPT",
+        "source": "TechCrunch AI",
+        "published_date": "2026-12-18T16:00:00+00:00",
+        "discovered_at": "2026-12-18T23:13:11.061654+00:00",
+        "status": "PENDING"
+    },
+    "https://huggingface.co/papers/2612.28817": {
+        "title": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
+        "source": "Hugging Face Papers",
+        "published_date": "2026-12-17T14:40:56+00:00",
+        "discovered_at": "2026-12-18T23:13:11.061660+00:00",
+        "status": "PENDING"
     }
 }
