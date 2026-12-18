@@ -26725,7 +26725,12 @@
         "source": "Anthropic",
         "published_date": "2026-12-16T15:58:11+00:00",
         "discovered_at": "2026-12-16T19:42:49.843085+00:00",
-        "status": "PENDING"
+        "status": "PUBLISHED",
+        "publish_history": {
+            "facebook": "2026-12-18T02:53:17.939638+00:00",
+            "linkedin": "2026-12-18T02:53:22.926803+00:00"
+        },
+        "updated_at": "2026-12-18T02:53:22.926812+00:00"
     },
     "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/": {
         "title": "Advancing frontier cyber defense with Gemini Titanium",
@@ -27987,6 +27992,81 @@
         "source": "TechCrunch AI",
         "published_date": "2026-12-17T17:00:00+00:00",
         "discovered_at": "2026-12-17T23:12:41.055824+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMioAFBVV95cUxPTzlMQjc2QmhtOHJFWkpyQUh4MkpxYkhlU3paRnMwZU0zTkdaeVF0LTc3UGNDcTRIR3Y2ZFFrRGhUOHlPWmtLWk9WR0E5eFVya25Ldm1rQ0hQbmlBWnB5LXJZTEFnR2daSFhSR2RXUW9oSkpVcmV5NXJkR3hIT0F4VEZWNUd5UzJsd1owbXpCY3B2dUhBLVJPb21ZRGdCYmhp?oc=5": {
+        "title": "COMMENTARY: From G20 to rural Australia, AI firms face backlash and suspicion",
+        "source": "Reuters",
+        "published_date": "2026-12-17T11:55:37+00:00",
+        "discovered_at": "2026-12-18T02:52:52.425663+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZzdLeno0cTJNNEthQThNZE1DYWszYjVSLVlxNHN5NE1NcTVUS2J3bzhjUy1YLXJONzJmY1AxQ0h1eXIyNExRNUYzbC1iNVNLUndaMzNJckREZTVvQ2I1NHVZbjZhM2JsWDhTcFNYRWJjMTFDd2V6cE5PS2haY21jN25pUmg5dk1kWFhoU1NMQ3JzMzVwLXpYcmQyV3Y1NnozMGY0dE5KVTRsb2hMbm9BZUtrZEZEM3BRanpIRjVHaGk1ZXNXRUg2NWpja0s?oc=5": {
+        "title": "Musk, SpaceX sued over claims Grok's advice pushed a man into gambling debt, suicide",
+        "source": "Reuters",
+        "published_date": "2026-12-17T22:14:09+00:00",
+        "discovered_at": "2026-12-18T02:52:52.425671+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcS12SVlmZmVXdTFxZ1NHc0pFVXh5NUhkUnRCU2R5ZnR5RF9IUG1BVU50aElTNWRzdDRjRm9CSklZdFkzZVhURXBjc2hSSTJNSFpieVJ4cVBkMHc3VHBnUzNWT3dIbS1yTnJMVnFtUmliTzJ0cTcyQXh3WnJvTkdGVHY4Ni11M1NFQWpJbm1BNmVzeWpTQ2VSSEFlckFuLWIxQkwtM0VTcTg1Zw?oc=5": {
+        "title": "Accenture forecasts quarterly revenue below estimates citing volatility",
+        "source": "Reuters",
+        "published_date": "2026-12-17T17:24:48+00:00",
+        "discovered_at": "2026-12-18T02:52:52.425689+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQaGwwa2h2c29pNjVaQlM0ZzJQZGZDR1dIUVpsZ0JCMS1BTktaalEtekxqdG01TUdfWjVJOFg5bHpKamxQSVpFZGJzWGFnTGRVX0tQVDFQN3NXbGxQUkZYS0ZNQU5sTnQ5bGVUVFI4empxQjNacl9pX2g0SEc1S25Bd3p3RVR5UUFzVjhLMHdiOHVxLUVYTW9QeHY4ZFU4d2xXWjZTZlZKOGMtaE1wZDRQMEx3dV83bkcx?oc=5": {
+        "title": "COMMENTARY: Fed rate cuts in 2027 may be extremely under-priced",
+        "source": "Reuters",
+        "published_date": "2026-12-16T14:49:12+00:00",
+        "discovered_at": "2026-12-18T02:52:52.425692+00:00",
+        "status": "PENDING"
+    },
+    "https://simonwillison.net/2026/Dec/18/gilad-edelman/": {
+        "title": "Quoting Gilad Edelman",
+        "source": "Simon Willison",
+        "published_date": "2026-12-18T00:27:27+00:00",
+        "discovered_at": "2026-12-18T02:52:52.425698+00:00",
+        "status": "PENDING"
+    },
+    "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/": {
+        "title": "UK mountains in the Grand Canyon",
+        "source": "Simon Willison",
+        "published_date": "2026-12-17T22:32:19+00:00",
+        "discovered_at": "2026-12-18T02:52:52.425700+00:00",
+        "status": "PENDING"
+    },
+    "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law": {
+        "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+        "source": "The Verge AI",
+        "published_date": "2026-12-18T02:01:55+00:00",
+        "discovered_at": "2026-12-18T02:52:52.425705+00:00",
+        "status": "PENDING"
+    },
+    "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/": {
+        "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+        "source": "TechCrunch AI",
+        "published_date": "2026-12-18T01:32:25+00:00",
+        "discovered_at": "2026-12-18T02:52:52.425709+00:00",
+        "status": "PUBLISHED",
+        "publish_history": {
+            "facebook": "2026-12-18T02:53:17.927631+00:00",
+            "linkedin": "2026-12-18T02:53:22.915121+00:00"
+        },
+        "updated_at": "2026-12-18T02:53:22.915130+00:00"
+    },
+    "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/": {
+        "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+        "source": "TechCrunch AI",
+        "published_date": "2026-12-18T01:02:00+00:00",
+        "discovered_at": "2026-12-18T02:52:52.425711+00:00",
+        "status": "PENDING"
+    },
+    "https://huggingface.co/papers/2612.26709": {
+        "title": "AuraWorld: An Agent Harness for Self-Evolving Code to World",
+        "source": "Hugging Face Papers",
+        "published_date": "2026-12-16T00:00:00+00:00",
+        "discovered_at": "2026-12-18T02:52:52.425717+00:00",
         "status": "PENDING"
     }
 }

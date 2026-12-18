@@ -1,8 +1,59 @@
 {
   "version": 1,
   "site": "https://genai-pro.com",
-  "updated_at": "2026-12-17T23:13:58.440715+00:00",
+  "updated_at": "2026-12-18T02:53:13.122316+00:00",
   "articles": [
+    {
+      "id": "2026-12-18-thinking-machines-unveils-inkling-interaction-real-time-ai-demo",
+      "slug": "2026-12-18-thinking-machines-unveils-inkling-interaction-real-time-ai-demo",
+      "published_at": "2026-12-18T02:53:13.071393+00:00",
+      "title": "Thinking Machines Unveils Inkling Interaction Real-Time AI Demo",
+      "dek": "The startup releases a limited U.S. preview of Inkling Interaction, a voice‑video‑screen AI that continuously listens, interrupts, and delegates tasks, edging out Gemini 4 Live on a speech‑to‑speech benchmark.",
+      "lead": "Thinking Machines Lab has opened a public demo of Inkling Interaction, its real‑time AI model that can listen, speak, share screens and video simultaneously. The system decides when to interject, hands complex work to background agents, and can turn spoken ideas into charts, 3D models and web pages on the fly. By the company’s own tests it scores 86.9 on a speech‑to‑speech index, narrowly beating Google’s Gemini 4 Live.",
+      "category": "AI AGENTS",
+      "tags": [
+        "real-time AI",
+        "Thinking Machines",
+        "Inkling Interaction",
+        "speech-to-speech benchmark",
+        "Mira Murati"
+      ],
+      "read_minutes": 2,
+      "sections": [
+        {
+          "heading": "",
+          "body": "Inkling Interaction combines voice, video and screen‑sharing into a single conversational agent. In the company’s blog video, a Brilliant‑powered tutor interrupts a user walking through a math problem, steering the learner toward the correct answer without taking over the dialogue. The model also demonstrates multimodal generation: a spoken prompt instantly produces a chart, a 3D rendering and a web page.\n\nThe preview is hosted as a free web demo for U.S. participants. Developers interested in building products must sign up for a waitlist, and TML has not disclosed pricing or rollout timeline. Internally, the system monitors user speech, decides whether to interject or stay silent, and can offload heavier queries to auxiliary agents while maintaining the live conversation. The company reports a speech‑to‑speech benchmark score of 86.9, just above Google’s Gemini 4 Live, though its start‑talk latency (0.55 seconds) trails Gemini’s 0.41 seconds."
+        },
+        {
+          "heading": "",
+          "body": "Engineering teams should watch Inkling’s latency trade‑off: faster turn‑around may require tighter integration between the front‑end listener and the back‑end task processors. The model’s reliance on background agents raises questions about scaling, especially as the waitlist grows and real‑world usage stresses concurrent task handling. Competitors like Google are already iterating on live multimodal agents, so TML’s narrow benchmark lead may erode quickly without further latency improvements.\n\nBeyond performance, the limited preview highlights a broader trust strategy. Murti’s pledge to “consistently do what I say I will do” translates into a staged rollout that gathers user feedback while protecting the core technology. As the startup pursues a $40 billion valuation and navigates recent co‑founder exits, the next engineering milestone will be opening the API to broader developers without compromising the real‑time experience."
+        }
+      ],
+      "takeaways": [
+        "Inkling Interaction runs continuously, listening and speaking at once, and can pause to let background agents complete tasks while the conversation proceeds.",
+        "In a benchmark released by TML, the model posts an 86.9 speech‑to‑speech score versus Gemini 4 Live’s 86.6, but its latency to start speaking is higher (0.55 s vs 0.41 s).",
+        "The demo is limited to U.S. users; developers must join a waitlist to access the API, and the model is not yet generally available.",
+        "Thinking Machines is valued at roughly $40 billion, down from a $50 billion target, and has seen several co‑founder departures this year."
+      ],
+      "analyst_note": "",
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+          "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/"
+        },
+        {
+          "name": "Anthropic",
+          "title": "Advancing the Model Hardware Standard with Arm",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5oc3pzQ3E5OFBwaUl2bXZPUGVmY0szMVc0Zk41c3ZxOWFULWoxY0FuZTJPZ1JINGVxYnh4c0lrOWd1LVdib0JPdEdSaHMyelR1dGhia0psYy1aRmJBY0FvSksycS1zUlBUUUE?oc=5"
+        }
+      ],
+      "media": {
+        "url": "https://raw.githubusercontent.com/frasheed-dev/GenAI-Pro-Agent/main/data/media/2026-12-18-thinking-machines-unveils-inkling-interaction-real-time-ai-demo.jpg",
+        "type": "image",
+        "alt": "Thinking Machines Unveils Inkling Interaction Real-Time AI Demo"
+      }
+    },
     {
       "id": "2026-12-17-gemini-decision-2-launches-with-faster-multimodal-scoring-nvidia-shows-a",
       "slug": "2026-12-17-gemini-decision-2-launches-with-faster-multimodal-scoring-nvidia-shows-a",
