@@ -27677,7 +27677,12 @@
         "source": "NVIDIA Blog",
         "published_date": "2026-12-17T17:00:35+00:00",
         "discovered_at": "2026-12-17T23:12:41.055701+00:00",
-        "status": "PENDING"
+        "status": "PUBLISHED",
+        "publish_history": {
+            "facebook": "2026-12-18T15:59:44.797320+00:00",
+            "linkedin": "2026-12-18T15:59:51.890500+00:00"
+        },
+        "updated_at": "2026-12-18T15:59:51.890513+00:00"
     },
     "https://aws.amazon.com/blogs/machine-learning/build-and-refine-dashboards-through-conversation-in-aws-quick/": {
         "title": "Build and refine dashboards through conversation in AWS Quick",
@@ -28067,6 +28072,221 @@
         "source": "Hugging Face Papers",
         "published_date": "2026-12-16T00:00:00+00:00",
         "discovered_at": "2026-12-18T02:52:52.425717+00:00",
+        "status": "PENDING"
+    },
+    "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts": {
+        "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+        "source": "Hugging Face Blog",
+        "published_date": "2026-12-18T05:00:13+00:00",
+        "discovered_at": "2026-12-18T15:58:18.908773+00:00",
+        "status": "PENDING"
+    },
+    "https://huggingface.co/blog/qwen4-harness-adapters": {
+        "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+        "source": "Hugging Face Blog",
+        "published_date": "2026-12-18T00:00:00+00:00",
+        "discovered_at": "2026-12-18T15:58:18.908784+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUjltc0VjNDBEQmpXdWJjMTFqTjNNci1OTGRROWJ4UDV1cGJmWjRkSmg2UHFaRGNiaDdPR01KVV91TFZZWEpQeW1TX3dTRWNYLVF5bC1tdE5tTS1ranN6UHNKc3Q0Z05FX3Q4RnFDbmx4eVc1dEpjaWFhTWxnbDhwNXM2X1lpSEJTelZxTFJZOGFlUFc1dE9sbDc0bXRiUFgxTm0tMWZXWkpzSVJPczE5R0N6MV9icGxKRXZ3QmJWd04?oc=5": {
+        "title": "EXCLUSIVE: DOJ tried to question Commerce official on role in Nvidia chip smuggling probe",
+        "source": "Reuters",
+        "published_date": "2026-12-18T15:04:11+00:00",
+        "discovered_at": "2026-12-18T15:58:18.908794+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdDd2clp3bTJiVklmbFJJOFppeHBTekEyNkFOcDVJUXdudURSLUt2akJneGVfMlZHR0hkaFVuVmlYU1ZwRHMwV3Zzc2Z4WHpOTF9lUFp5ZTMwbUxYWEtaZi13WVlid1Exbk1PaDc5Z2ZyLTRUa2o2WHdqVXRtY3lFeFF5QXk4Y0Z6SEh2Sk9aQmxNSkNPZjVTVnYzTTE3dndWM3o1blhadlp3SkE?oc=5": {
+        "title": "From AI euphoria to anxiety: Nvidia's turbulent 2026 in five charts",
+        "source": "Reuters",
+        "published_date": "2026-12-18T11:34:51+00:00",
+        "discovered_at": "2026-12-18T15:58:18.908798+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTWN3cXYxRFlmMnFaQ3JQRWRqYldjbEZJdjdGUi1pOGpxai1qMmQ2Mngya3JVbG4wY25JVnl5ZFlxYkRvRjVJeWtJSW96MGktX1RFRUhSbkdoLXR6TW9TOENiMXlnWHlONUVYZXFwQUhTWl9HZXBibEZhbm1ZM1dCdF82VC1GQVdMUGdUQ3NNRkhOb3lHNlplZjRfRmlkbk1td0tNUlBwUkdjTzBfb1V3bE5BQmVSSkI3S2hGSHQ5VQ?oc=5": {
+        "title": "EXCLUSIVE: Huawei targets over 2 million AI chips in 2027 but memory shortage threatens goal, sources say",
+        "source": "Reuters",
+        "published_date": "2026-12-18T06:14:56+00:00",
+        "discovered_at": "2026-12-18T15:58:18.908801+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiugFBVV95cUxPRWdocFh6VFRFYzRIUUt0QU56R0NYUEt3MGFXbG1ad1Mxb2tNSnZMbHRueFdvQ3V2RVFDN2VTa2ExdHhmYmZaMWpXb0Y3cDVfVHFEQlN2eEk2RW1RVDZ6eWE5eHMtM09XYjBWcnN6MTNHdl8wMlhISG9haldmNEg4Rk9KZXB1RzZUOVNDQ3lRUXU5eUp0OFBXRDNONGlEUWtyYmo1dDJNczhFOEQwT1U0UWtKTEoxOVlDcEE?oc=5": {
+        "title": "China stocks lose their lustre as AI euphoria gives way to hard reality",
+        "source": "Reuters",
+        "published_date": "2026-12-18T08:36:28+00:00",
+        "discovered_at": "2026-12-18T15:58:18.908805+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNjBhVDRXdU4zNFU4emJGbUw4WFR0bVBnVEhHOTQ5a0NFYnQtcHQ1Y2NCaG1vcXhZR2I3dUEzUkp6YldJNGx1RlA3MnloSXVOci12YUlwVGFQMjRjcGRJQ3hSOGJFYk5nVEpEcWJiSDcwSXo3aVdqcVZ3YUw5UTFRSzlmNXZ2WGNtTEZwNUNpODVfMmhoX3RZ?oc=5": {
+        "title": "COMMENTARY: Morning Bid: Is Nvidia off Santa's naughty list?",
+        "source": "Reuters",
+        "published_date": "2026-12-18T11:41:50+00:00",
+        "discovered_at": "2026-12-18T15:58:18.908808+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZk4tZkxOY3IxdlFSRjk5M2w2ZnlYRzY1ZGlhUkZmajFLcTV5bjFwcnZCYmlLUmduWjZoUUY2Rm9teVBMZXFBdi1FdnNvNkdCZkc1bUt3R2w1NXBPRVVhaUh0T1AyVW9SV2N5MjRlV2pGODlTNjB1eGtEbEVGalpLOUduLXBBTGZoTlpTajhESlNsTVYzYXRSWnZZR3JWYWFpM21naS1UakZOdGc1eUtMeGFpQURyUQ?oc=5": {
+        "title": "S&P 500, Nasdaq open subdued as Micron results halt AI rally",
+        "source": "Reuters",
+        "published_date": "2026-12-18T14:36:05+00:00",
+        "discovered_at": "2026-12-18T15:58:18.908811+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSW1rQW01YVFydjN3WE9fZHBiNGhCSE5qbXRLbDEtU0trYjFNU0pFM2xmSWY2U2xPQ1Iwd2N0Uk5qNWdnaHdkNzlXcmxuU2JTYUpuM1JsdklEbC1UcUVwUWhocGp4Nmc5am1uUG1vbVhvQW5ER0x0UWRIbmw0ZENqNzI4RQ?oc=5": {
+        "title": "Stocks mixed as AI concerns persist; ECB, BoJ briefly lift euro, yen",
+        "source": "Reuters",
+        "published_date": "2026-12-18T13:06:08+00:00",
+        "discovered_at": "2026-12-18T15:58:18.908814+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSGdjTGl6NDg3aG9qaGRzY0VRTkJnQkVpV3N6YkRocWFUT0MxM3I1LTBValBSSnJ2d1ppU05WdE9QcE4tckVTRi1vano3MWZTazN5NXZDS2RRS1Z6U20wRklLWTM5OGplNDNENmNkV3hyd0NyV1NSanZuYk02c2xQY3hOLVNIME95RWUtaDRpX0w4Rm45TUNTa25TZnZ6UXI5bGl1aVBzZklhX3Y5?oc=5": {
+        "title": "Indian shares log weekly losses as higher crude, AI stock bounce-back temper sentiment",
+        "source": "Reuters",
+        "published_date": "2026-12-18T10:29:26+00:00",
+        "discovered_at": "2026-12-18T15:58:18.908818+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiygFBVV95cUxQYktnNGVWVmZVTWhBWDNmalhKYWtLWTF5S0tIMUo2amtWRGY4SGFIWU8tYVJvczI2VDE3RmRWTXNRRWZpQWVvZ2QzMUtJSC1iNmlZeXFMTkpFT3FvZ09FdFZnQVFMTU5kNHpwV2RHYkxld1dzZzJockM0cFk4MU5teVJVaklSZ0trZnlKZ0J1YjF6RDJCaHVMV3Vsc2RIYW9oZkxRSjc0TWRZWkJVNnN3N1BlNUhNbTd3QzdUclVpcnVOUTM2UzJfUUFB?oc=5": {
+        "title": "AI startup Mercor confirms second cyberattack this year after Anthropic pause",
+        "source": "Reuters",
+        "published_date": "2026-12-17T22:05:56+00:00",
+        "discovered_at": "2026-12-18T15:58:18.908823+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcG15d3ZHazZ2ZHpLaE5PbXVxOWViYlptcHVKdS0zdnZfMmdPN1kyTDNlcXZqaEZOMmhqN2N3U2d1UzJaMnBwZ3NPMzF1TS1La1VXQWs2Q0c4MTVLMjNUYmxEczloWkNFRzlCUFU5QmtWU2ZqeDBSaDh3d1hOa1h2cmlSSmszQkE5N3QtUFZMenhkZ1JSajE3MWRVYmRpcDItVTlYeFhR?oc=5": {
+        "title": "COMMENTARY: Trading Day: Nvidia supercharges Wall Street surge",
+        "source": "Reuters",
+        "published_date": "2026-12-18T11:42:19+00:00",
+        "discovered_at": "2026-12-18T15:58:18.908831+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVnVLekdSRzIyV3k2eUJLMVplUjZYZU1tZGRsNVNiNXpjSE1LeVk4YzhtNHRHSFRvVV90X2RmN0xzWTFycWxjdFRycE9zdWN6cHl5VzlJMTdQcHBWaFhjNXJNZFUxWUJvTllFd1I0dTZJNmhpVWgwUkMtX0liclRBbXVXN3NvdUhndUJiaGMyYjRvMkZpQkZPZTBYcjlfeTZ6ZkliUEVYeTQ2eGM3RS12OQ?oc=5": {
+        "title": "NEWSLETTER: AI in 2026: Five surprises that defined the year",
+        "source": "Reuters",
+        "published_date": "2026-12-17T18:30:00+00:00",
+        "discovered_at": "2026-12-18T15:58:18.908836+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbUR3Nk5SQ1Q0eXFJR1RmMEl5c1FxcFp3d2VLZFFIcEhzeGg0LU1ibElXb0s5UFEtLVVMRDBWT3lkR3RJcXdYaFhLUFV5MXU2eHI2bld3bGNRa3IxM2NGdW1tQXI0MUJiTVRLWUdlc3Y5WmNtN09hTjRVM21hTFFxMHItSXVRZXY3TzV5MHluWTQyelBpYkZIc1NBWWFqcmJiLXd1ZlkxeUtHZFBH?oc=5": {
+        "title": "Ramp's valuation soars to $78 billion as investors bet big on AI fintech",
+        "source": "Reuters",
+        "published_date": "2026-12-16T18:51:27+00:00",
+        "discovered_at": "2026-12-18T15:58:18.908841+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMilwFBVV95cUxQMk5DZTFFMkJ4YjBCT2kyLVV5NW5ZNlA4TWNqUDZERnRpVzE0VXVvWFJSa2JIdEg2VzBMQW9QQVZlVjlRQmwxMzlmSVNwMTBSd0paOWhKTkdvR0VMLUxfd1p2VlVlaVE4TVRscmdhQTZkRkM2RWRNN210aW56UVNYdUpHSkRFbWhzWFdOY3MzaVAxdHZzSy1N?oc=5": {
+        "title": "Indian rupee slips to one-week low on dollar rally, debt outflows",
+        "source": "Reuters",
+        "published_date": "2026-12-18T10:08:06+00:00",
+        "discovered_at": "2026-12-18T15:58:18.908844+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaC04alMycGhhcmZLd25TSl9LZTFrdGh5VEdqSF9JUFJ1aUJPc3MyNGxxOGZMQXJRbmlsX1Y3ODM0Um82d3k0aW5OTkVIMTFyMnAxbElpelFlX3RFanFUVU9oLTlBRWRHbWVPMTlBUWdOUlV6TXZXZDF6bHBCdEZrc09qbjFFclNvNWJjdGRyeElIN0RfMy1SRklJUG9uRjMwWEJHeG1xU09wWkRoZGZsV2twRnVwcUMtZUE?oc=5": {
+        "title": "South Korea plans to double hacking prison terms as data breaches surge",
+        "source": "Reuters",
+        "published_date": "2026-12-18T04:06:21+00:00",
+        "discovered_at": "2026-12-18T15:58:18.908855+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiswFBVV95cUxPel9QUXA0TWhDMm5nb2NYR19iRHhIUGRTSUlqcjBnbmVrNXJFZnNzdk13QWFndEZUejFEUEFCbDlqRXlRemxTVVh5ckhNMWVscl9tNjhpdkVFSlNpTHd0LTZieEpXd2lKM2tvYWk3Rk5YWk44VjBlLXVGVldVNEozN2RzcmRWdzMxZVZEZEdpeG1RY2M5UkVDb0ZlcGdkM3JiWTRoUXloQkl3cC1yakl4MGs2QQ?oc=5": {
+        "title": "EXCLUSIVE: Dimon told bank CEOs JPMorgan is targeting July for post-quantum encryption",
+        "source": "Reuters",
+        "published_date": "2026-12-18T14:51:50+00:00",
+        "discovered_at": "2026-12-18T15:58:18.908859+00:00",
+        "status": "PENDING"
+    },
+    "https://the-decoder.com/uk-parliament-isnt-letting-anthropic-off-the-hook-over-that-redacted-metr-report/": {
+        "title": "UK Parliament isn't letting Anthropic off the hook over that redacted METR report",
+        "source": "The Decoder",
+        "published_date": "2026-12-18T15:10:36+00:00",
+        "discovered_at": "2026-12-18T15:58:18.908866+00:00",
+        "status": "PENDING"
+    },
+    "https://the-decoder.com/personal-ai-agents-stumble-on-social-cues-and-honesty-in-scale-labs-new-psi-bench-tests/": {
+        "title": "Personal AI agents stumble on social cues and honesty in Scale Labs' new PSI Bench tests",
+        "source": "The Decoder",
+        "published_date": "2026-12-18T13:22:46+00:00",
+        "discovered_at": "2026-12-18T15:58:18.908869+00:00",
+        "status": "PENDING"
+    },
+    "https://the-decoder.com/mistral-5-flash-scores-40-on-the-intelligence-index-making-it-the-top-open-model-built-outside-china/": {
+        "title": "Mistral 5 Flash scores 40 on the Intelligence Index, making it the top open model built outside China",
+        "source": "The Decoder",
+        "published_date": "2026-12-18T11:49:29+00:00",
+        "discovered_at": "2026-12-18T15:58:18.908872+00:00",
+        "status": "PENDING"
+    },
+    "https://the-decoder.com/metas-new-voice-model-keeps-talking-while-a-text-model-does-the-heavy-lifting/": {
+        "title": "Meta's new voice model keeps talking while a text model does the heavy lifting",
+        "source": "The Decoder",
+        "published_date": "2026-12-18T11:05:32+00:00",
+        "discovered_at": "2026-12-18T15:58:18.908875+00:00",
+        "status": "PENDING"
+    },
+    "https://the-decoder.com/perplexity-wades-into-the-ai-coding-wars-with-model-agnostic-agents/": {
+        "title": "Perplexity wades into the AI coding wars with model-agnostic agents",
+        "source": "The Decoder",
+        "published_date": "2026-12-18T10:39:24+00:00",
+        "discovered_at": "2026-12-18T15:58:18.908878+00:00",
+        "status": "PENDING"
+    },
+    "https://the-decoder.com/nous-research-launches-hermes-mobile-for-iphone-and-android-but-app-store-subscribers-pay-about-50-percent-more/": {
+        "title": "Nous Research launches Hermes Mobile for iPhone and Android, but app store subscribers pay about 50 percent more",
+        "source": "The Decoder",
+        "published_date": "2026-12-18T10:03:32+00:00",
+        "discovered_at": "2026-12-18T15:58:18.908881+00:00",
+        "status": "PENDING"
+    },
+    "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/": {
+        "title": "Google will ban AI agents from accessing its ad platforms starting in January 2027",
+        "source": "The Decoder",
+        "published_date": "2026-12-18T08:55:23+00:00",
+        "discovered_at": "2026-12-18T15:58:18.908884+00:00",
+        "status": "PENDING"
+    },
+    "https://simonwillison.net/2026/Dec/18/hang-xu/": {
+        "title": "Quoting Hang Xu",
+        "source": "Simon Willison",
+        "published_date": "2026-12-18T08:03:51+00:00",
+        "discovered_at": "2026-12-18T15:58:18.908888+00:00",
+        "status": "PENDING"
+    },
+    "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/": {
+        "title": "llm-openai-via-codex 0.1a1",
+        "source": "Simon Willison",
+        "published_date": "2026-12-18T07:10:13+00:00",
+        "discovered_at": "2026-12-18T15:58:18.908890+00:00",
+        "status": "PENDING"
+    },
+    "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses": {
+        "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+        "source": "The Verge AI",
+        "published_date": "2026-12-18T13:00:03+00:00",
+        "discovered_at": "2026-12-18T15:58:18.908896+00:00",
+        "status": "PUBLISHED",
+        "publish_history": {
+            "facebook": "2026-12-18T15:59:44.779889+00:00",
+            "linkedin": "2026-12-18T15:59:51.873348+00:00"
+        },
+        "updated_at": "2026-12-18T15:59:51.873361+00:00"
+    },
+    "https://huggingface.co/papers/2612.29238": {
+        "title": "WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence",
+        "source": "Hugging Face Papers",
+        "published_date": "2026-12-17T17:43:42+00:00",
+        "discovered_at": "2026-12-18T15:58:18.908905+00:00",
+        "status": "PENDING"
+    },
+    "https://huggingface.co/papers/2612.29160": {
+        "title": "ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices",
+        "source": "Hugging Face Papers",
+        "published_date": "2026-12-17T17:08:15+00:00",
+        "discovered_at": "2026-12-18T15:58:18.908908+00:00",
+        "status": "PENDING"
+    },
+    "https://huggingface.co/papers/2612.27404": {
+        "title": "COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks",
+        "source": "Hugging Face Papers",
+        "published_date": "2026-12-16T19:04:53+00:00",
+        "discovered_at": "2026-12-18T15:58:18.908911+00:00",
         "status": "PENDING"
     }
 }

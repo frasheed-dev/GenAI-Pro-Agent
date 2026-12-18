@@ -1,8 +1,59 @@
 {
   "version": 1,
   "site": "https://genai-pro.com",
-  "updated_at": "2026-12-18T02:53:13.122316+00:00",
+  "updated_at": "2026-12-18T15:59:36.663321+00:00",
   "articles": [
+    {
+      "id": "2026-12-18-anthropic-offers-100-million-grants-to-test-claude-s-biology-conjectures",
+      "slug": "2026-12-18-anthropic-offers-100-million-grants-to-test-claude-s-biology-conjectures",
+      "published_at": "2026-12-18T15:59:36.583482+00:00",
+      "title": "Anthropic Offers $100 Million Grants to Test Claude’s Biology Conjectures",
+      "dek": "Anthropic is funding external labs to validate thousands of AI‑generated hypotheses, from shark odor receptors to coral DNA‑cutting enzymes, in a $100 M grant program.",
+      "lead": "Anthropic announced a $100 million grant program for scientists to test biology conjectures produced by its Claude agents. The company says its AI has generated tens of thousands of hypotheses across the tree of life and will fund external validation work.",
+      "category": "RESEARCH & BENCHMARKS",
+      "tags": [
+        "Claude",
+        "AI biology",
+        "grant program",
+        "Anthropic",
+        "genomics"
+      ],
+      "read_minutes": 2,
+      "sections": [
+        {
+          "heading": "",
+          "body": "Anthropic’s new program invites researchers to apply for funding to explore any of the Claude‑generated conjectures listed in the open catalog called Claude Conjectures. The AI agents were given only high‑level guidance—search for novel, unusual or unprecedented patterns that could reshape biological understanding or enable new tools. Thousands of Claude instances organized themselves to comb publicly available genomics datasets, producing hypotheses that span the tree of life, from shark smell receptors to hummingbird immune quirks.\n\nAmong the catalog, Anthropic highlights several candidates it has begun testing in its own biolab. Early results include a DNA‑cutting enzyme identified in coral genomes and what the company calls the first described self‑splicing proteins in animals. Other conjectures cite a potentially new group of shark odor receptors, unique features of hippo antibodies, and a suite of putative gene‑editing enzymes. While Anthropic acknowledges many conjectures will prove false or duplicate known science, it frames the grant program as a way to accelerate discovery by pairing AI‑generated ideas with wet‑lab expertise."
+        },
+        {
+          "heading": "",
+          "body": "The initiative spotlights a key engineering trade‑off: AI can generate massive hypothesis space quickly, but experimental validation remains bottlenecked by lab capacity, assay cost, and reproducibility. Teams that adopt Claude’s output will need pipelines to prioritize conjectures, design assays, and integrate results back into the model for iterative improvement. Competitors such as DeepMind and Google Research are also exploring AI‑driven hypothesis generation, but Anthropic’s $100 M commitment is the most publicized financial incentive to date. Engineers building the supporting infrastructure should watch for emerging standards around data provenance, reproducibility metrics, and secure sharing of pre‑publication results, all of which will shape how quickly AI‑augmented biology moves from conjecture to confirmed discovery."
+        }
+      ],
+      "takeaways": [
+        "Anthropic will allocate up to $100 M in grants for independent labs to evaluate Claude‑generated conjectures.",
+        "Claude agents scanned public genomics data, producing “tens of thousands” of high‑level hypotheses across animals, plants, viruses, fungi, archaea and bacteria.",
+        "Preliminary internal tests claim support for four conjectures, including a coral DNA‑cutting enzyme and a potential self‑splicing protein in animals.",
+        "Each conjecture is reviewed by Anthropic scientists and labeled a “conjecture” rather than a hypothesis to signal strong but unverified evidence."
+      ],
+      "analyst_note": "",
+      "sources": [
+        {
+          "name": "The Verge AI",
+          "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses"
+        },
+        {
+          "name": "NVIDIA Blog",
+          "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
+          "url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/"
+        }
+      ],
+      "media": {
+        "url": "https://raw.githubusercontent.com/frasheed-dev/GenAI-Pro-Agent/main/data/media/2026-12-18-anthropic-offers-100-million-grants-to-test-claude-s-biology-conjectures.jpg",
+        "type": "image",
+        "alt": "Anthropic Offers $100 Million Grants to Test Claude’s Biology Conjectures"
+      }
+    },
     {
       "id": "2026-12-18-thinking-machines-unveils-inkling-interaction-real-time-ai-demo",
       "slug": "2026-12-18-thinking-machines-unveils-inkling-interaction-real-time-ai-demo",
