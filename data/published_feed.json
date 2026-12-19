@@ -1,8 +1,59 @@
 {
   "version": 1,
   "site": "https://genai-pro.com",
-  "updated_at": "2026-12-19T02:49:34.005113+00:00",
+  "updated_at": "2026-12-19T15:15:20.560800+00:00",
   "articles": [
+    {
+      "id": "2026-12-19-openai-launches-skydive-for-real-time-desktop-control",
+      "slug": "2026-12-19-openai-launches-skydive-for-real-time-desktop-control",
+      "published_at": "2026-12-19T15:15:20.548712+00:00",
+      "title": "OpenAI launches Skydive for real‑time desktop control",
+      "dek": "Skydive streams live video of a user's screen and lets ChatGPT act on voice or text commands, claiming up to 26 times faster performance than the prior screenshot method.",
+      "lead": "OpenAI today rolled out Skydive, a real‑time desktop‑control feature for ChatGPT that streams live video of the user’s screen and executes voice or text commands. The capability, built on the GPT‑6 model family, is up to 26 times faster than the previous screenshot‑based approach and is free for Plus and Business Standard subscribers through Jan 2.",
+      "category": "ENTERPRISE AI",
+      "tags": [
+        "OpenAI",
+        "Skydive",
+        "ChatGPT",
+        "real-time desktop control",
+        "AI assistants"
+      ],
+      "read_minutes": 2,
+      "sections": [
+        {
+          "heading": "",
+          "body": "Skydive adds a new layer to the ChatGPT desktop app, allowing users to issue voice or typed instructions that the model translates into cursor movements, clicks, typing, and app switching. Subscribers to ChatGPT Plus and Business Standard can use up to one hour per week for free until Jan 2, while Business Premium users worldwide already have unlimited access. The macOS client received the update immediately; a Windows version is slated for release later.\n\nThe technical shift moves from a screenshot‑request loop to a continuous video feed of the entire desktop. Audio input arrives as small “audio tokens” that the model processes alongside the video stream. OpenAI measured reaction time from screen change detection to click execution, reporting a 17× speedup in standard mode and 26× in a high‑speed setting, with no measurable loss in accuracy. In the OSWorld 2.1 benchmark, which simulates real‑world desktop tasks, Skydive completed a task in roughly two minutes versus eleven minutes for the prior feature, a more than fivefold gain."
+        },
+        {
+          "heading": "",
+          "body": "Skydive’s speed gains come with practical limits: it must wait for slow‑loading websites or apps that throttle input, and some software imposes interaction caps that the model cannot bypass. The redesign of safety checks—now evaluating actions in real time—adds a layer of complexity for engineers integrating similar capabilities, requiring low‑latency policy enforcement alongside UI automation.\n\nFor development teams, the rollout highlights the need to balance real‑time perception, action latency, and safety. Building pipelines that stream screen video, parse audio tokens, and enforce instant safety policies may become a template for future AI‑driven desktop assistants."
+        }
+      ],
+      "takeaways": [
+        "Skydive streams live desktop video, letting the model see and act on the screen as a user describes tasks.",
+        "Performance claims include 17× faster response in standard mode and 26× in fastest mode; OSWorld benchmark tasks drop from 11 minutes to about 2 minutes.",
+        "The feature is available now in the ChatGPT desktop app for macOS; Windows support and rollout to Pro users in the EEA, Switzerland, and the UK will follow.",
+        "Safety checks have been rebuilt to evaluate planned actions in real time, preventing unsafe operations without sacrificing speed."
+      ],
+      "analyst_note": "",
+      "sources": [
+        {
+          "name": "The Decoder",
+          "title": "OpenAI launches Skydive to let ChatGPT control computers via live video",
+          "url": "https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/"
+        },
+        {
+          "name": "Hugging Face Papers",
+          "title": "ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices",
+          "url": "https://huggingface.co/papers/2612.29160"
+        }
+      ],
+      "media": {
+        "url": "https://raw.githubusercontent.com/frasheed-dev/GenAI-Pro-Agent/main/data/media/2026-12-19-openai-launches-skydive-for-real-time-desktop-control.jpg",
+        "type": "image",
+        "alt": "OpenAI launches Skydive for real‑time desktop control"
+      }
+    },
     {
       "id": "2026-12-19-openai-launches-gpt-live-1-2-with-real-time-video-and-voice",
       "slug": "2026-12-19-openai-launches-gpt-live-1-2-with-real-time-video-and-voice",
