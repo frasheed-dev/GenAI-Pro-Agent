@@ -28311,7 +28311,12 @@
         "source": "OpenAI",
         "published_date": "2026-12-18T08:00:00+00:00",
         "discovered_at": "2026-12-18T23:13:11.061552+00:00",
-        "status": "PENDING"
+        "status": "PUBLISHED",
+        "publish_history": {
+            "facebook": "2026-12-19T22:38:31.557808+00:00",
+            "linkedin": "2026-12-19T22:38:35.632088+00:00"
+        },
+        "updated_at": "2026-12-19T22:38:35.632103+00:00"
     },
     "https://openai.com/index/introducing-gpt-live-1-2": {
         "title": "Introducing GPT-Live-1.2 with full-duplex video",
@@ -28793,6 +28798,179 @@
         "source": "The Verge AI",
         "published_date": "2026-12-19T13:00:00+00:00",
         "discovered_at": "2026-12-19T15:14:02.077622+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPVTZVUXNoSk15RmRFSWJObkp5UnI1aFhhSkxMLWkzVEhvR08zZEtsVnZpbWkybTEtMVJqemRWZGFJS3piWnhDbWk1QVM1QUE4SWlHZzBkZUMwRjhHZm1RMmVHa1VhODQyQTR2MzFHakNmRWl0cjVxeHhJcEVDbmkwUk5JbGtRMmRsdW5TTW9yYk1VczVRY0NHXzlYd3R6S0RxQ05nUjJVNENCQUlOLTl4Q05wcWc3R09RZUpNb29JdEdiVVNsanA2Yw?oc=5": {
+        "title": "Canadian researchers find Israeli-made hacking tool capable of spying on WeChat users",
+        "source": "Reuters",
+        "published_date": "2026-12-17T14:44:42+00:00",
+        "discovered_at": "2026-12-19T22:37:12.344230+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZ3lNY2oxd01uWlFoNHJjMUZTODRjdU5tLV9LcF93RW1haXVRaThHbkFQbnZuVFhTVkhtVm45eEVWXy1ITzNkMG0tMjZYU29oRXZlQ1JYSnloblBNd0JLMkI0SFkxdDNabzRYdXVwbUdDVzFzZXJQNDhHU2VZS1FaWDNqREotLU43U0l6ZER1dVI3bWdJa1B0SkxmVEFzWlZSbmcw?oc=5": {
+        "title": "UK's Burnham to unveil sweeping 10-year plan to reshape Britain",
+        "source": "Reuters",
+        "published_date": "2026-12-17T08:22:32+00:00",
+        "discovered_at": "2026-12-19T22:37:12.344241+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMivAFBVV95cUxORDhEVHlrbTVUOTdDOFlIQkJzOUViNXJiNXMtWURNTi1tbmZWR1dWVktMb1ItbGRlUzdod1lHSWlOY1NZNWdCSzFPUWJraTdzRjZmTGxpSlhCZ09aYXVEWFFudGRNd0lpTzY0MWNaNjRkaDZONUtVUEN1UDdPTHVBMngwRWpGZWtJbzdGcUFBQXJTM2NadnI3dWhpczBwTTUwZW5ScGJneHZPZ1NVYnQzN1o5N2FOVGtJZjBNdA?oc=5": {
+        "title": "US State Department takes some systems offline following 'potential security incident,' internal memo shows",
+        "source": "Reuters",
+        "published_date": "2026-12-17T17:35:00+00:00",
+        "discovered_at": "2026-12-19T22:37:12.344245+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMif0FVX3lxTE5MSTdSSWVqZWpSRzhHYU9fTnB6dkFoa3dHTGVsV3ZsRE5zNFJyUTlJNnlpTUhxa1M5Y005R0hjeVBzanl3b1VEVGUybm5RaktUWXBDVFpKX0tibHlYMk5LODJKNFZYRFByQ1NGMk5hb3RNZnJraU51SVMwazZENUU?oc=5": {
+        "title": "Amazon Pay's India CEO resigns",
+        "source": "Reuters",
+        "published_date": "2026-12-18T08:09:04+00:00",
+        "discovered_at": "2026-12-19T22:37:12.344247+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbGlFOWI2dHBva25qdWNabjR6VHNkdlc3cGVwanJ3eTJCY2FMeGNpRmNfTllLT21wejdtaEdjWi1LSjBHREpiSVRlU3N5ZEdzRE5uNmFYOUtNRXk3MkdlRnZrT1NpQ3N4VEZFZ2xYMHFDQXNGTE0ycVJIbWlVWUZIc0NxTGtfUnladjY0V0hlVkIxakZQY29jU19PSFBJLWVhSnROd016ZnM?oc=5": {
+        "title": "Breakingviews - COMMENTARY: Apple’s iPhone gift will give another $2.5 trln",
+        "source": "Reuters",
+        "published_date": "2026-12-17T07:03:08+00:00",
+        "discovered_at": "2026-12-19T22:37:12.344250+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMizAFBVV95cUxQenpuWXExX2RVeWNHaXpPSmtHc0ZSZ01VX0VrZmdiajZFVUFHVnhOV3hTRkNuT1IxOS1yUzdhWHJOSTVBSWNKRmZLWmZMQzZYLXpPY0JpRnNwbWtYOW5qZl9aSmFWY2JwZ21Kb1h3VXQxVkM0eWpjWktkMVJKcUV4Y1lnWXJ6d19hWU9hX1VIajgtZmgyRWtaQWNUQWVBSGI2TFR3OUtuTDVDRU1vVHVTTjMxNkZ6SEV1WnRiVWlVMXlIWUl3ZWpFSTRJTVI?oc=5": {
+        "title": "Crypto thefts double to $10 billion in 2026 after record Binance heist, researchers say",
+        "source": "Reuters",
+        "published_date": "2026-12-17T15:37:18+00:00",
+        "discovered_at": "2026-12-19T22:37:12.344253+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMirAFBVV95cUxOeXJYa2ZpY0h1cEFxSFRxeEVmT1NnVnVwX2FhcVM5NG9XYWMxLS02ZzRWaW9IZzItbUw4NmUzMWY0UTh1RmpKN25YOWp4THFEaHlJSTZfZ21NMXRUM2JsU25DdkUwNWVKZHRvSEllaXFma2pWTDFzbmE3UzdIMm9CNTRxNWYwMWhWc25kc05wY2pUMW1kRlJ3dVFqMjdpYnEzTU9XTF9adU00alhL?oc=5": {
+        "title": "Major review of UK government spending set for autumn 2027, Healey says",
+        "source": "Reuters",
+        "published_date": "2026-12-17T14:20:32+00:00",
+        "discovered_at": "2026-12-19T22:37:12.344256+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMUNKSjhwMnJFaHltcTNuc2NERmE4YXR0RDkwN0ZZZTlSeDFQcXZSR1RVeGpyOE1wa2pmUjk2ZENfMzZ3anlPYzdHWnZQRm5qRGtwUHBueXc3aTg3TlI0QkQ2SVlUeFNQeUFENzltbmJZcjNxaEVzUGFzWWZpRUVYbjRiamhicVJWa1JBZEhaODhvc3BTV1RraHJLYTQ1NmN5SEc1SXc0RThnZmxvSjNaVzdIanZwOE1SVlBRVVdoaTk?oc=5": {
+        "title": "ECB policymakers sparred over higher inflation projections, sources say",
+        "source": "Reuters",
+        "published_date": "2026-12-18T16:15:02+00:00",
+        "discovered_at": "2026-12-19T22:37:12.344258+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQaU96QjBKcGsxMm9IN0RheGMzUS1lUHV2dHkyRUdpS1dvNnhXQ2J0aDRMUHdJZjhHNVU0ZWV4bV95c2xZUUNkMTVHYW5jZ2M5RU1LSmFmN1VNczFfbGpET0Z6V2FQTU1YeDJQZHljejZWbktZRVJYOFgwNjFwM3JXVHBXQ2ZrNHcxSTVseFNxLW5hTzBDTzVUcmZYRXk1TC04Q0FIMVBmZFlxdw?oc=5": {
+        "title": "WTO panel to examine additional US tariffs on Brazilian goods",
+        "source": "Reuters",
+        "published_date": "2026-12-17T17:17:24+00:00",
+        "discovered_at": "2026-12-19T22:37:12.344261+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMixAFBVV95cUxOa2ZXbldhWkthcmVxNkJncm1DbmNMcmdWckRUQzRpenVqWGJkaFU2UmFmT25YeXEtMXZMb1h3WEdOOUhSRnFKcG91WGFYcl85UnRkcFFxU19TZVBQdnl4bW1sODVpc2JqaXc5QnlHRHpoeGUwYnB3MktkdGpZT1NpLW9fS0VrY2lxOHFWclJqZ3hZYi1rc3o1RG9FTl9RZjc5My1uXzgySXRhMUxJajk2Q2JUVVhsX2ZZa1lPVXFaM2NiZ0Jw?oc=5": {
+        "title": "Greece's sovereign wealth fund pivots to development vehicle as economy rebounds",
+        "source": "Reuters",
+        "published_date": "2026-12-17T17:48:20+00:00",
+        "discovered_at": "2026-12-19T22:37:12.344263+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRHQtaXh2LXlZOUxRNUxRUHhaUjVpTjU4a1loWGU3dFZ3R1JOR3JCRHlUMExEM0hCRFR2VDQxeFZUYTFMVUt6Z28zcDRISkI4RjFLcGRJcmFWSTJBSVdPQWQtS0N4dmE3MjF5NXdycWdZMHpTaWl0eHE0bzdZQ1V2U0ROcFZBamZkenJZX2IyZ3Izd1F2cE1pSTVYeTBwWlFKdmRMOUYtdFZDOTdTbk9RRw?oc=5": {
+        "title": "South Korea approves $7.6 billion for US investment project in Texas",
+        "source": "Reuters",
+        "published_date": "2026-12-18T02:40:12+00:00",
+        "discovered_at": "2026-12-19T22:37:12.344265+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPY2tKbm5KTmtiQWNQMjNkNWl5TFdkVUZTamd4V1lfVVBOdHFvb01IUl9fMFlJRHE3eE42eE5lSjF1TlFWU3FvbE9raF9adzU3ZzdtQTNHVVJXdUxFcmNlWjdoSHlWVUd5aTY2QjRlSkU5YXdJdjFuc0RyMXhmakdLNzdXd2V2UDZJQW1WZnUxTHBybktzV1E0QUkwZXhQM3gzWWd5dlg4NVBxVV9oYXRjd2RmRVE3TVhodEZsU1h2RmJRaGdXNDllbndxMjlQSFVZWkE?oc=5": {
+        "title": "Russian state-backed blockbuster glorifies tsar praised by Putin for war of conquest",
+        "source": "Reuters",
+        "published_date": "2026-12-19T15:32:54+00:00",
+        "discovered_at": "2026-12-19T22:37:12.344268+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiswFBVV95cUxPU1ZKWjJCS1p4VFJ5ekdEejhRWTlLSVFiR1Jic2dQNV9JdjFJUTdvSHIyQjZCS1I4MUhxWG96bVg0V3NFZVJnZFpIYWJiMVhweEdCWncyRi11UWpZYUlPeWNVR1VfS3JpNDZYQ04wUlltUXgtOTNfV21hMTYzckNkSmxJeldSUG9EVXJlNDllWTYtcjZFWmxjOGVNTTJwRlVuNTl1anFNb1Z4RFBoMTFTQ1p6dw?oc=5": {
+        "title": "Bolivia passes investment law aimed at attracting private capital",
+        "source": "Reuters",
+        "published_date": "2026-12-18T21:33:21+00:00",
+        "discovered_at": "2026-12-19T22:37:12.344270+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMilgFBVV95cUxQak5ubGEyMlZsTnJnN3NxMlh2ZmNhM0tOemlTM21DSWRhRnBQOTRqLTl4cU1YcGk5aFZuV2R1YW85a0lyS2ItZ1hFaF9vdXNabFBIRDZzSzNDZWEyRTMzMWZ6REljSHY2dUF3ZnFUdUx6dWJuRHFHMlc2bFlzcDlVLVNCenFFclMzbWxKNlp3YUpTMm5laHc?oc=5": {
+        "title": "Investors react to BOJ's decision to raise rates",
+        "source": "Reuters",
+        "published_date": "2026-12-18T07:13:53+00:00",
+        "discovered_at": "2026-12-19T22:37:12.344273+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMizgFBVV95cUxPVDhnSEFyZnFkVmdscDNXUU5qV3BIWFNjRHZiSjI2b2V5SjZfV3psX3ltV3VfVjhmZTc1LUpTRWhtUWg3MkNCdTRUZTlEQlFBU2o0UHZhSEZybjlqUjh6Q3FRMUNUT1RaUVdfUVVQSERaV1VhNHU2NEZTdElsNllYcTFMOVF5bi1Oem9obDloVWlZLTRLbkcyVGRxcjluVkRkbXRDZlpGY2hrMlpYWTl5Uk5vaU4zUW4xa0Y2b3Y4Nnp3bmpmSmt1Z2N5cVBGQQ?oc=5": {
+        "title": "Once shunned, Chinese brands become prized tenants at Shanghai's luxury malls",
+        "source": "Reuters",
+        "published_date": "2026-12-19T15:20:37+00:00",
+        "discovered_at": "2026-12-19T22:37:12.344275+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiswFBVV95cUxPaWNieEg1aV9jTi1FdWstMS1xWjV2emg0V1dmclhmNEZvaWdSUWpSWHYwaTFYNmxXbDYyMWZvYVN4YkpEenV1TmFNaEdhRjJSTHJCNkNmQ21lQlNLQ3Q3TEdhcWFJaVp6TkZMUV9hQTVUa1dDNE8yeXljcFQyanhhQUxyUmtCd3dKTmlLeGlaRUdtd2RjOTIwTkRnS1paUVJwdEs3bm5ENnQ5Y280UTJRVTJQTQ?oc=5": {
+        "title": "Cyberattack hits Orlen gas trading, plus Czech and Lithuanian operations",
+        "source": "Reuters",
+        "published_date": "2026-12-17T17:15:24+00:00",
+        "discovered_at": "2026-12-19T22:37:12.344277+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMixgFBVV95cUxPQ3ZwUENHMXE3U1pOM1k5RDdtaW1RZ3dPNUsyeFd5bXdtQlVrQ0VJS25GaW5wQlNRMTh2WjZKN2dBUFhzSGtRYTRJSVBLSDJ1YUtxZUR3NEx4eUMzWS1WNjljb1RiMFR4eXRBa0s1N05QdDRPUXRhdVBDb2k3dGc3VGhZWGhUTXYwX1VEdXNaR3haT1AxUjhQTUZQY3Z4TTNLNlo4SGtaWEFKd0lEdExuUDFxSGlQdHVUSGQ0M0ItU19wYlBWRkE?oc=5": {
+        "title": "Southern charm, sharp questions: Senator Kennedy seizes Washington spotlight",
+        "source": "Reuters",
+        "published_date": "2026-12-19T13:14:37+00:00",
+        "discovered_at": "2026-12-19T22:37:12.344280+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVjhWM3NZYktldU5kN1QzQlh2X05YSmhEcGlhTldXdWYxWmN1cUw1X0dVRlN4MWE4YVNQd3BzNDdYblZQS2tfT2RPcV9nbHBFQkJjODExZWliQWJnVkRXYTdfY21TX21NUkNtY1p4QlJqRDhFY1JxOXdvLWRTSnluV0ZkeHJ6SC1RZjF1ejk3cmxTeHROZ2VVZkkyeDJGck1yMmozYzdBVQ?oc=5": {
+        "title": "A day of Republican defiance exposes the limits of Trump's power",
+        "source": "Reuters",
+        "published_date": "2026-12-17T22:36:00+00:00",
+        "discovered_at": "2026-12-19T22:37:12.344282+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZE15Rk4ySzQ5YlF2NWhBVk5VckpGQ3dJREJDeTZrUVhBUEpYVXUxYlp2RzluTUpuby1YcGdEaUpjWmp3c2swb0J1ckpSZlVoeWtCUVBqVlZvcFpGMVV4QzJKcXZseTlSdzhIOUpJN295NTJhakFBREFHWHdCRGt2ZnNR?oc=5": {
+        "title": "Festive cheer? Or time for a lie-down?",
+        "source": "Reuters",
+        "published_date": "2026-12-18T09:50:54+00:00",
+        "discovered_at": "2026-12-19T22:37:12.344285+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMinwFBVV95cUxNU3V6ckRPNkUwSXVEUlBCZXZUeHM0X0hXVnoyM2tablBvY3Y3RTBLOEFnc0ZGdHJ3QTllOG5CamYtaG94SldzQnpqbVh5TFNZb01fV1A3eU9LOE5UNi1sZkhwZmVSQmJBQzdtbmZiWUtvcGlXSTVRYUhnQUx4eWhsTk9DV2MwRjhDQ2dBWkhPdlo2VFVqRzFHVEFtTmNnWWM?oc=5": {
+        "title": "TSMC confirms new $22.6 billion factory in Texas",
+        "source": "Reuters",
+        "published_date": "2026-12-16T23:30:00+00:00",
+        "discovered_at": "2026-12-19T22:37:12.344287+00:00",
+        "status": "PENDING"
+    },
+    "https://the-decoder.com/openais-ai-agents-took-on-more-research-decisions-while-humans-lost-track/": {
+        "title": "OpenAI's AI agents took on more research decisions while humans lost track",
+        "source": "The Decoder",
+        "published_date": "2026-12-19T18:46:58+00:00",
+        "discovered_at": "2026-12-19T22:37:12.344291+00:00",
+        "status": "PUBLISHED",
+        "publish_history": {
+            "facebook": "2026-12-19T22:38:31.543407+00:00",
+            "linkedin": "2026-12-19T22:38:35.617621+00:00"
+        },
+        "updated_at": "2026-12-19T22:38:35.617638+00:00"
+    },
+    "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/": {
+        "title": "Quoting Maciej Cegłowski",
+        "source": "Simon Willison",
+        "published_date": "2026-12-19T21:53:24+00:00",
+        "discovered_at": "2026-12-19T22:37:12.344295+00:00",
+        "status": "PENDING"
+    },
+    "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/": {
+        "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+        "source": "TechCrunch AI",
+        "published_date": "2026-12-19T20:43:28+00:00",
+        "discovered_at": "2026-12-19T22:37:12.344303+00:00",
+        "status": "PENDING"
+    },
+    "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/": {
+        "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+        "source": "TechCrunch AI",
+        "published_date": "2026-12-19T20:05:57+00:00",
+        "discovered_at": "2026-12-19T22:37:12.344305+00:00",
         "status": "PENDING"
     }
 }
