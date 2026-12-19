@@ -28472,7 +28472,12 @@
         "source": "The Decoder",
         "published_date": "2026-12-18T17:43:37+00:00",
         "discovered_at": "2026-12-18T23:13:11.061637+00:00",
-        "status": "PENDING"
+        "status": "PUBLISHED",
+        "publish_history": {
+            "facebook": "2026-12-19T02:49:41.236637+00:00",
+            "linkedin": "2026-12-19T02:49:45.258496+00:00"
+        },
+        "updated_at": "2026-12-19T02:49:45.258512+00:00"
     },
     "https://simonwillison.net/2026/Dec/18/search-open-data-portals/": {
         "title": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
@@ -28486,7 +28491,12 @@
         "source": "The Verge AI",
         "published_date": "2026-12-18T23:04:08+00:00",
         "discovered_at": "2026-12-18T23:13:11.061645+00:00",
-        "status": "PENDING"
+        "status": "PUBLISHED",
+        "publish_history": {
+            "facebook": "2026-12-19T02:49:41.246767+00:00",
+            "linkedin": "2026-12-19T02:49:45.268496+00:00"
+        },
+        "updated_at": "2026-12-19T02:49:45.268503+00:00"
     },
     "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust": {
         "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
@@ -28521,6 +28531,90 @@
         "source": "Hugging Face Papers",
         "published_date": "2026-12-17T14:40:56+00:00",
         "discovered_at": "2026-12-18T23:13:11.061660+00:00",
+        "status": "PENDING"
+    },
+    "https://openai.com/business/customer-stories/abundance-wealth-counselors": {
+        "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+        "source": "OpenAI",
+        "published_date": "2026-12-18T00:00:00+00:00",
+        "discovered_at": "2026-12-19T02:49:17.125530+00:00",
+        "status": "PENDING"
+    },
+    "https://openai.com/business/customer-stories/qodo": {
+        "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+        "source": "OpenAI",
+        "published_date": "2026-12-18T00:00:00+00:00",
+        "discovered_at": "2026-12-19T02:49:17.125537+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRdXF0N3dOZHpkY3RzWUJxaUVTdVlTVXZXMTQ2Smt4UlVaZ0VkeXQ3LVZZeFVVTHZRRXk4OGNKM2xKSDk1MUxEQ1hCU1ZWVkZHR1ZkcUo0ZW55QWUyU0VfbUN1OXdVT09MXzVXUi1NREc?oc=5": {
+        "title": "Expanding our safeguards on AI research",
+        "source": "Anthropic",
+        "published_date": "2026-12-19T01:45:19+00:00",
+        "discovered_at": "2026-12-19T02:49:17.125541+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZ2J2X3lSUzFUUGRYT1d5U1ZuTGx1YjJEMWJvV3VqNThaYzloZ0pEbUVUV2dndDdodUVqQnlRZXJhTzB1TWZuTnU0bTg3ZWlKZVBmTzRlUzE5c1l4dXFLWHJ2cmh4ZDdDSktWR0dFMVFCeHpVN3NHMmM4TVluVzA4QnMtSC1MUjJhUVFJdEo3WWM3bnZGY1NGUDNrTUUwWll3WjF5WWJab0w2bWJDX2VRYzVWQXg5VU84VDdqUFJpNA?oc=5": {
+        "title": "Nvidia board consulted US national security officials before Huang's return",
+        "source": "Reuters",
+        "published_date": "2026-12-18T23:27:40+00:00",
+        "discovered_at": "2026-12-19T02:49:17.125547+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdmVtd1pVZkR0RlkwNnItcXZZVTdhemJaVF92YUY4Y2FpMFdIVHQ5dTR6WUowQnVMcFBnNHEyUDBsa1ZRdnpBdDRBSUhlWUhCZF9EZlZUQmhpSDBoeWU2VlhPMWo1V2ZpbkxtRDdJTVhScDg3VXdNd3FSQV84QmlvX2p4b2ZqX0R0eTlIbjlfU2RtQmxNNHR5YllFNzlzbHE4a0tCNlZR?oc=5": {
+        "title": "Bitcoin likely to remain subdued next year after a painful 2026",
+        "source": "Reuters",
+        "published_date": "2026-12-18T20:26:13+00:00",
+        "discovered_at": "2026-12-19T02:49:17.125565+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZG5iS0ZlVGkzLUtxRHdFS1MxRl9MVG1MTFZob2JrM0xNUnl4QW9ESXpNRDZCUjF6a183REp0MkVFNHBXZFd0WmdodWVEQ2ljTEVicXh6dWlkdXpnWVdHRFRPbzZjT2tGUHdUWGhwc0htck5OUm5LdlhTUmtDOFR0Qi04QWRPdkMwaXpGRnprVGs3N3R6ZTNlR2xUX2FQMTQzN1h6THlB?oc=5": {
+        "title": "TikTok fined record $2 billion by EU over harmful addictive designs",
+        "source": "Reuters",
+        "published_date": "2026-12-17T19:21:43+00:00",
+        "discovered_at": "2026-12-19T02:49:17.125567+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMivgFBVV95cUxNY1RtbjBXZzd5V3ZzRnVVbDNWLTNadUh1REROckNZYjdiZkdNSXk4V3ZYdk8yUzVTbHM5a2F5VDFab0FhQTB0MjRYTUdhWFNFTE4zWUQxd2YxSjltQW9sWW9SSUwwLU4yV2s2dWFLajRvS3R3MG5lVmptYUdmVzJNbWJCQ2poOGtFVFNodDZYLVczcm5uY1VTdWwyMXNVYlhGa3NxZVk3cHpFdzVNcFhDSEszdFRqY3NGQUNOYlB3?oc=5": {
+        "title": "UK's Burnham highlights risks to financial system to underline cyber threat",
+        "source": "Reuters",
+        "published_date": "2026-12-16T06:10:52+00:00",
+        "discovered_at": "2026-12-19T02:49:17.125570+00:00",
+        "status": "PENDING"
+    },
+    "https://simonwillison.net/2026/Dec/18/datasette-import-from-url/": {
+        "title": "datasette-import-from-url 0.1a1",
+        "source": "Simon Willison",
+        "published_date": "2026-12-18T19:58:31+00:00",
+        "discovered_at": "2026-12-19T02:49:17.125576+00:00",
+        "status": "PENDING"
+    },
+    "https://simonwillison.net/2026/Dec/18/datasette-open-data-search/": {
+        "title": "datasette-open-data-search 0.1a0",
+        "source": "Simon Willison",
+        "published_date": "2026-12-18T19:54:46+00:00",
+        "discovered_at": "2026-12-19T02:49:17.125578+00:00",
+        "status": "PENDING"
+    },
+    "https://simonwillison.net/2026/Dec/18/ijson-pyodide/": {
+        "title": "ijson-pyodide 3.6.0.post1",
+        "source": "Simon Willison",
+        "published_date": "2026-12-18T17:30:39+00:00",
+        "discovered_at": "2026-12-19T02:49:17.125580+00:00",
+        "status": "PENDING"
+    },
+    "https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/": {
+        "title": "datasette-unsafe-root-for-all 0.1a0",
+        "source": "Simon Willison",
+        "published_date": "2026-12-18T15:33:37+00:00",
+        "discovered_at": "2026-12-19T02:49:17.125582+00:00",
+        "status": "PENDING"
+    },
+    "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/": {
+        "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+        "source": "TechCrunch AI",
+        "published_date": "2026-12-18T23:43:27+00:00",
+        "discovered_at": "2026-12-19T02:49:17.125587+00:00",
         "status": "PENDING"
     }
 }

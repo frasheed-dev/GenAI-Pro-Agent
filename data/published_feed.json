@@ -1,8 +1,59 @@
 {
   "version": 1,
   "site": "https://genai-pro.com",
-  "updated_at": "2026-12-18T23:14:31.892340+00:00",
+  "updated_at": "2026-12-19T02:49:34.005113+00:00",
   "articles": [
+    {
+      "id": "2026-12-19-openai-launches-gpt-live-1-2-with-real-time-video-and-voice",
+      "slug": "2026-12-19-openai-launches-gpt-live-1-2-with-real-time-video-and-voice",
+      "published_at": "2026-12-19T02:49:33.960049+00:00",
+      "title": "OpenAI launches GPT‑Live‑1.2 with real‑time video and voice",
+      "dek": "The new full‑duplex model lets ChatGPT see, hear and speak simultaneously, adds 15 regional voices, and replaces Advanced Voice Mode for paid users.",
+      "lead": "OpenAI rolled out GPT‑Live‑1.2, a full‑duplex model that can see, hear and speak in real time, replacing the retired Advanced Voice Mode. The model streams audio and video frames from a phone camera or shared screen, letting ChatGPT answer visual questions, translate text, or guide hands‑on tasks without pausing. It ships as the default voice model for Plus, Pro, Business and Enterprise users and adds 15 new regional voices.",
+      "category": "AI AGENTS",
+      "tags": [
+        "OpenAI",
+        "GPT-Live-1.2",
+        "voice model",
+        "live video",
+        "Skydive"
+      ],
+      "read_minutes": 2,
+      "sections": [
+        {
+          "heading": "",
+          "body": "GPT‑Live‑1.2 extends the capabilities of its predecessor, GPT‑Live‑1, by ingesting individual video frames while maintaining a live audio stream. In practice, the model can answer questions about a room, translate signage, or walk a user through assembling furniture without the back‑and‑forth delays of turn‑based chat. OpenAI reports that the camera stays off unless the user explicitly enables live video, and the system can distinguish multiple speakers in noisy environments.\n\nAt the same time, OpenAI expanded its Skydive voice‑control feature to the Windows desktop app. Previously limited to macOS and Pro‑tier subscribers, Skydive now offers a free one‑hour‑per‑week trial for Plus and Business Standard users until Jan. 2. The tool lets users issue voice commands to control the computer, with OpenAI assuring that no screen images or audio recordings are stored."
+        },
+        {
+          "heading": "",
+          "body": "Engineers should watch latency and bandwidth when deploying GPT‑Live‑1.2 in mobile contexts; continuous frame processing can strain cellular connections. The model’s on‑device privacy guard—keeping the camera off by default—helps mitigate data‑leak concerns, but developers must still secure explicit user consent for video streams. Competitively, the benchmark wins narrow the gap with Anthropic and Google’s multimodal offerings, but real‑world adoption will hinge on API pricing and integration simplicity.\n\nSkydive’s Windows debut signals OpenAI’s push to make voice‑first computer interaction mainstream. The limited free hour creates a low‑friction entry point, but teams will need to evaluate the trade‑off between convenience and the overhead of granting screen‑recording permissions. Monitoring user feedback on accuracy and false‑positive triggers will be critical as the feature scales."
+        }
+      ],
+      "takeaways": [
+        "GPT‑Live‑1.2 processes live video and audio together, enabling continuous, turn‑free interaction.",
+        "The model tied or beat every competitor on four of five video benchmarks and led on four of five voice benchmarks.",
+        "Paid plans receive the full model by default; free/Go users get a scaled‑down Quip version.",
+        "API access includes full‑duplex video, and the rollout adds 15 new voices for a total of 41 across 11 languages."
+      ],
+      "analyst_note": "",
+      "sources": [
+        {
+          "name": "The Decoder",
+          "title": "GPT-Live-1.2 lets ChatGPT see, hear, and speak at the same time",
+          "url": "https://the-decoder.com/gpt-live-1-2-lets-chatgpt-see-hear-and-speak-at-the-same-time/"
+        },
+        {
+          "name": "The Verge AI",
+          "title": "ChatGPT’s Skydive voice control is now on Windows",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control"
+        }
+      ],
+      "media": {
+        "url": "https://raw.githubusercontent.com/frasheed-dev/GenAI-Pro-Agent/main/data/media/2026-12-19-openai-launches-gpt-live-1-2-with-real-time-video-and-voice.jpg",
+        "type": "image",
+        "alt": "OpenAI launches GPT‑Live‑1.2 with real‑time video and voice"
+      }
+    },
     {
       "id": "2026-12-18-aws-adds-z-ai-s-glm-5-4-to-bedrock-as-google-rolls-out-gemini-helium",
       "slug": "2026-12-18-aws-adds-z-ai-s-glm-5-4-to-bedrock-as-google-rolls-out-gemini-helium",
