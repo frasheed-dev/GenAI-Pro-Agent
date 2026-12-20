@@ -1,8 +1,59 @@
 {
   "version": 1,
   "site": "https://genai-pro.com",
-  "updated_at": "2026-12-20T02:30:51.689914+00:00",
+  "updated_at": "2026-12-20T15:29:40.098388+00:00",
   "articles": [
+    {
+      "id": "2026-12-20-openai-s-models-write-fast-inference-code-for-etched-s-ai-asic",
+      "slug": "2026-12-20-openai-s-models-write-fast-inference-code-for-etched-s-ai-asic",
+      "published_at": "2026-12-20T15:29:40.081895+00:00",
+      "title": "OpenAI’s models write fast‑inference code for Etched’s AI ASIC",
+      "dek": "In 28 hours OpenAI’s language models generated a compute kernel for Etched’s Sohu chip, hitting 97% of the theoretical performance ceiling and boosting throughput on Kimi K3 and Deepseek‑V3.1.",
+      "lead": "OpenAI tasked its own models with writing fast‑inference code for Etched’s newly announced Sohu ASIC. Within 28 hours the models produced a kernel for the Kimi K3 transformer that achieved 97 percent of the estimated performance ceiling, and they later improved throughput on two other models by double‑digit margins.",
+      "category": "AI HARDWARE",
+      "tags": [
+        "OpenAI",
+        "Etched",
+        "AI ASIC",
+        "self‑optimizing AI",
+        "transformer performance"
+      ],
+      "read_minutes": 2,
+      "sections": [
+        {
+          "heading": "",
+          "body": "OpenAI’s experiment leveraged its own language models to write low‑level inference code for Etched’s Sohu ASIC, a transformer‑only chip that differs from general‑purpose GPUs. The team fed the models the chip’s technical documentation—material not present in the models’ training set—and asked them to produce a compute kernel for the Kimi K3 model. After 28 hours of iterative generation and testing, the resulting code delivered 97 percent of the estimated performance ceiling for that single operation.\n\nIn follow‑up tests the same approach was applied to other models. For Kimi K3, the AI‑generated kernel boosted per‑chip input processing throughput by 14.2 percent over a 30‑hour window, outperforming a version co‑optimized by human experts and AI. When targeting Deepseek‑V3.1, the generated code accelerated output generation by 27 percent in low‑load scenarios and up to 116 percent when many requests ran in parallel. OpenAI reports that the models also improved performance on systems already tuned for Etched’s hardware."
+        },
+        {
+          "heading": "",
+          "body": "The results raise practical questions for hardware vendors and AI developers. Relying on models to produce low‑level code shortens the optimization cycle, but it also introduces a dependency on the fidelity of documentation and the model’s ability to reason about hardware constraints. Errors in generated kernels could surface only under edge‑case workloads, demanding rigorous validation pipelines.\n\nFor competitors, the experiment signals that AI‑driven code generation may become a standard part of ASIC bring‑up, potentially eroding the advantage of bespoke engineering teams. Teams should monitor how model‑generated kernels interact with existing compiler toolchains and consider integrating verification steps early in the design flow to catch performance regressions before silicon tape‑out."
+        }
+      ],
+      "takeaways": [
+        "OpenAI’s models generated a compute kernel for Etched’s Sohu chip in 28 hours using only publicly available hardware documentation.",
+        "The generated kernel reached 97 percent of the operation’s theoretical performance ceiling on the Kimi K3 model.",
+        "Per‑chip input processing throughput for Kimi K3 rose 14.2 percent over 30 hours, while Deepseek‑V3.1 output speed increased 27‑116 percent depending on parallel request load.",
+        "The experiment demonstrates a feedback loop where AI accelerates its own development, echoing warnings from Anthropic about self‑optimizing systems."
+      ],
+      "analyst_note": "",
+      "sources": [
+        {
+          "name": "The Decoder",
+          "title": "OpenAI shows the AI self-optimization potential Anthropic warned about",
+          "url": "https://the-decoder.com/openai-shows-the-ai-self-optimization-potential-anthropic-warned-about/"
+        },
+        {
+          "name": "The Decoder",
+          "title": "Meta turns your Muse AI chats into personalized Instagram and Facebook ads",
+          "url": "https://the-decoder.com/meta-turns-your-muse-ai-chats-into-personalized-instagram-and-facebook-ads/"
+        }
+      ],
+      "media": {
+        "url": "https://raw.githubusercontent.com/frasheed-dev/GenAI-Pro-Agent/main/data/media/2026-12-20-openai-s-models-write-fast-inference-code-for-etched-s-ai-asic.jpg",
+        "type": "image",
+        "alt": "OpenAI’s models write fast‑inference code for Etched’s AI ASIC"
+      }
+    },
     {
       "id": "2026-12-20-openai-rolls-out-gpt-live-1-2-with-full-duplex-video-for-chatgpt",
       "slug": "2026-12-20-openai-rolls-out-gpt-live-1-2-with-full-duplex-video-for-chatgpt",
