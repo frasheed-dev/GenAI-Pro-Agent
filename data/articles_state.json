@@ -28323,7 +28323,12 @@
         "source": "OpenAI",
         "published_date": "2026-12-18T08:00:00+00:00",
         "discovered_at": "2026-12-18T23:13:11.061556+00:00",
-        "status": "PENDING"
+        "status": "PUBLISHED",
+        "publish_history": {
+            "facebook": "2026-12-20T02:30:55.683324+00:00",
+            "linkedin": "2026-12-20T02:30:59.733377+00:00"
+        },
+        "updated_at": "2026-12-20T02:30:59.733395+00:00"
     },
     "https://openai.com/index/faster-inference-with-etched": {
         "title": "From better models to faster inference with Etched",
@@ -28728,7 +28733,12 @@
         "source": "The Decoder",
         "published_date": "2026-12-19T14:17:14+00:00",
         "discovered_at": "2026-12-19T15:14:02.077594+00:00",
-        "status": "PENDING"
+        "status": "PUBLISHED",
+        "publish_history": {
+            "facebook": "2026-12-20T02:30:55.701693+00:00",
+            "linkedin": "2026-12-20T02:30:59.751865+00:00"
+        },
+        "updated_at": "2026-12-20T02:30:59.751881+00:00"
     },
     "https://the-decoder.com/multi-agent-ai-systems-fall-prey-to-bureaucracy-and-herd-mentality-study-shows/": {
         "title": "Multi-agent AI systems fall prey to bureaucracy and herd mentality, study shows",
@@ -28971,6 +28981,90 @@
         "source": "TechCrunch AI",
         "published_date": "2026-12-19T20:05:57+00:00",
         "discovered_at": "2026-12-19T22:37:12.344305+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOVhjdWJKaUJ1SEJhcmhtd3hya2xFU0NkZ2RCVTU2bnBKY1lkM1l0akVWejJyRGExdGtoekowWFVMbXFldGRqc0h4cEd0SkUtMV9OTGZoM2ZtVDEydUE3b1hEd2hETzBISUowcXdTRlJ6cUhSVlFFcWdxODlFMXZ6T3gzTE5Bc0ktd0Z1V1l6V3hqRjFlSTd1RWNPNldxR2RDbE1seGdxWkNSOEE?oc=5": {
+        "title": "India watchdog proposes social media curbs, not ban, for children",
+        "source": "Reuters",
+        "published_date": "2026-12-19T08:27:52+00:00",
+        "discovered_at": "2026-12-20T02:30:37.410607+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMinwFBVV95cUxPQU4weHhQRk4tVEFfYnl3b2VkUTZPRVlIdUd2ZXRLUERUa1ozd2ZWelY2MHJibzc4eHF6YXJqZ1pOMFFhSG95NVRYbUNBb2VfdC1lNllNdTU4R1RHQXg2Rnh4SlE4dmlHVGpmamRyZzJyMmFpMU9oVFFKQlFTZl9ramRWT1RremRVSTBEYzVvd052ajlEWkNqOVhRVG1jUms?oc=5": {
+        "title": "Britain considers advising smartphone ban for under-11s",
+        "source": "Reuters",
+        "published_date": "2026-12-17T14:40:58+00:00",
+        "discovered_at": "2026-12-20T02:30:37.410619+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPaDc4MFdyMW5ieXVvblVaSVBmSmhvaHpCenN3b2RtSHpraEJSLVRYRE9NNGRwaEluV0xWWFNmQS03RVlDeTdlVzZSY0MyNGc2azB5dFlqLWtjOGFVcVVjckowRFpaTFhjZmRuM0ltVU5XNFU2OGxROTdwb1lTaVBYbFcyRnFObnVxeEs3ZUN5dWszaGxDTlJGeDJ6SjU0S2JveXNfa3dZY0JyTXViMG90QWxQTUV3RlYySXludUJLUEhfUE5yRURVWFJ5Z1ZZUTRVWnBZTTVIelc?oc=5": {
+        "title": "Ryanair seeing high single-digit percentage fare rise in current quarter, CEO says",
+        "source": "Reuters",
+        "published_date": "2026-12-18T12:50:23+00:00",
+        "discovered_at": "2026-12-20T02:30:37.410630+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOQjBfSTVZaGxKWTVNczluN0ZIQ09xUFNNRXlsY2JUTVFPV21PTjd3dENJaWk1X3A5UC1jMjhnTDhERENQMzVoekVrbFlwUFM2ZUhMSXJxVENLcWdUbS1rSUIyMzc2aGExTHRxOWVfSXFWUzVHbTEyNzliLS04cC1TMmRZUnoyZ05DZ0ZDcUU4Y1B1TE1KSjN6djdDd1RBaHZRdWhac0ZqTDQ2a3RSa3lzckJjdHFLcG9DbVlwdTk3VS1FdmdWdEFXbTlOQ3g5M3d2?oc=5": {
+        "title": "Micron flags pressure on chip demand from export controls, China weakness",
+        "source": "Reuters",
+        "published_date": "2026-12-17T23:39:05+00:00",
+        "discovered_at": "2026-12-20T02:30:37.410634+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMizAFBVV95cUxOeHdPUnFJeHZjU1NXaHpoYm1BVUZxYkNtR28tQUFXWDVCRHAtOTlTQXZFSXNMWEJwVmY1Z1NTS29wSEtJcThHeDRnRHl5Sm1iQjNQU09Idm15SlgybWZDNXpTNldBdWlYbWxqRS1seTNldHJNWlBIMkw3LUttYlJubzd5alNkdDIxQ213V2lYeTF3cll1YzJ5d0F5VzJNQUJ5NUJNT2VHRl85U0hWdTNjUklVRDR3RG16dTNvX3kwalNfQkpya3RxNHZHNjU?oc=5": {
+        "title": "Middle East conflict to drive global coal demand to new record high this year, IEA says",
+        "source": "Reuters",
+        "published_date": "2026-12-17T10:28:29+00:00",
+        "discovered_at": "2026-12-20T02:30:37.410637+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ibHk4RUxFUmlZVEFsd0VUcG1TeXlfZjdNa0FsYU9UM2F2RzhialBtUWJsdnEyM2tuU3RRSk5vSlZHY3NHVmowZzg1UTM1OWJiMXlqRWd4NjVnSlR2ZDBTZ09vNXBlbkxKRVZ6cXZXWVBSa251SVZaOGlqSzRwOU0?oc=5": {
+        "title": "Morning Bid: When 87% margins aren't merry enough for Santa",
+        "source": "Reuters",
+        "published_date": "2026-12-18T06:06:32+00:00",
+        "discovered_at": "2026-12-20T02:30:37.410641+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNkxTMS14OGIyMmpBdGJrMmtwWDZ2QVVKa3lBX3FLZF9iOGtNZ3p6d3RXN2RSbXBuZkt2V3JhN0k4bExZYjhQX0xuNmxxNDdldWFvTjNkcGx4RDdvNUtYUTdDX0Rsc2pwVlJ5TlZEUXFRZG9UOFFtNXlXeXd5Nk9xSTBqRllGaU9weFlYaWtySDZlcEdVMDRKZmx2cVZlZGRWUGFtVzlJS1pOcThtOWlPUw?oc=5": {
+        "title": "Republicans confront their Gen Z problem at conservative youth summit",
+        "source": "Reuters",
+        "published_date": "2026-12-17T11:14:00+00:00",
+        "discovered_at": "2026-12-20T02:30:37.410644+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUUM4RTY0R2dUc0xKYU9iM1N5LVVkOFNKalBPbHoyRno2bFE3RUlQb1hvX2VWanZqTUp5YnFpeWU1cTNGaGFzM1J4VkxaOXF3NHBIZm1wclY3VFVsc1hJTFVuTERueFBGQUltNU9uajBPeGRXMjBCVG1YMlpNQmdVdXJpRmJOZV90aXZNM3lJSmJqQTNYakVjS3RxSUlJelVEZnJUMS1ORGs?oc=5": {
+        "title": "UK PM Burnham sets out plan to replace House of Lords with an elected Senate",
+        "source": "Reuters",
+        "published_date": "2026-12-17T18:11:21+00:00",
+        "discovered_at": "2026-12-20T02:30:37.410647+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNQ2RaQlZ4ck1EeGlRSXd0clJKWmgtSC1pVnBBMXQ2QWZvd1JtaG1xVERvdjVtYXdqcDlGNGdIeUYzXzQ0d19CSVJqaDlvbzJRNjJkVjRPaTBEQXl6aTFWcXBsRGc1bHFkWEIxbFpELUhUYU85M0tiRGk4b2JBTno4YVl0d1dlNExlcjUxSFRwQjRTSVUzVHV2bk5CR2ZqcS1BSGRZOE8xanlYancxdlN2aC1NLWNmVl9DRVdCenh1dl9kRDZmckh0VmhULV93bjhYQXRacFBn?oc=5": {
+        "title": "Vertical Aerospace partners with ITA Airways to explore Italian air taxi market",
+        "source": "Reuters",
+        "published_date": "2026-12-17T14:48:02+00:00",
+        "discovered_at": "2026-12-20T02:30:37.410650+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMingFBVV95cUxOc0ZKVTNqcjZhVzM4aTJTQS1LaXhFSjVJZTZsWVQ1Y3BoUVd4TXBRTE13YTg4eFVZMW5hajlpZnhBaTZ0dExzY1NVRXB3VEdRc0Z5SmRBOGhNNFRqVFZjLWptR1lRR25qNVN1UVFNc3gxX3VqZG1mc09LMGlVNGRsVFlyTUJMNFZPajdDRm9aUGNtWVBKU2NxMUhBOG45QQ?oc=5": {
+        "title": "Cyberattacks cloud decline in US weekly jobless claims back to more than 57-year lows",
+        "source": "Reuters",
+        "published_date": "2026-12-17T19:22:07+00:00",
+        "discovered_at": "2026-12-20T02:30:37.410653+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMijAFBVV95cUxNQlU1ZHQxdExLMkdmcmhpam5GZWYxU3hEZ0x4YWE0SFF3aTJ2VFBpOF9NazVHWU11N2N5TFJZYlNLcmFYS3Y1TWs5cEZxSUFJMlBXbkVHQUx0cGsyckl5NkxGbzFWaVlhWnRoWDRsTlZVeThHV2gwaEdxaEpkTjd6SVFmU2FUOUE2bmdWNQ?oc=5": {
+        "title": "US consumer sentiment improves in December, but inflation concerns remain",
+        "source": "Reuters",
+        "published_date": "2026-12-18T16:23:34+00:00",
+        "discovered_at": "2026-12-20T02:30:37.410656+00:00",
+        "status": "PENDING"
+    },
+    "https://simonwillison.net/2026/Dec/19/datasette-io/": {
+        "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
+        "source": "Simon Willison",
+        "published_date": "2026-12-19T23:56:01+00:00",
+        "discovered_at": "2026-12-20T02:30:37.410664+00:00",
         "status": "PENDING"
     }
 }

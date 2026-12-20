@@ -1,8 +1,59 @@
 {
   "version": 1,
   "site": "https://genai-pro.com",
-  "updated_at": "2026-12-19T22:38:25.374470+00:00",
+  "updated_at": "2026-12-20T02:30:51.689914+00:00",
   "articles": [
+    {
+      "id": "2026-12-20-openai-rolls-out-gpt-live-1-2-with-full-duplex-video-for-chatgpt",
+      "slug": "2026-12-20-openai-rolls-out-gpt-live-1-2-with-full-duplex-video-for-chatgpt",
+      "published_at": "2026-12-20T02:30:51.615680+00:00",
+      "title": "OpenAI rolls out GPT‑Live‑1.2 with full‑duplex video for ChatGPT",
+      "dek": "The new model lets ChatGPT listen, speak, and see simultaneously on iOS and Android, expanding real‑time visual assistance for Plus, Pro, Business and Enterprise users.",
+      "lead": "OpenAI has upgraded its GPT‑Live voice model to version 1.2, adding native support for full‑duplex video. The change lets ChatGPT process audio and camera input at the same time, enabling live visual guidance and on‑screen assistance. The feature is now the default for all paid ChatGPT tiers and is exposed through the OpenAI API.",
+      "category": "ENTERPRISE AI",
+      "tags": [
+        "OpenAI",
+        "GPT‑Live",
+        "full‑duplex video",
+        "multimodal AI",
+        "voice assistant"
+      ],
+      "read_minutes": 2,
+      "sections": [
+        {
+          "heading": "",
+          "body": "GPT‑Live‑1.2 builds on the full‑duplex audio pipeline that lets the model hear and talk at once. By adding a video stream, the system continuously ingests camera frames while maintaining a live speech channel. Internally, the model decides when to respond verbally and when to offload heavier reasoning to OpenAI’s frontier models, preserving low latency for tasks like step‑by‑step assembly guidance or on‑the‑fly translation of street signs. The video feed is only active while the user explicitly enables it, keeping privacy under user control.\n\nOpenAI also expanded its voice catalog, debuting 15 new English accents (UK, India, Australia, Ireland) and adding Egyptian Arabic, Mandarin, Spanish (Spain) and Turkish for Plus and higher tiers. The API now includes 10 additional voices, raising the total to 40 selectable options. GPT‑Live‑1.2 powers voice in Codex and the new “dot” call feature, and it powers screen‑share interactions where users can walk the model through a phone UI, such as filling out an insurance form."
+        },
+        {
+          "heading": "",
+          "body": "From an engineering perspective, the full‑duplex video adds a non‑trivial data path that must be synchronized with the audio stream, increasing compute demand on mobile devices. Developers should benchmark latency and battery impact, especially for continuous video use cases. Competitors that offer separate speech‑only or vision‑only assistants may need to integrate similar multimodal pipelines to stay relevant in enterprise workflows that require real‑time visual feedback.\n\nThe API exposure means third‑party apps can embed live video assistance, but they must also handle privacy safeguards and consent flows. As OpenAI continues to push multimodal interaction, teams should monitor model updates for changes in token pricing and latency guarantees, which could affect the economics of large‑scale deployments."
+        }
+      ],
+      "takeaways": [
+        "GPT‑Live‑1.2 can listen, speak, and analyze video frames concurrently, extending the full‑duplex audio architecture introduced in GPT‑Live‑1.",
+        "Live video works on iOS and Android; users control camera activation and can share phone screens for contextual help.",
+        "The model is the default voice engine for Plus, Pro, Business and Enterprise plans, while a lighter version (GPT‑Live‑1.2 Quip) serves Free and Go users.",
+        "Developers can call the model via the OpenAI API, which now offers 10 new voices across Turkish, Mandarin, Spanish, Korean, Egyptian Arabic and Indian English, bringing the total API voice count to 40."
+      ],
+      "analyst_note": "",
+      "sources": [
+        {
+          "name": "OpenAI",
+          "title": "Introducing GPT-Live-1.2 with full-duplex video",
+          "url": "https://openai.com/index/introducing-gpt-live-1-2"
+        },
+        {
+          "name": "The Decoder",
+          "title": "Anthropic built Rattle, a Rust-inspired language that formally verifies code down to machine level",
+          "url": "https://the-decoder.com/anthropic-built-rattle-a-rust-inspired-language-that-formally-verifies-code-down-to-machine-level/"
+        }
+      ],
+      "media": {
+        "url": "https://raw.githubusercontent.com/frasheed-dev/GenAI-Pro-Agent/main/data/media/2026-12-20-openai-rolls-out-gpt-live-1-2-with-full-duplex-video-for-chatgpt.jpg",
+        "type": "image",
+        "alt": "OpenAI rolls out GPT‑Live‑1.2 with full‑duplex video for ChatGPT"
+      }
+    },
     {
       "id": "2026-12-19-openai-s-codex-agents-make-16-fold-jump-in-research-design-decisions-stu",
       "slug": "2026-12-19-openai-s-codex-agents-make-16-fold-jump-in-research-design-decisions-stu",
