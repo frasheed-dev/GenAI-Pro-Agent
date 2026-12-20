@@ -81,9 +81,18 @@ def test_send_digest_via_resend_skips_without_keys_and_sends_when_configured(
         "Plain text",
         api_key="re_test_key",
         segment_id="seg_123",
+        from_email="",
     )
     assert sent is True
     assert len(calls) == 1
     assert calls[0][0] == "https://api.resend.com/broadcasts"
     assert calls[0][1]["segment_id"] == "seg_123"
+    assert calls[0][1]["from"] == "GenAI Pro <briefing@genai-pro.com>"
     assert calls[0][1]["send"] is True
+
+
+def test_blank_newsletter_from_env_falls_back_to_default() -> None:
+    from core.config import Settings
+
+    cfg = Settings(_env_file=None, NEWSLETTER_FROM_EMAIL="   ")
+    assert cfg.newsletter_from_email == "GenAI Pro <briefing@genai-pro.com>"

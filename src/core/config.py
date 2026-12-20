@@ -123,6 +123,13 @@ class Settings(BaseSettings):
             return value.strip().lower()
         return value
 
+    @field_validator("newsletter_from_email", mode="before")
+    @classmethod
+    def _default_blank_newsletter_from(cls, value: str | None) -> str:
+        if value is None or (isinstance(value, str) and not value.strip()):
+            return "GenAI Pro <briefing@genai-pro.com>"
+        return value.strip() if isinstance(value, str) else value
+
     def validate_for_runtime(self, is_autonomous: bool | None = None, platforms: list[str] | None = None) -> None:
         """Fail-fast validation before executing a live publishing run."""
         if self.state_backend == "gcs" and not self.state_gcs_bucket:

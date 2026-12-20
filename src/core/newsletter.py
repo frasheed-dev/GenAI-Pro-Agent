@@ -172,6 +172,7 @@ def send_digest_via_resend(
         print("[Newsletter] RESEND_API_KEY or RESEND_SEGMENT_ID not set — skipping live send (HTML preview only).")
         return False
 
+    sender = (from_email or "").strip() or "GenAI Pro <briefing@genai-pro.com>"
     headers = {
         "Authorization": f"Bearer {api_key}",
         "Content-Type": "application/json",
@@ -181,7 +182,7 @@ def send_digest_via_resend(
         headers=headers,
         json={
             "segment_id": target_segment,
-            "from": from_email,
+            "from": sender,
             "subject": subject,
             "html": html_body,
             "text": text_body,
