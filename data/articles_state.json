@@ -28445,7 +28445,12 @@
         "source": "Ars Technica AI",
         "published_date": "2026-12-18T21:59:31+00:00",
         "discovered_at": "2026-12-18T23:13:11.061622+00:00",
-        "status": "PENDING"
+        "status": "PUBLISHED",
+        "publish_history": {
+            "facebook": "2026-12-20T22:57:03.443630+00:00",
+            "linkedin": "2026-12-20T22:57:08.583646+00:00"
+        },
+        "updated_at": "2026-12-20T22:57:08.583664+00:00"
     },
     "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/": {
         "title": "Drone swarm talks like dolphins to hide military comms while hunting subs",
@@ -29306,13 +29311,333 @@
         "source": "The Verge AI",
         "published_date": "2026-12-20T11:59:15+00:00",
         "discovered_at": "2026-12-20T15:28:21.285227+00:00",
-        "status": "PENDING"
+        "status": "PUBLISHED",
+        "publish_history": {
+            "facebook": "2026-12-20T22:57:03.425852+00:00",
+            "linkedin": "2026-12-20T22:57:08.566222+00:00"
+        },
+        "updated_at": "2026-12-20T22:57:08.566241+00:00"
     },
     "https://huggingface.co/papers/2612.29132": {
         "title": "Recurva: Explicit Recursive Self-Improvement via Nested Loops",
         "source": "Hugging Face Papers",
         "published_date": "2026-12-17T16:56:37+00:00",
         "discovered_at": "2026-12-20T15:28:21.285239+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONG93STZKakpfLXJJbVdVZTJUYnRCbXQ2WnUzQTFnSjVITnhqLVNFYWRyejBxQnVTNnl2cDJMRl9DT0x1SEE2djRVVFVRZldMa2VXQlRrS0VSY3hFN0Z4cW53YXdNa0Faazl2dWFCUHFkWE9FS2NaYXkzc1QtR2JMZnlZZ2lkaWhTS09uOHA4R1BjQ1RscFZyRzlVZlF2aWlSQTdaaHVQUlgta0lhOWpFYlFVMFBxVnoz?oc=5": {
+        "title": "US Senate passes export-control legislation amid Nvidia concerns",
+        "source": "Reuters",
+        "published_date": "2026-12-20T19:57:59+00:00",
+        "discovered_at": "2026-12-20T22:55:35.944438+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQWDhmUkdJelc0RGVrQms5NWJyWk8zYU00WURjcHlpNHM5YTk5SU1Wdm5NUnhIeUx1U3ZtQTh0UGdCWWt1RUVOWVNVSnBreUJVME9lX0FoNXdVdDNJLUhMTFloak93OW5iejlKQ2hEcUdHS0gwYWJycUxad1FGWXhSMENhREZpZUFkektxSXIwV1RjeXkyRGs5MEwtN3ZqTl9sREFKRk5QaWttbGswcWhpMVpsak8wdmFneWs3S3MxYUNFdkk2U0kzbVR4N212Y0VVVlpUWjZSTm0?oc=5": {
+        "title": "Nvidia to help develop research centre with Israel's Sheba medical center",
+        "source": "Reuters",
+        "published_date": "2026-12-20T18:34:09+00:00",
+        "discovered_at": "2026-12-20T22:55:35.944451+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPVUcxNWZNMVJabEdWVS1mdVdnd19CZDhfWGV6clRQb09pQ1IzV2FSZFRJTkJoR0J6Ykt3SHZESW1WZzZmYXBwTEw1TDBPaklYOWRPVGtBYXFha25lbDJNcldYT2Z6SDV5S1JxWGFqY0daUTM4UHlIMk53ZlFacnVhNnZTNmo4WlVmZVlvakV3YjZmeTFlNjFpTG03YjB3RFFId0RoNUVTVUpXbkxuRWp3RktxTDdWM2J1X1owaVBjbk1mYUk?oc=5": {
+        "title": "US FDA clears first tests to detect xylazine in human urine",
+        "source": "Reuters",
+        "published_date": "2026-12-18T23:33:07+00:00",
+        "discovered_at": "2026-12-20T22:55:35.944472+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVW9XdEtDbVpMTFNwVHRRUFJSNFZURkRYbmx3dHpfZDJ3UXdiX2M4T0xMQ244cmM2S0lEMktuXzJ2RU44d1Z2XzdENEl1ZWM3b1dDRVZrNGhXR0hJUE5janBPQmFBUDdQbnkzVDAwTjAwbU1XTTI3UUxJT3lxWDNkdksteF9palAyaXR4aDVJaTlmZnhkTVgxa0EzR3BfTVZoNHA5MXJaMGFtQTFwM18wcTFJV3dOOGZXUzQ0TUdLYw?oc=5": {
+        "title": "Elon Musk says SpaceX and he will donate incremental shares monthly",
+        "source": "Reuters",
+        "published_date": "2026-12-18T02:38:00+00:00",
+        "discovered_at": "2026-12-20T22:55:35.944477+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMivgFBVV95cUxONzV0bm94R2lrVkxGVVdXSVo1UDRlWGkzNlBKYm5DSTJ0OVRZMEx6Q25IQjRiOHNKRmVBX1IzQ0pMY3dPcWlFMXI5Mm1ReWZ3MDlYdHBXVk5Dc3NMTmlkMjNybEZmY3ZLc21hUzRjcWxoSlQzRWtwWHBZMlJCSTd1OExXRkk3ZVJJaTdBdUNDSWpXSjJ0eHIyT2VDSkl1NThjWkpaNElNaWJwbXhLN1R4MFNzdEhWQjM5ZmhEUjZB?oc=5": {
+        "title": "Australian shares climb on bank rebound; Woolworths hits multi-month low",
+        "source": "Reuters",
+        "published_date": "2026-12-18T00:17:00+00:00",
+        "discovered_at": "2026-12-20T22:55:35.944480+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiugFBVV95cUxQb0I0bi1LVkN5a2xjam5jaE9SX0JZc3Z6NUROWE9Td2JmOUlqVzRTckV2YUVoTFRNN0o3S2ZJT2NWZmMxNmFuUjRIYUV6M0VTaThmMW1KcDN0X3Z1TWRvRmhWT1lId0JzMVdpM2tQVnAzbG1tR0NUMV9hVFBCYzROZktCUXNyRlMwOXc3VzZHZ0VNQXZRdlBlWjZ4NzVKZ19ncHg0SG5WbEJUeGlCQ0pSdnBhdHlFVzNnZ3c?oc=5": {
+        "title": "GM agrees to buy Brazil factory, invest 1.4 billion reais",
+        "source": "Reuters",
+        "published_date": "2026-12-18T22:27:49+00:00",
+        "discovered_at": "2026-12-20T22:55:35.944483+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMitwFBVV95cUxNRGxUYjNMZVhZMElFWXdMQU1NME9sTS1GSXNZUzNCMXVMNEF4QXJwQWN2dmRhUk0xQXQzVUxYeWphdldhVnc5MmhJWWJBN3lQS2g5blFZeGkxVVZtNW5pbnNYT0xrZkUtSE40TkhLSGRmRnBJM3loaldqc3pQSV8xRVQxWjZPYkRkd0RsZ0M1d2NKeFpvVUs2QmtvMXhlM2lTTjMxTXBPZm5LdDdSdTR2Q0txcG80cGM?oc=5": {
+        "title": "UK's Prince William takes his Earthshot Prize to Australia in 2027",
+        "source": "Reuters",
+        "published_date": "2026-12-19T23:03:58+00:00",
+        "discovered_at": "2026-12-20T22:55:35.944485+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMivgFBVV95cUxNT0RiNWJzV0d5OTNlMF9sUGdnb0ppcEhNS2Jad0FOS2VTbUM4WjJUOWNzSWh5bmRkRW5vWFBnbjNzc1hsUTVKeEFieXVTalAwOHg5MkJvVUZXNmJtUERRMWh5R21KaWpMOFJfckp6TXVoeld5RklER1U1eExNTWtmN2FvZFFPblE0TWlqdnJrS2hDcGl4TVFUek5td0tKUWxCYUY5a1NQS0JWUF9mcURKNHo2SXE3dG9KSWVVazVR?oc=5": {
+        "title": "Wall St Week Ahead: Inflation data headlines holiday-shortened week as investors hope for Santa rally",
+        "source": "Reuters",
+        "published_date": "2026-12-18T10:04:00+00:00",
+        "discovered_at": "2026-12-20T22:55:35.944489+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMivwFBVV95cUxNdFotSWlGQi1COEh5VTA1Zl9BTUxhUGg1ZVhoRWo0Qno5TmhNYjZiLTV2ajNDTWR1YVE5Q1FYSHNWWmtuMG91TnhjM0ROYVpoamNEQUlNcnA5X1VKMEttdlhweXBpVnZjS0xJLURzM3MwYS1oSHp2ZENRRnJqOE5tS1JYVUNEVlRBT2diMndIaGNHTDMtWEx2RWNBbnVkWjdTR1BPSU1rNFRVdnJzd3NwTGhuM0NrdEJZWHNHM0xOYw?oc=5": {
+        "title": "Saab signs Brazil deal for 16 more Gripen jets worth $2.2 billion",
+        "source": "Reuters",
+        "published_date": "2026-12-18T12:57:23+00:00",
+        "discovered_at": "2026-12-20T22:55:35.944492+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRVRPT09jaWxLX2dpT241LUxzN21uWXdBNzhfR2VNcjh3cS1jZXlUcG55OFZ6bUY5TmM5cnh4dDRkZGF6WDVDbWVQTEVEdlVuTl85alRDQkt6eUdtTURnZm9YTFJ4SFJ0d1dlZ01KemIxb3diZ0FQcndwTmNkODhXcllGLUNVSVRhc2N3XzBLWUlfMXMta0lMaVM1c1pXLWV6T1hRODlZWndwODBZVGU4UUZ0UGJrWnFnVXhR?oc=5": {
+        "title": "RTX awards subcontract to GM for Tomahawk missile components",
+        "source": "Reuters",
+        "published_date": "2026-12-18T13:52:00+00:00",
+        "discovered_at": "2026-12-20T22:55:35.944495+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOaDdaQVdkc3NQNjdTcHNaWklKam1CalF6OTUzSmVJVUlQTVdXbG56VW1GN2kwajA4X3ByYzhxX04xam9ndi1hb05yQ0h3WkpYelNfN0JxNmFQVUxPbjVJNllQci1VZTF0YmlJSGdQdGp0N1RyclBJZ19HZmlmRVhiaXBnc0lMd1BYU1dpOTA3bkxYZlBLTXNWWDBsM29qZkdBdmt0NlVna05IOFdfSm5vWHNEZ05nZFh5RGxZcmJTZjJ6TVlBWlhFRWFhYlkteFQ3QnpOVQ?oc=5": {
+        "title": "French police detain teens over plot against Melenchon's far-left party, Le Monde reports",
+        "source": "Reuters",
+        "published_date": "2026-12-20T16:56:11+00:00",
+        "discovered_at": "2026-12-20T22:55:35.944498+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMixwFBVV95cUxQM3QyYkQ0bHRlN2cwSHBJb2lCQ3lBaFZWdHRVdHh5NUYzNTFmdGpTbzNPcnFoMUUzRlVMU3NmclI0Q1Y5WFBsX3lqNFRILUFGdjJQeWZlb3l2aEsxMWZzb3ZHaW9hODVwZWhkdVZxdmhLa3Z3Q3lBSF85S2tjekQtV1psR19oRnh6ZjdUdGlEc2dSbDBkVEgzeGFlbkNlcGR2SXpFbUlUQ0htSW50V1lndmdzN1lFS2tzYlktZ2k5eVR2RXBaZHZV?oc=5": {
+        "title": "Fire at Safran's aerospace plant in eastern France is under control, authorities say",
+        "source": "Reuters",
+        "published_date": "2026-12-19T10:53:24+00:00",
+        "discovered_at": "2026-12-20T22:55:35.944501+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQTXFBNGJDZkRISTdwUURZRHFyTFAySHpXekU4eHlTcEs5SWQ0NGJzaElxc3FRZ0Q4Z3VER2Y3SEtuNHo5X2FiTXNQOWRwNlJ4Y2w5UnpzN2d0YjRkX3k2ZjdaNHFkSEJfVXlQRnc1eFczY0FpSjJ4SWVVdUVEcF9VdEU1b2NBajgzaE5XcHAtZ1VrVWY3eTdpMjlRakwtdElCR1ZGWU1DZ2lCX1V3UnI3cG1QRm5FREo3M3FubjVzN05zeVJlS1dRaVRtd0l1RktGVVE?oc=5": {
+        "title": "Alphabet pays $362 mln in EU tax outside Ireland despite $100 bln in European sales",
+        "source": "Reuters",
+        "published_date": "2026-12-20T19:05:22+00:00",
+        "discovered_at": "2026-12-20T22:55:35.944504+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQb3p1b3ZZb1hDWXRLODNTU2g5dlpPYmlJS09CcFowWEVYU20wb2JJU3BReWRjMmVGNGlIVmw1YTRPUWNFTnI0c0dNbGR1UmhSTkRJdUowYktzTXozV2pVNUszcnpOM2RCSUZLdTc2bGhXSmFOOEk5R09LWl9Da0p4NVR3X3ExeDVBM0pzS25KTFBjam5UVFVVSk9FLUZlWWcwOG9LMEp1SWtKU3ozaTJ2eG16OFVyLU84?oc=5": {
+        "title": "SpaceX postpones Starship test flight over launchpad glitch",
+        "source": "Reuters",
+        "published_date": "2026-12-20T21:36:57+00:00",
+        "discovered_at": "2026-12-20T22:55:35.944507+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMizAFBVV95cUxPWUFGX1VNbURHem9RWDAzUXNXUE95NVlyd3BSUDAzVGxsTXVSeVJCaFU5YmtXaEVxZWRhdlFKb0pKRWI2eGdhVGY0UEtiWXMyVk92T3o4czVvT2NtdnRGdVlPZWhhTUh5WDB3NzUzZXhKRU5CVGtNODdydWg5MkNYdFJmWVNtb3ROMW0zQkcyazg1Y25sUXc2TGFHZFdjaG1kZVNrR00ycEFQUUVSazJfU0J4NDBYdnNqSjcxdkJ4NjFIdGxGMHZIVElLNjY?oc=5": {
+        "title": "Bargain hunting in beaten-down technology funds eases US equity fund outflows in week to December 16",
+        "source": "Reuters",
+        "published_date": "2026-12-18T09:58:19+00:00",
+        "discovered_at": "2026-12-20T22:55:35.944510+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZTZPZXRrY1lsRGFOZEFHbE9CcHhyamg1TnlfQWN1OGkzaGl2YVI5VUxpNEE0M3hzbExjNzBFQXRQeDR0UjRSNXZocFFSS2pibVhJM3hma3ZHMk1tVFczN3NZZVBaamRmeldxcW00b1J1N3l6YTFJYnJ6MzlLOUZHR1VGYTlxcTlkTS1ydXpsRUdkdlN0YTBCMHhYbGJRMnlzX214eFdKekhTeTgzdHZKWC1OeU5NQlI2a2Z0S3RpMnRsd2c?oc=5": {
+        "title": "Sembcorp signs power supply deal with Micron, announces $1.9 billion project",
+        "source": "Reuters",
+        "published_date": "2026-12-17T23:38:00+00:00",
+        "discovered_at": "2026-12-20T22:55:35.944513+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMikAFBVV95cUxQYUVGdVl6WkREWklUejJjRVNSWFBEY3IzS2tqczBtWHZCQmVnRndxaUNjMjZ4VHl5NVFheVZ6Q3EyU1FlV2dYbnlkQklQd3pyUFl5Y2w3b0E2ZzRLcm9PMTJ2Z2Ytd1VzNGdSZmpPd1ZtNnNyRDJNQ2dCdDdqc0RiU0FvdUFTazFvLTdOMzNtNkQ?oc=5": {
+        "title": "China's Geely takes over two Volvo Cars factories, expanding European production",
+        "source": "Reuters",
+        "published_date": "2026-12-18T15:56:54+00:00",
+        "discovered_at": "2026-12-20T22:55:35.944516+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMingFBVV95cUxObkYtTjJ5Qnl5eUtWSE0weXBCNzZmazI0TW5scXF4bnZfT3lyM1hsWGZoaXhOSHFaYUF3alpfb01oUDNIazhuSjlOX0xXZkRiWGppcENNU1gtWjNCaGRWak42VnF4bTNCeEFxM0xUbEVtNWc2VXpSQlBlNkJMbVl5LXcxSU9iVGNTaHVFSWNvbDNGRS1obWVXdnZTVTQ4Zw?oc=5": {
+        "title": "ECB policymakers put further rate hike on the table",
+        "source": "Reuters",
+        "published_date": "2026-12-18T10:48:21+00:00",
+        "discovered_at": "2026-12-20T22:55:35.944519+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMivgFBVV95cUxPelc4TnFvcWFCMW00V1pHOFRwbjZJQ3A5Z25nTzNJY2ZxSTcwa0w3U21NTnJDbS1fTmk3eXlrZFRVb2xRSV9tbDg5V01ZZjI3czNFRFFtWjJqUGpvbWVXV0dEWFV3MnlfSVNYenlOXzFmdF9XVG1XaXcxMXBIY0YybVRacVgyVHNOcUJFamdZc3lZU3BpbUY1U240RDl2S1NEX2RpU3JPS01JVVRuQ1Z0Y19Uc1FTXzdhVTVyRjNn?oc=5": {
+        "title": "EXCLUSIVE: Parts of South Sudan could face famine as early as this month, sources say",
+        "source": "Reuters",
+        "published_date": "2026-12-20T17:12:20+00:00",
+        "discovered_at": "2026-12-20T22:55:35.944522+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiywFBVV95cUxPOElxZmdlNEtPWDU2VGZUNEh4Zl9oT3N0T1Rqel93eUxFb3JlWF9nQjhvcEVfRjctM2dWT004WC05bm5jX2I1OW5JT0o0V2JVN2xDbWVDTjNzX0ZmeXNhSW9RVWJBSmdZSU5CckQ0U2pXbzUydzZyeXpvaHpLSllJOEdrLWpxMmZZQXBwMmpRbWxXTjZmUVh2ZFN2bERzR0FveENEQ0dwWUxUWGFYQm9xRGZrMzVxbnlDTjFjQ1c3U2ZHdVhZRGpEcG5uaw?oc=5": {
+        "title": "French prosecutors say €220 million estimate for Credit Mutuel Arkea cyber heist not final",
+        "source": "Reuters",
+        "published_date": "2026-12-20T12:05:08+00:00",
+        "discovered_at": "2026-12-20T22:55:35.944525+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNVWp2dUxacm44UGRVSl9KeVdOeTV3R1NNV0tNQ3FwRHhWS3p2XzhRQVd2OEk2ZVRKVW9mN0dZb2p1UzhhaW0yczJ1ek5kd3JwZ2plSzBmX3VhREM1aUdueHBJWmttZHZqZGR4OVhiTC1rdkJkTGpaNGRic2FOckpKWjVva2kwdkh1eFpscFZ0eXU1Z21aak5hdzVpdEliN0NqTjF3a0M5Ul9TYTZua21wQWRFMDJJeWMtbkVxd2N5a0o?oc=5": {
+        "title": "German digital bank N26 working to rebuild trust after a tough era, CEO says",
+        "source": "Reuters",
+        "published_date": "2026-12-18T11:55:44+00:00",
+        "discovered_at": "2026-12-20T22:55:35.944528+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQZTlsNmFVYXVQT0tGVUpuQkFQanNRZzVFS0gtSGZZQnNKMk9aaTlIRkdNdG9Id1dtby02ZVJYUm9SNXVGSm5Qb1c3RXlWenp6cEFXb01DTXZZaG8tZDhndXBRLU1hcUNlZDRRWnJPWGhhZmlaMWl0YXI2Z1hod081UHRfUjN1SU1zYlU2UTJPQjBEUXA1Wm5vUHhVYVFoaHZsd2xZcUlJc2s4Wm9mSGlZaGlVelY4cTY2UGxibVMta3ROOE42X0x0Z1QxandaSGFoT1BNbG93?oc=5": {
+        "title": "China cancels premiere, early screenings of \"Dune: Part Three\" over reported Dalai Lama link",
+        "source": "Reuters",
+        "published_date": "2026-12-20T11:39:54+00:00",
+        "discovered_at": "2026-12-20T22:55:35.944531+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMizAFBVV95cUxQeG1Sa0dkcWFLRS03YlVtQnozdE92dnJsbktBLUUtdkY5WV9kRUNzbFo2Um5adUlvZzNMekh5VlN2RUlndjJmU0VSVkZocFYydXdmZEViaEFJeHFTRkRWMVJqZVJnT3RlUjhXS2FWeThSeG9JdGhLVEJsQkd5XzZxM0ZDcUFOUG1jOTFKeXVoSmxwN0hUUWpVZ1dVRHM3eXVCd1NBdlVwak5NUFc4Q1dSb0dUSTdyUXV0ekF5RExTeUFZR213a2VlSFRsYUE?oc=5": {
+        "title": "Cambridge University chancellor steps back from duties over 'serious misconduct' allegations",
+        "source": "Reuters",
+        "published_date": "2026-12-19T08:52:44+00:00",
+        "discovered_at": "2026-12-20T22:55:35.944534+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPS01mNFNkN1FsdkdrTVFEWnVWczlIQ2hLSmh3S0k5eFhOcm84SVZmTnUwMUNWLS0xekc2bkNSZ1JXR29zenFYR3lPYnBkd2pwaGFvWjB6a3h5T3NfOGk2emp2Q2pKaGdKdmRLRmxjSnVKRzJpMXhjTFkweVQzZjVEVGt4RGRxQmtaQk11dTZtVnJNMWVYSWd6ZnlZbEo4eFFDQUNIT2o0R0tpSHRrWUZoT250NGpONHd1cm5v?oc=5": {
+        "title": "Jeep maker Stellantis cash burn fuels investor fears of capital raise",
+        "source": "Reuters",
+        "published_date": "2026-12-17T23:43:42+00:00",
+        "discovered_at": "2026-12-20T22:55:35.944537+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVmpwaDVhdy1WejhueHpEb2NOVnM4SjRsOV9kN0oxNW5XdUZ5X3NfcGdwYTAwSmV4OTlBRlRTVmNfQU9IY2FvNWZzY0lHRURacmFkeEpTMjZ1eWVkdEoxaTZmbjhPWjMzMzBsY1JoVHNhTFRlM0x0Y0V4NmFXZGpUcGxwRlVLWmhPQi1zSzdQOG84Ty1nc2dZLVJkNHROV2RzcDhoQXF6dF9nODdiQlh4UGNjMG1LOTI0ME1Wd21OdjdleG8?oc=5": {
+        "title": "Chile orders suspension of Anglo American's Los Bronces copper mine over environmental damage",
+        "source": "Reuters",
+        "published_date": "2026-12-19T22:42:47+00:00",
+        "discovered_at": "2026-12-20T22:55:35.944541+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMixAFBVV95cUxPc3Z2ZEtDZ2JlbkhCN0J6XzVnS1hmaDFLRFB3OFNhSHM3dXBDSUZwM055V0c1Q3dmemZGZXNwa19xQS1NQWhZTzhieTZ0VEJRTFFmQ21nR0dkVHpjVC1OelB4S0R5b1l0T0VFY0k0cWxyLVFJd19lWUhMdTZpWEp5aFRFekxyVVNVWlBMMmcxQ0FfWjQ5UTdWWHRqdVZ3aHlBWnNBT3BwalY4c0p1cGo5b1M5cXp3RmJFWUh2SkJVdTNDQVVN?oc=5": {
+        "title": "US labor board overturns ban on mandatory anti-union meetings in UPS case",
+        "source": "Reuters",
+        "published_date": "2026-12-18T20:14:25+00:00",
+        "discovered_at": "2026-12-20T22:55:35.944544+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQSEotVUdBYjJMZm50b2k4M2s3N2g2NnphdFhKeW52VmllX1FwNE5SOG1ZX1VrUHZBSW52NWpwYmdmNnVCal9tVi15VHhONXBUTnRiZ0RtVTRCaHdVNlE1R1Y0dlE3REI0Z0xxUnRVaW9LV0FZcUtRTF8tTmdYVnNTd2k3MjRkZ1Exa0xVczZOSjVGUUc4WDhvc0lCOU45MHVseHJEX2o3aV90ZDdOaDNPVmFEakxaZ2FpVW5ST0JiVmE5R3BLNHdfZw?oc=5": {
+        "title": "Europe's industrial decline extends to sugar as factories shut and growers quit",
+        "source": "Reuters",
+        "published_date": "2026-12-18T15:33:18+00:00",
+        "discovered_at": "2026-12-20T22:55:35.944547+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZ2FNSXJRX3VvZm90NEphZTlQaGFsZEZsQWlxQzN4ODdESkNfV1R5cVFnSUNjUHhDcG5FOWVWWU02TTZBMVJxSGpVZVFFZjlqWm1wcjB4WVVkY0lTc25oWHI5WVZ2UWk4dGNqWlRLazFPcFFtQjFXd2lHUVFQU2FPOVhSSDJtdGtybkRVaHVta205bnljdTY2WGRzelhaN09iempDUmVaLUFMS09ZanFpbTIxNkFrS3hMU3NB?oc=5": {
+        "title": "Paris luxury hotels offer discounts as unrest deters tourists",
+        "source": "Reuters",
+        "published_date": "2026-12-18T12:51:43+00:00",
+        "discovered_at": "2026-12-20T22:55:35.944551+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVXFtM0RaVkZNN0ROcDkwMEZFY2JsZnYyNDduQzBpbkpBTkdMOG5pQVBBSkV6VmVsNElhRnQwbGxKQzJ6WFIyaWJBUnRWbXZwTnNvWUR3ZC1ST05wTDR3VlhNS2FDY1gyOVJCTkVoT0FpaGpCLTdCdWo3V3VOOTdXZTVKNDItUDVxY2ZsSmpwUVljc2tKQ3VZZTUxSGJXdkNlanlNZG1uQmRzTkxnWmQtNHlzMHA3X1VVVUpN?oc=5": {
+        "title": "Vance calls out hecklers at key conservative event",
+        "source": "Reuters",
+        "published_date": "2026-12-20T12:29:36+00:00",
+        "discovered_at": "2026-12-20T22:55:35.944553+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZk9tZnVUYmdtR1VIUzBjOWNoT3hGNUY4U0VKODZ2dWtpZUtTNDdXS2d1RUFyR0ItbW5oV2kzbHVLSHBkZVFXNkJJNXR0ZVVNVWNhejZEUGJlRzNxWkJ6aUlwa1FZaG9fa0dBTDJ0OWRTUTkyd3VORjlRRHEwOXhpSkpETGNqNi0tMjVOalI3cW1mVnBjcElIU0k5Zml4RHJKYmtDbXJiZnpiUWU2dWlyQkNYRThSWjdXVmc?oc=5": {
+        "title": "Orsted divests its 50% stake in Baltica offshore wind farm to Poland's PGE",
+        "source": "Reuters",
+        "published_date": "2026-12-18T13:15:55+00:00",
+        "discovered_at": "2026-12-20T22:55:35.944575+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMizAFBVV95cUxQaWJ2cms3SUc0REhHNlZsX0Q1OEswTGtXOURJa3M0dUI3YUFpYXcxMjhuUHUxSjRRVXBIdHpvTVpSbUw1dkFFWlB4c1plYzJhY0UwWkJkQ196bFN2RVl3ZjFIYVF4NXpEWTVkMkRaWV9rd0I0ZEtub3AyV1c0bjgxeVdONjR5U3VSX0pTLVhhSjRKSW5yR3VETThLRklYM3lNZ1R0Zlgzd3BjOTNWTFhHSHV5NXY2UzVmUjAwMU5jSnhKZENoZFUtRG1VVkk?oc=5": {
+        "title": "Nike misses sales estimates as record China slump clouds Hill's turnaround",
+        "source": "Reuters",
+        "published_date": "2026-12-17T23:44:40+00:00",
+        "discovered_at": "2026-12-20T22:55:35.944578+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWnRXX3FaV3RQN0R2VE5IOEtRSzFPQUpnenI4NWI1S253XzE1R3lMVWRxbTB6LU03NEkxYklBREJZRWtoY0xGUUoyMVJCXzJGdV9DRlIyMVR2SnF6NTZyd0pkazV3Mk9sY1NNbGtlaVI4M2tVM1J0RWlVQkxzdEJjYks5cHREMXl5c19GVzh5TWI0M3JMenhvaG8wYnZwM0hROHVUQkI3aC0xV3NPSEdDUXlYX1c?oc=5": {
+        "title": "Trump says he wants group probing alleged China interference to work longer",
+        "source": "Reuters",
+        "published_date": "2026-12-19T21:13:06+00:00",
+        "discovered_at": "2026-12-20T22:55:35.944581+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMzNyeWFQd0RZV0h2d0xFSkEyc2dIYVU5Q1hBQTBydGFZcWdiYzNsSWR4RF9SZFFJWTdWSlB3MmRmUDBLc09sM0xHY1FKTGJvOU5Eci1qR0VHOFFKYjdFYXY2R3JjaUZ2NVJQUWRxZ1l3eEtnaTd2SXNDdDFJaWh6M1Zja1VXREExZ2hWRnNjZFQ4REtucmpjZTR0d0lEaHNKQmNwd01GYjgyZ0Uxc2Z2ZjFqbw?oc=5": {
+        "title": "Trump says report on election fraud, foreign interference submitted on time",
+        "source": "Reuters",
+        "published_date": "2026-12-20T12:30:18+00:00",
+        "discovered_at": "2026-12-20T22:55:35.944585+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMizAFBVV95cUxOWkJHdE43OERQbE1CSENCd1JjOW8td0R6YTZzRkVFdXZoZFpROFhyM2lwdVFFWjRrSmNCTEVUX1FxU1o1S0dCVGtRRWpXdU42M1R3NGRuTko0QXQwQmhjTXEtaDRwSWJJQVl3N3JzMU5HQ3pob3dfMDFvNFd0MlJINE51QlRFN1N3MEcyUk4yNVBRNzhHblpsaWtyVFhfWHRvS0RKbmZYOGVvcDNmV3E5ZHpQMlFyaXU4TmwxV1R4a0h1b2FvTWlmZE1SeFM?oc=5": {
+        "title": "Russia's fuel subsidies head for yearly record high, may force government to cut payments",
+        "source": "Reuters",
+        "published_date": "2026-12-18T09:44:44+00:00",
+        "discovered_at": "2026-12-20T22:55:35.944587+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObnNoTTIwRVhPZjQyOHlRblFrejU1M2dQem92VGg4NkhlLWZlQk5HXzhtQ0JJMWFtdHRKS2U3V3BZemRNNWNpbU5YTC1sWFV2Z3A3aTNyemhOYVYwLTFtWGU0SUtoc1lab1BzUldMQ1U0eVhsNC15ZzlJWlZTdHE5cVZ4U21Udkh6eGRhazhOS3FiZGpNY1RRdDY3Q3VOejBQYXVucHoyZlREZw?oc=5": {
+        "title": "FAA imposes ground stop at Los Angeles airport over radar outage",
+        "source": "Reuters",
+        "published_date": "2026-12-19T02:34:43+00:00",
+        "discovered_at": "2026-12-20T22:55:35.944592+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZjN5eEhHWkxiOHB1aUtBbDJ6Z1hmTS1SdTY1T1FVRU0wTVd3Mjk3S2tJemN1X0l0SmI4b2Joalc1Nkw0MG1DVEktcGNUMG8xT0M4dDF4ckpQcmtjd3FVNFZ2aFd6dUNHTmFObXk3SnRmVHUzSFEwWVBNaG5xMUFrdXZYSlVPeUVTMnp5dnlOSEMwY3QtbDNwZnpkOEtYRUxsZnRwWjdpNzB3VDNoZ1E?oc=5": {
+        "title": "US Treasury lifts sanctions on six companies and nine tankers",
+        "source": "Reuters",
+        "published_date": "2026-12-19T09:17:43+00:00",
+        "discovered_at": "2026-12-20T22:55:35.944596+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMisAFBVV95cUxNOFctd2NqWUh5Ry0tQlZvNTJoVHhEVW5DUVYxRi02QWlpYURGZTltd01tSFpyWl9DRU1vMGNMY01sMXlzUWlhWU9MR0JTWVF4cDI1RHB2eXdtUHlUc0xKc05HRlRUVUx0YTJ3ZnJEY1hNWU45ek9xSGd3ZEFPYURLYlhDdnU0ZnljXzl3b25jOVU4NGgwcDNIdzBGNXE4dE1Rc20xbGhLZ0RqbkZZU2Nvcw?oc=5": {
+        "title": "US Senate rejects Trump's FTC pick as departing Republicans join Democrats",
+        "source": "Reuters",
+        "published_date": "2026-12-20T16:05:17+00:00",
+        "discovered_at": "2026-12-20T22:55:35.944600+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMixgFBVV95cUxNYXRRNGJ4TFE0WmVlYTVUUmVyMk95UktMZldDNUlPZXNhZHBFcG8tejl4STgwaXdtVFZodXF4U1VCY29XTzZFeE5IZmsxWHRIUy1hSDVXZkZqQzZZa1U3OHpwSUt0eHhxZEpaWllrakhNZDZmMk1JckRZaGhLRjFuSmI4NHFGVHo0c2dxX00wVHp3VUlwM1cwVnhhazZ1TmVWaENmVW5oZnp0UFRsb2dzX2FPNTBGNGNvcVV1SjQ2NEJuLXhUVGc?oc=5": {
+        "title": "From underdog to Hollywood hero, Sylvester Stallone earns Golden Globes honor",
+        "source": "Reuters",
+        "published_date": "2026-12-18T03:52:00+00:00",
+        "discovered_at": "2026-12-20T22:55:35.944603+00:00",
+        "status": "PENDING"
+    },
+    "https://the-decoder.com/microsoft-ceo-satya-nadella-warns-ai-favors-cyberattackers-and-urges-labs-to-prioritize-defense/": {
+        "title": "Microsoft CEO Satya Nadella warns AI favors cyberattackers and urges labs to prioritize defense",
+        "source": "The Decoder",
+        "published_date": "2026-12-20T16:38:16+00:00",
+        "discovered_at": "2026-12-20T22:55:35.944608+00:00",
+        "status": "PENDING"
+    },
+    "https://the-decoder.com/nervous-lenders-are-reportedly-closing-the-door-on-five-year-loans-for-openai/": {
+        "title": "Nervous lenders are reportedly closing the door on five-year loans for OpenAI",
+        "source": "The Decoder",
+        "published_date": "2026-12-20T16:03:37+00:00",
+        "discovered_at": "2026-12-20T22:55:35.944611+00:00",
+        "status": "PENDING"
+    },
+    "https://the-decoder.com/tech-companies-are-using-terms-of-service-to-block-independent-ai-tests/": {
+        "title": "Tech companies are using terms of service to block independent AI tests",
+        "source": "The Decoder",
+        "published_date": "2026-12-20T15:54:23+00:00",
+        "discovered_at": "2026-12-20T22:55:35.944614+00:00",
+        "status": "PENDING"
+    },
+    "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/": {
+        "title": "‘Dune’ director says ‘there’s no AI in the film’",
+        "source": "TechCrunch AI",
+        "published_date": "2026-12-20T21:48:42+00:00",
+        "discovered_at": "2026-12-20T22:55:35.944626+00:00",
+        "status": "PENDING"
+    },
+    "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/": {
+        "title": "US Senate passes new chip export controls",
+        "source": "TechCrunch AI",
+        "published_date": "2026-12-20T21:05:06+00:00",
+        "discovered_at": "2026-12-20T22:55:35.944628+00:00",
+        "status": "PENDING"
+    },
+    "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/": {
+        "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+        "source": "TechCrunch AI",
+        "published_date": "2026-12-20T17:26:34+00:00",
+        "discovered_at": "2026-12-20T22:55:35.944631+00:00",
+        "status": "PENDING"
+    },
+    "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/": {
+        "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+        "source": "TechCrunch AI",
+        "published_date": "2026-12-20T16:10:00+00:00",
+        "discovered_at": "2026-12-20T22:55:35.944634+00:00",
         "status": "PENDING"
     }
 }
