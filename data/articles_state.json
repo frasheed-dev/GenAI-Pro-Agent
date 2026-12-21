@@ -28368,7 +28368,12 @@
         "source": "AWS ML Blog",
         "published_date": "2026-12-18T18:17:12+00:00",
         "discovered_at": "2026-12-18T23:13:11.061572+00:00",
-        "status": "PENDING"
+        "status": "PUBLISHED",
+        "publish_history": {
+            "facebook": "2026-12-21T02:50:40.914835+00:00",
+            "linkedin": "2026-12-21T02:50:47.826005+00:00"
+        },
+        "updated_at": "2026-12-21T02:50:47.826015+00:00"
     },
     "https://news.google.com/rss/articles/CBMivAFBVV95cUxOcFBRLVIyUTU5LVM5blZGWDUxNWpyUHFSQ3p0bmlMV2FWSFM2aDE4ZUlncjczRDM3dHN5TVhhREtDdnhlWm1vQ3ljcDdpVy1YNkdoWlIwTklReEV4RWx5U1hpclZQOGVTVVZhMTQ4RUoybHhTc2puTEhsZGc0TXdUNjdqYlY0djVnN08zTlJ3enhVV1dZdEt1UW9nendnbGtSSjRtbXZHSkpCR0V3M3gwT2dFOG9pWGlzakp5Yg?oc=5": {
         "title": "Microsoft speeds up post-quantum encryption overhaul after NSA warning on AI threats",
@@ -29638,6 +29643,165 @@
         "source": "TechCrunch AI",
         "published_date": "2026-12-20T16:10:00+00:00",
         "discovered_at": "2026-12-20T22:55:35.944634+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTmx2VGR2T0ZkYjNxd2ZWeHBGYlB1UVNwamt0T3ZFYWFvdDJWOVhlQ25oRlBIYlpGV3VVX1RISmM4YmFEdENjNDFJMENOTm5OS016aFRTOXd0ZW9PaGxUYWFqTFhfV3NXN3huZ2R0bjEzeWNMcjRXWW1BVWx0VFIwREloM3g1Skw5VDBnaDB4Ukd4ZzNYV19DUWZFYi1RU3hET3U3UURaTkNKQWJoaFE?oc=5": {
+        "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
+        "source": "Reuters",
+        "published_date": "2026-12-21T01:54:42+00:00",
+        "discovered_at": "2026-12-21T02:50:16.886829+00:00",
+        "status": "PUBLISHED",
+        "publish_history": {
+            "facebook": "2026-12-21T02:50:40.900295+00:00",
+            "linkedin": "2026-12-21T02:50:47.812621+00:00"
+        },
+        "updated_at": "2026-12-21T02:50:47.812653+00:00"
+    },
+    "https://news.google.com/rss/articles/CBMigwFBVV95cUxOaEs4ajAyYThWM3d2VUlLWng0NlA2WGFYT1cwRzVGcUdhci1Xd2plbWNLYmE5X3NWRFdxTGE5aGw5Q1BudTFKLUY3UFZwaktuZkZCSU40cGwwSE5Rb3FBYzJMTF9KektwRTE2cFZ5NVNmMUl5ZTVwSmtFZUVTMzJVdTlwSQ?oc=5": {
+        "title": "Shares rise in Asia, inflation and Nvidia remain a risk",
+        "source": "Reuters",
+        "published_date": "2026-12-21T00:51:27+00:00",
+        "discovered_at": "2026-12-21T02:50:16.886840+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdFRpWU9nSGdxaG9XOFZjZzNuQ0NjeF9CbUF0aFVVam84LTM4UnBiRTBnM2xqQnFRZ1JMTVpOQUEzY1FhQUZxY3JYY05lS0VLNWlmZ1BKT0E0Uk8xajlSVVVWck4xZmNIczI2VkRTMTJWb0lEYWw5eUw2Rkpybi1PaTNsTW1zLTVYVmVudmh3WDJKOUFIZlBITzJKQW5sdE5wSlhuSVBJV013MDNWcGc?oc=5": {
+        "title": "Eurostar reports data security incident involving supplier app",
+        "source": "Reuters",
+        "published_date": "2026-12-20T21:30:17+00:00",
+        "discovered_at": "2026-12-21T02:50:16.886860+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMivwFBVV95cUxPWFdrRW9vVm1ueWY2cWNnbTlZTHA4bl9kRGtMM3dUR3dlSVdTRjNJT2FLS0VzX3dES3NXb2RtaVF0dFZ4WndEZG82bWN3eDVCZFl5SVlXeG9jU1Rqajg3MGFyejlQdjZXSnhkNTBWRGNwekZaNE1QQ3pCRW5FYUJKNDMwYzdrWURYR2hXY0RJODVqb3RKd2VjeFR6WDBYOXdYQS13cFRrajF4Z0ZTYlItVmJQeFY2VnVyX3FvWGM4NA?oc=5": {
+        "title": "Tsunami threat lifted after magnitude 7.1 earthquake strikes near Hokkaido, Japan",
+        "source": "Reuters",
+        "published_date": "2026-12-18T14:27:14+00:00",
+        "discovered_at": "2026-12-21T02:50:16.886865+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMixwFBVV95cUxPNWFWWUtrblVPZXpvV3FPYTJUWHEzRm55MlBQMnp2Y1d4Z2hIdVp5czB5Ti1PaUg5T180M2VhWXlydGV5eVhJd19NcTZwWUpWUHJCQmlWeFFPbGlTNVB3VG1wQU55NzhpYWdMRTBteVpLXzd2MEhUNFEzUkd6aE11d0ZsazdZam03VWVBV1pWM0ZoODhDR0IwU1F1QmgwMDdJVUhQNHNnZjFhdVl2eVRfOUVLYTc1TVdTWFl3WGJ2TndHemFFWnAw?oc=5": {
+        "title": "Ryanair due to receive first Boeing MAX 10 aircraft in January, CEO says",
+        "source": "Reuters",
+        "published_date": "2026-12-18T10:17:29+00:00",
+        "discovered_at": "2026-12-21T02:50:16.886868+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNdmZmcktDbkpYeUc3X1hNYUpqck5JalRRVTZpS3ZLNFVyM05UTjNvckVIbFU5U3NON1Q5RkF6aW1RaUt5bFlrNlYzcnR4WEl0cnViQjduUEx6UkpTMVFTN0NkdGo2VWw3QjRPNjlTa3hpTGt1dTR2N1lhT015N0g5Qk1XQlRUYVhzejRhcjBxWnRhcW9GSm02enJ4dEdqX1hKNFB4UzBWRVpDNE1oRDF2U1Q1TTFoU0ptRHJSbXJUY0VRUjd3U3JfZ25DYndyQ0FXR1E?oc=5": {
+        "title": "Vietnam's Vietjet to take delivery of 14 new Airbus, Boeing aircraft over 2 weeks",
+        "source": "Reuters",
+        "published_date": "2026-12-19T01:13:14+00:00",
+        "discovered_at": "2026-12-21T02:50:16.886872+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMixwFBVV95cUxPUjBYc2lrSUo1Yl9Ocm5VWElJeVBNTkRweXF2SkJfdFpzdFBaQm90NFNoSVMtZHQzaElubmtjdXZSckFRWjN6UlRXeUZJUDRVNmIwNDRZNUwzZ3hKTWZKNHI0N2R6dFNSUjBkcmZmTGRUWHRoaHZtdUp4TTE5OW0xdlo0dFZDMUV6S0x2NF85NFUwTnpfSC1Ca2J3X1k2UWUzU0JYZm5HVzh2dDlUbE9pa2daMHlwSG9aZE5XcTVfYjhvSHFlRlpj?oc=5": {
+        "title": "Shipping costs to stay elevated until Mideast conflict ends, Goldman Sachs says",
+        "source": "Reuters",
+        "published_date": "2026-12-18T03:34:00+00:00",
+        "discovered_at": "2026-12-21T02:50:16.886876+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPQW1oVmkzazFtbWgxTWlKdGRRTW9iZHFFdmFoSjR6SG1CTjUzZXlaMVgzT0lGSlc5X2xLRVJHSTVBX1RmOERFdEdtU2FmbzY3bkVHbEhiLW5WN01hT0FWNG5KTVlTWERqTWUxUXNtWEdzR2FpeVlIQUN5cE9iTHlPTkdQUXI4cEVkTm9hS0daaDFFOU5PYkYzTHpOTVl2NWVRRWM1SHIzYkxKYmcxMF9Hd0JJWWc4RlNtb3kyZC1XU0JqdjdENEFZMXBWYmhSdy1T?oc=5": {
+        "title": "Denmark to produce French missiles, will buy more Franco-Italian air defence",
+        "source": "Reuters",
+        "published_date": "2026-12-18T11:12:08+00:00",
+        "discovered_at": "2026-12-21T02:50:16.886878+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRGFOOHpaOFAybGlaRUMyUzNCbk93Si1pY0NGajZCbVFMaG9rWFI2dlNPRHNORmxWVTZFUC1KaDRZT19OeGx5Qm1ZcE44YnZ2NXpRQ0ZlV01YcmZEbHZTdS1UMHJncGNTTUphckxkN0E1ZWxHb1ltTkFSS3BwSURlbkU2SkdQQVM4ZVdVYWw5OWFBM2p2a1hlWjltMGJRVVZ1bDJFV0tfYlV0akxx?oc=5": {
+        "title": "Oil set for weekly gain on Middle East tanker attacks",
+        "source": "Reuters",
+        "published_date": "2026-12-18T17:47:59+00:00",
+        "discovered_at": "2026-12-21T02:50:16.886881+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNVVQ0NDZ4TFd3cVVEcWhkWDU0WWUxRGM4SVJVTjh0SldFVVhhSXZ4bVNSOXFaZHd4WmhlZ3RRMlRQZzhEZ0NoQ3hKU2lRQTRzOHVkUUlEN3RtZ3BzTU9uQkdmSkhHcXZuYTc2Z19PZWNscjJTdnpMUll5TlYxY2tjc0FxbklwZ2ZCS2hqN3NFR2tvMy0zeXVGTFJ4d3BtTENDY1ZlWnJwNjFWZkMxdnRkeXhabnZOMm1kZXlpQXRDRjJKcmc5ME1ZRHFNNHhxOGtmT0I5ag?oc=5": {
+        "title": "Defence, aerospace chiefs urge EU not to reduce tech, research funding ambitions",
+        "source": "Reuters",
+        "published_date": "2026-12-18T17:59:10+00:00",
+        "discovered_at": "2026-12-21T02:50:16.886887+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRFVsSEs4N1hmS3hrbE02QTJISm8tR2lYX3c3TmpENDEwNkN1b2t6UnFNMm0tMFh0NElXT0RRRU56alVxNjZlNTJPUERuVWpXYzF2RGxaeTdXTXhjVl9aNVFEZVNTSFJmX3NMeTVqT2t1ZVhtWmVrQlhycGhEVGJCb2NVS3dwMjFDckZwSkhBdy1EekJUNFRTcG16TlZJbWU2NXhJVmx3RFI1SGRHZGtIcWdR?oc=5": {
+        "title": "EXCLUSIVE: Chinese, Indian refiners seek to loosen terms in Gulf oil contracts",
+        "source": "Reuters",
+        "published_date": "2026-12-18T14:33:16+00:00",
+        "discovered_at": "2026-12-21T02:50:16.886891+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOYUpybndRMElFMjJoQjBFV0FXb1hFeHJZWkYwbkFmRDJ2NlVhU3hQd1UyWUVSY1F4S2lKakkwRFNvWFpoTDJqYkp2TS1xR2Y1cWF4YmMzX29IQXFkTDJ0NWUwWWRnNE5DXzlFSlk5MVdibHhtWVM2Y1RtcjFXLV9lc0JZbGVJTHc3V3dBeVRKZ2ktblpfdXUtOHYzTzJzaHMwaFdRTGpqSDZoNWxDbGZKeHB3RUVSYnIzWEp4RVlNZWg?oc=5": {
+        "title": "India halts subsidised rooftop solar applications after reaching target",
+        "source": "Reuters",
+        "published_date": "2026-12-18T11:36:37+00:00",
+        "discovered_at": "2026-12-21T02:50:16.886894+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQndJaHpuRGhIRFZrYlVQWkRPVXNHQkhqcjBfSHh0ODhrUFB2NEFfQnhTRXRlaFFwaW4yRlBPQUhDSXpMRnNPaUlZSS14Q1FuWHNvbDBlaWVqbGhYMmU0Y0RtcGtLZUZudTV6Y3VoQkFXR3QyRTYyUTA1VHZBU0ZyWVRLLWRYTVJUM2o1MnJOdUxRVmJneHU3aUZMMkJYM0k?oc=5": {
+        "title": "Death toll rises to 21 in Peru's Andes landslide",
+        "source": "Reuters",
+        "published_date": "2026-12-18T15:59:00+00:00",
+        "discovered_at": "2026-12-21T02:50:16.886898+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNcllnbHEwcTUyUE1JMXE0aWRhSmR3cDFiYV9SZWJOMF9neTZvd0hyb3VnRHpITEtFZnZjeUpBYTJyazIxT3hyOHRlUmlEeV9YQ3NKcTVJNWZTcmRHejVwM2dhY01QdTJ6bllOeUxkdkZuLXV0bnBkT3haMEpEazdwVEFXTm5qS1BHOXFxUWgyc2pFUGduVzRQLThORVlhODBpYkdjM0owRXVPWFlBT2VJU2Z0VTFudTNxN2lqeGlfUW53b1NLQ2hXcHVNQ01oX0xh?oc=5": {
+        "title": "Syria, Nepal push for independent UN probe of Israeli fire that killed four peacekeepers",
+        "source": "Reuters",
+        "published_date": "2026-12-19T18:13:58+00:00",
+        "discovered_at": "2026-12-21T02:50:16.886900+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQU9BLWg5akctcnM2SmwwVURGTkZpWGNVZkJWOUVPZ2JxSmtGY0tyOGVvNFc5WDRKS2hvR0U1T3V5WHh6aElFUzJ0NGJZVDRhNHd5X2dMQUZoT2p0YmZzRU1Za3Y4NmNfdkZDUGFsV2hMSXE2Y212SmxQaU50OXZiTnpGM1FmT0cxT2RWeHJnM0VzdVJBOUIwcVJPMlFwOWJzQWJSQUxLaTZia3o5eVVta0ttZFJHNk5kNEd0blAxcjU?oc=5": {
+        "title": "Japan yields retreat from highs, yen pares gains on BOJ's measured tone",
+        "source": "Reuters",
+        "published_date": "2026-12-18T09:03:57+00:00",
+        "discovered_at": "2026-12-21T02:50:16.886902+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSEVYemdocm1qVTJKam5QTk9NMjBrb0xxMzRHamZCak9GaE5EOS1FZXZXZzlCQ3dOWjJabm12OS1zdVhaLS1jV3FQcFBRNXR3eGUzSEExNmY3MmxhanpjRmRfSHc1aUx4MjV3bmpsRDFZd2dNVW9qTVlhUUZjNDczNnhoVWRqV1hLeHp1UjIxZ2VnSE92SlI1dFZ3RTlRRzlxaGJ2TkZBVHlfSGNadHl4SHlId1pteWs?oc=5": {
+        "title": "'Offered a job, not a war': Southeast Asians duped into Russia's fight",
+        "source": "Reuters",
+        "published_date": "2026-12-18T09:08:00+00:00",
+        "discovered_at": "2026-12-21T02:50:16.886905+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMipAFBVV95cUxQV3l6ekwwQ3dfaXByd3g0R2NWOVdzQnhwYVR2aFJRak1RcE5HUmRYSmdmU0NwOEo4QjlJY2J4ZmFaLUY0bTFYVzZqZm5YUmE1ak5lWFVFcTFUdDR2SHNnRnhLU2czZjdhNGltQzJJZVpDWWJNdnc0WGMyTlpvbFUtdDBsRzQ3MzA4c0RWWmRHZExnbklJR182NDFkSk9yWlRHVmkwag?oc=5": {
+        "title": "UK PM Burnham wants consensus on new Senate after rare intervention by King",
+        "source": "Reuters",
+        "published_date": "2026-12-18T08:30:08+00:00",
+        "discovered_at": "2026-12-21T02:50:16.886909+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNd1gtWkt1bWROTjFTN1VGb3hWZzBudllPTjRHdlZLano3bU1aZHlWaHpqZE5BcnVzLU91UTdXUXN0NHRvRmYza19GbFByMDdEN1oybGQ3ZlNmSy05eVU3SlJ4aWUxMHd0MGFNdUJTUU1TVmpyM1lwSUdGTWVFRnhZclVkLU5RdFJyZTZHa2g5dlVvdkdmTVFwc2Rra3JBbURhRG1KWnQ4eUVIVDhPYmJ6Rk1LS2JnNjB0TWk3OEZ2NC1UQ1J3bWlUSWFHU1lMd2V2Z1N2eEw3aDJBVEE?oc=5": {
+        "title": "VietJet settles lessor dispute, clearing way for Airbus, Boeing deliveries, sources say",
+        "source": "Reuters",
+        "published_date": "2026-12-18T08:22:34+00:00",
+        "discovered_at": "2026-12-21T02:50:16.886913+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMixwFBVV95cUxPSkJjakpPb1BiUlRnc0NKN1d1a2MyLVU3TURqbFZCOTR4aHhBNkZRRGxBRHhjdFMwXzRLUURFbkx0OFRtRGxlNGVKVnNYX2hjbTEyZTNlanRSR2phMnFRZmlZTlAxV3ZmLW5nY05zYVBRNGRsOUlCYW5HTk41ZzlyQUl2a0JTeWg2SVBTVXlsQlUtVW1hdVVjZ1VlekFobU1UaTZ2TWt1YnJMeEFaOWxLTzQxX2NXbFdKejJvdXUxVjEwOHFHV09Z?oc=5": {
+        "title": "Swiss chocolate maker Lindt dashes investor hopes for boardroom overhaul",
+        "source": "Reuters",
+        "published_date": "2026-12-18T14:32:47+00:00",
+        "discovered_at": "2026-12-21T02:50:16.886916+00:00",
+        "status": "PENDING"
+    },
+    "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/": {
+        "title": "The Web Component (Datasette Advent Day 20)",
+        "source": "Simon Willison",
+        "published_date": "2026-12-20T22:50:17+00:00",
+        "discovered_at": "2026-12-21T02:50:16.886920+00:00",
+        "status": "PENDING"
+    },
+    "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift": {
+        "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+        "source": "The Verge AI",
+        "published_date": "2026-12-21T02:03:04+00:00",
+        "discovered_at": "2026-12-21T02:50:16.886924+00:00",
+        "status": "PENDING"
+    },
+    "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/": {
+        "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+        "source": "TechCrunch AI",
+        "published_date": "2026-12-21T01:00:00+00:00",
+        "discovered_at": "2026-12-21T02:50:16.886928+00:00",
         "status": "PENDING"
     }
 }
