@@ -30732,14 +30732,24 @@
         "source": "Simon Willison",
         "published_date": "2026-12-21T23:59:32+00:00",
         "discovered_at": "2026-12-22T01:55:04.433484+00:00",
-        "status": "PENDING"
+        "status": "PUBLISHED",
+        "publish_history": {
+            "facebook": "2026-12-22T17:18:39.266367+00:00",
+            "linkedin": "2026-12-22T17:18:43.676432+00:00"
+        },
+        "updated_at": "2026-12-22T17:18:43.676450+00:00"
     },
     "https://simonwillison.net/2026/Dec/21/claude-5-6/": {
         "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
         "source": "Simon Willison",
         "published_date": "2026-12-21T23:47:39+00:00",
         "discovered_at": "2026-12-22T01:55:04.433487+00:00",
-        "status": "PENDING"
+        "status": "PUBLISHED",
+        "publish_history": {
+            "facebook": "2026-12-22T17:18:39.278758+00:00",
+            "linkedin": "2026-12-22T17:18:43.688208+00:00"
+        },
+        "updated_at": "2026-12-22T17:18:43.688221+00:00"
     },
     "https://simonwillison.net/2026/Dec/21/datasette-files/": {
         "title": "Datasette Files (Datasette Advent Day 21)",
@@ -30774,6 +30784,468 @@
         "source": "TechCrunch AI",
         "published_date": "2026-12-21T20:14:47+00:00",
         "discovered_at": "2026-12-22T01:55:04.433501+00:00",
+        "status": "PENDING"
+    },
+    "https://openai.com/index/opening-an-openai-office-in-canada": {
+        "title": "Opening an OpenAI Office in Canada",
+        "source": "OpenAI",
+        "published_date": "2026-12-22T00:00:00+00:00",
+        "discovered_at": "2026-12-22T17:17:17.901805+00:00",
+        "status": "PENDING"
+    },
+    "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/": {
+        "title": "Bringing real-time security oversight to AI agents",
+        "source": "Google DeepMind",
+        "published_date": "2026-12-22T14:02:46+00:00",
+        "discovered_at": "2026-12-22T17:17:17.901835+00:00",
+        "status": "PENDING"
+    },
+    "https://aws.amazon.com/blogs/machine-learning/introducing-migrating-evaluators-to-agentcore-skill-automated-migration-of-custom-evaluators-to-amazon-bedrock-agentcore/": {
+        "title": "Introducing migrating-evaluators-to-agentcore skill: Automated migration of custom evaluators to Amazon Bedrock AgentCore",
+        "source": "AWS ML Blog",
+        "published_date": "2026-12-22T16:48:34+00:00",
+        "discovered_at": "2026-12-22T17:17:17.901840+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMivgFBVV95cUxPODJvWXBGU2lrdERMakdPdVBmUlpKZ1F6UnRjSmtUNnF2dm1xMS1rdnNwcm5QNVdyQ2Uta0VfN2JYUU5TdFVETGZ2c1lUOWs3dDlRRWxrSGtscGItcURaeFNaVGJTRVpLcms2R20ydFVReFFwOVBzRjlaSEQ2eUlnN3VCYTdSaFFLX1ZSUHp6RlJ6eDFwUjV1TXF2dmVQZVZIVG4yZFY0NDM2NVNxWUQ5VFkwdzZUbVdUYlkyNEZB?oc=5": {
+        "title": "Nvidia CEO Huang details compliance overhaul to rebuild trust, curb export leaks",
+        "source": "Reuters",
+        "published_date": "2026-12-22T15:37:41+00:00",
+        "discovered_at": "2026-12-22T17:17:17.901844+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSEZWeDBUZlQ4WmpjWWtLT1BDVkI5dy1GWTBIdzY5S0owbkNXOUlDU0hod1dIOHlxYUhaQk5EM24xbXEwWUwwOU02eGx3cDVrM01tc0FWc0N0Z1BwaGViWjkxOGNIbkVwZUpRaGthSTFPbE4wUm8wb09WN0k5RVhfZzhzVXpsVnRVNnFwU01hSWpKNGREUGtTLVFud21FdmVJV2tqRE5fWlJWWmN5dm5XMG9QanVubUhKYUVzQldR?oc=5": {
+        "title": "White House AI task force says US already has laws to protect Americans",
+        "source": "Reuters",
+        "published_date": "2026-12-22T14:13:43+00:00",
+        "discovered_at": "2026-12-22T17:17:17.901846+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUzhVZzJVSTZ5ZXZYelRkOFZ5bUJ1ZHhpdGkwM2txRXhKU0s0MmZyREFLMHpOTTc4X2hiQjJJZmhYdnd5RlB1Z3Z2dGhRTUgyZWRGdmhJbWU3RjBWR2lhNks5UzExYldvRV9hTlE4WGs3Zy1aN0NQTUhlbENobmc1RVU5V25HQkhxTE5aaG5lc091WDhja0EwYy1zakVvZ0RnQzUycUE3elVRS0w5aU9iUlh3UjNVcE1Q?oc=5": {
+        "title": "AI giants seek to shape US rules ahead of Democratic takeover of Congress",
+        "source": "Reuters",
+        "published_date": "2026-12-22T14:03:33+00:00",
+        "discovered_at": "2026-12-22T17:17:17.901849+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWHgwTDBtbDl5UnlKTnhOS3p5bjBBV1JMUHpkRzJZWV9Ra3EwejlwUEg1R2F4RmlkNDExV2hKRnJOOWpDYmg2V1FOazVjd0Itd21GSkxUSzBYZEFMbXU2TjBnanoxanZvQnJIZUE3X19IdjVzMkdKMXR1Mm9QSWVDOWtKd2lod2M0NzVsYTdlak1MM2s2X3ljcXcyMnc5VENpZGdVT0d0WHFPYk5Tbllqdnh1UnZjYzdZ?oc=5": {
+        "title": "Wall St falls as chip export curbs jolt AI trade",
+        "source": "Reuters",
+        "published_date": "2026-12-22T15:44:14+00:00",
+        "discovered_at": "2026-12-22T17:17:17.901851+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiugFBVV95cUxQblVwSHZTdWpsVWg1VFg4RUF3YUQ4X1BidHFuaG5xRDNKZjhUbTgwMDQ0YVpKU2REdWI0Tl9JZmprb2s1bzVzRmRWeUlINmZuQV9qUDRTbG1aTjF1UE1RckxGZk1neTBDUE9IaE5pdUY0MklmQTdCZDVqVmVHSFVqeUdtVmw3WnUyLXZEMlFDX1dRZXB5Wi1QbE90dWd6YVZodDRodW1ZdGJKdzFoeXhIcF9oRTN3dURPQWc?oc=5": {
+        "title": "EXCLUSIVE: WhatsApp hit with India antitrust scrutiny over its blocking of rival AI agents",
+        "source": "Reuters",
+        "published_date": "2026-12-22T10:31:09+00:00",
+        "discovered_at": "2026-12-22T17:17:17.901854+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOVJ5V09vNHYtNnhyMEFZU0NKUndLcFVJZ2hMUThlVTBoR2NUZV9EeFp2a2JYVjM2eDNQWmcyeGN3SU9wZHF4RjN3aFNpS2tWOUhvc1UyYjEtRTJ2V3J2eXh3bXEzdVpSLWx5QkZYSkxqNWxRNHJiZzc1MEptWVlHVFBPR1kzU0FOeFdramNuYVpRVU5QU291VGJERkVkSGdMSzVlZ3ByazE?oc=5": {
+        "title": "EXCLUSIVE: Intel wins major China AI chip commitments as Nvidia falters",
+        "source": "Reuters",
+        "published_date": "2026-12-22T16:00:49+00:00",
+        "discovered_at": "2026-12-22T17:17:17.901857+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPR1piWDJDQWZoaDUzU2VNYVFuTkZqXzV4a2tZUmVvMDBWVWpZQU5wNnNGeVpKTlM3X3Q4cEtxUWpmcWRkV0lXLTRUdUlFUF95MFpOU2NlTTRCMXgwZWxpcnROczd3RXNLdVRkeEhkQ1I0UzFMOVI0dlNRdFd2c183ZFdic0tLUTNhWElTdHdfRGpac2plMjdXam5oanhDODM2N1l1eFFJLVFxYVlQWTI5R0owNWM3eVRTcVB5eGNFUFBDRzg?oc=5": {
+        "title": "COMMENTARY: Why AI models threaten to make sheep of us all",
+        "source": "Reuters",
+        "published_date": "2026-12-22T07:59:21+00:00",
+        "discovered_at": "2026-12-22T17:17:17.901859+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWUk2My1xWGlLUG1Pdmc5d3VpcjhKc25WZ1padk12dGhPS3dRczFoWXVFYlVJd18ycVdkbnE1cW95WFY3b3NjaGpRbzdPaWxFTFdFMHFObGk3eTc1SXpveldLUUItTFZNQ2c0enNPakxQdFdiVFRRYmo0MVA1cU5jazFwMWdES2ZZVFBuWFRhOEVmVVVLSGZ4dXFKOGpyQ3A4RE5PdjdueXZTckVWWmpBSldtOHF6UQ?oc=5": {
+        "title": "Anthropic expects self-improving AI to arrive by next summer, FT reports",
+        "source": "Reuters",
+        "published_date": "2026-12-22T05:19:44+00:00",
+        "discovered_at": "2026-12-22T17:17:17.901861+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUDBuZ3V1VFhpbERCSHFaSy1wZjU1b2V0QnFEVzVlUEJlSEtqS2p0Njk2S2JYTVNWMlNZRWFIT2R3U0RKd0JjVmwwMERfakhxdmFaMEFuUEJMMnpuNGZSLV9aWnRxc3dwWmJ6cGRySG0zTE1IcXRlYldIT2JBXzZsMEhYUFFueDNIVmRfM3ZaU05va1NSQm93QnBvVFd5UDYtVGluSWhiSHFfUXdU?oc=5": {
+        "title": "Inflation, AI and debt will test central bankers' mettle in 2027",
+        "source": "Reuters",
+        "published_date": "2026-12-22T13:16:23+00:00",
+        "discovered_at": "2026-12-22T17:17:17.901863+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMif0FVX3lxTFBENTFYYkV5cm1zRDktZ2tZOTB0aFFCWThEcTlBQk10ZWdJYVdyaW1CUWFwRW1HU1JGMjdLUHE4M29USEdYeF9Hbk13T3NldE9nd09nVVFYVnJzWFhMNVZ5cWpNSmxxV3JTSzhaUEVIeUVwQXVGSmVjaFlmSDNPdTg?oc=5": {
+        "title": "Morning Bid: Congress turns up the heat on the AI trade",
+        "source": "Reuters",
+        "published_date": "2026-12-22T05:34:49+00:00",
+        "discovered_at": "2026-12-22T17:17:17.901865+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZ3BpelRxX2Joanp5YlJIZWxEMHFjWEFiQ0JrWFA2RnZoMlhZeWpvZlBKVUY2TVA3dnVGU1JzbnJtRjlZNW5tbkFPdXB2Y1d1cHNDTzhpVlFGNXlhTFFSWnM3SGhxSkhEWGswMzNDQ2NSY0Y5d0RjNXB4REFYZlFIWkVVN0FaMUZUb2FrM05nV2RNTW54Tm1GZmpmajZBZVo0SEY0ejMyRjBHWHROY0Z6N2gzeHE?oc=5": {
+        "title": "Israel signs $780 million deal with Nebius for AI computing power",
+        "source": "Reuters",
+        "published_date": "2026-12-22T12:28:33+00:00",
+        "discovered_at": "2026-12-22T17:17:17.901870+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcVM3V3BVbUxUZ3VzVW1Pdm9lN2d1QTNScGdsVTFZajg0OHQ1R0lJWkJWTTNPZHptbGhkYXZnZzJXQjVmcVJsODNzRTVyUVpYNEZvUmotVk95VGI1dGxJUE52WWNwZ1NzbG1sM1hpQnNnMjl3amNMMnJ3VTQ2TXZrbXVjVQ?oc=5": {
+        "title": "European shares up, US stocks set to fall on US chip curbs",
+        "source": "Reuters",
+        "published_date": "2026-12-22T13:15:28+00:00",
+        "discovered_at": "2026-12-22T17:17:17.901873+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMirwFBVV95cUxONE9GUklqSjIyTTdidmctUVJuOEhfVU1IUnRHMUpqM0JjN0NweGpSX21FTW10Z1YzRFgyQjJjTDJUNFBEOFRvMXZkMkw0N3dPeU1GVDJ0cVdsOHRJVlYwbV9PdlBPdllqUjJPcEktRXY0VndOeE4zOWdaaXNpYWcybFF2WUhpRFpLdDJzMnZ4cUFqcUMwRkthUGVDMk9FbXJIZXJXMHdSQmp2NGJzWklV?oc=5": {
+        "title": "Britain public finances risk huge hit from AI rollout, think tank warns",
+        "source": "Reuters",
+        "published_date": "2026-12-22T07:31:43+00:00",
+        "discovered_at": "2026-12-22T17:17:17.901877+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiywFBVV95cUxOVHJSMjJ4NTR3dDVXYkxGMDVDUmNlUllMdzFBcXVNS08xMGtrX1JpMmYza1JMS3kxSWVLeUh5UVJDS0FzcEFaUVF2Q3ctSHd1Z3lidWg3S2xMb05NVUJ0MHFrMHFpNGdjN0d6aGhfTzN3dExwckp5LUR3NXFIM0hfbERydEFzMENIa3RReDFzdlRRZ2lQNk9RNkl3LWdNa1BBb0otQjNhbWZSQ09jQUJLS2JEMUgxSGJ6UnFWZ0ZRZV9IWjIzWXlhOExLYw?oc=5": {
+        "title": "World's top capacitor maker Murata races to meet AI data centre demand, CEO says",
+        "source": "Reuters",
+        "published_date": "2026-12-22T02:42:27+00:00",
+        "discovered_at": "2026-12-22T17:17:17.901879+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOMHhybTZnWTZ2RFNMTlBHWVQtYTQtTXpSUU5HZnVvbktmLWpRWFdvRkZid3J4NTF1WjRYcUlIUHlUb0oxMkJERk9jZkJUUVcwa3dCa1dpZlliYzkyOFdReTdYVElsNXRUZFgwY2kyMHVmTjJKeVBpc0F0N0t1bzhzWUFIck1Jb3paZjVhTThqRV92V3M3SUNkWE5RYkFlbUFlQWFpYzNCdmJUWlcxU1Fwd1NFRUJMRGhmT2RKUlBwTzZnS21mNmJfOTNMYmMtdktzRk1pVnJjNHJ0RkZCa241YU8tY3g1dVU?oc=5": {
+        "title": "Chinese regulator to penalise fintech company over how it disclosed Nvidia chip purchase",
+        "source": "Reuters",
+        "published_date": "2026-12-22T02:05:22+00:00",
+        "discovered_at": "2026-12-22T17:17:17.901881+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUnlFTlhEeV9kd3V5aWFqT1Nub2lRMEd4Yjh2SzBUTllMazVDM2RZY1UxZ29IYkw2YzNjUUxaS0hoMzRFV1NVVmhmSXJ0dGc1a19feXcwVC1VZFlUZVNHTEZXLTc4LWpPMU9nSS1DWFI4ZEo0bGloSUxQdHRXYlFxa3dRT0J4YkwtaEFYVjJCZV9qM1A2dnhONzVHQWltV0Fucnd1RTJDSQ?oc=5": {
+        "title": "Italy regulator probes Google and Microsoft over AI and Xbox gaming",
+        "source": "Reuters",
+        "published_date": "2026-12-21T21:06:14+00:00",
+        "discovered_at": "2026-12-22T17:17:17.901884+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVjN0Z1ZUVHN4cGFuRmVPYllhWTI0eGVnbTNSVjhCTlFqNVNrWjBhODJRcTdSS0hReEZEc3NGd2E2MEZpNFk2dHY4eXZZWU1fOHpNSjFEdGprdW5kNHNfcmV1NW5yaTdXWDFsdlowZE0zT0RWMWVIZnBDa3ZZUVk4TGg1NzV1RndNUUloZ0p1cHNmWWJkTlk1ZU9yZUNqdFBqb2xkSFNScw?oc=5": {
+        "title": "PODCAST: Rogue AI agents, Gaza strikes, Meta settlement (updated)",
+        "source": "Reuters",
+        "published_date": "2026-12-22T09:09:35+00:00",
+        "discovered_at": "2026-12-22T17:17:17.901887+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPXzVOMjlSU0dBcTJzcHBrQ1dxdjU5SHhtUDB5aTJEZ2R1V1FmdmE0dVEzSkEyeUdvdGpyTGFkamlYYVJMRXBYS2RUaEF2bDVQX1c3SlJ2RDh3Sl85V0Q0S3RQZDRjUG1XM2QwdzZhNHNSbDIwRlVDM1N5QkI4RFNGNGRaX0lER3djVWw5NEFIQ2VEcURUelJhTDdMMllGT3BRbnBZaURYUm04aExwR1prNkZzYy1fc2t0?oc=5": {
+        "title": "Italy cybersecurity agency warns of heightened risk of attacks over holidays",
+        "source": "Reuters",
+        "published_date": "2026-12-22T16:52:50+00:00",
+        "discovered_at": "2026-12-22T17:17:17.901889+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMivgFBVV95cUxPWkhWcF9EcGllbU51bjhiRkNIZDFOOUpib3pONWE3WDJEWTROOFg1Qnd5bEg2ZmlybVpZUW9IYTlsUnB6ZXVuUUN1MEU2S2ppTmdsLW1aRnBpbVZUazRpYnZYMXR5WF9BTDktWUh0QzJYWHVrNW1DOU9fSHJzVUZEY2tDOG5pOE5JT05lMnJJLUxQY2U5M3cyMU80c2RXQ2tOOUFuc1JZUnNTV1ZvbVRSdTQtRk5Dd2lRbEZDYWRn?oc=5": {
+        "title": "Lawyer admits to misusing AI in challenge to law firm Fenwick’s FTX settlement",
+        "source": "Reuters",
+        "published_date": "2026-12-21T19:06:37+00:00",
+        "discovered_at": "2026-12-22T17:17:17.901891+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQOGh3RTh1M3A4UjJNc1ZWS1M5b3U5eWhEWXVCMHk1T090ckhvZDhVa1pxbHozMTVoX1Jid2hfWkhONU9sbDNOdXh5NWtnZk5QbmRKMnBROEk4Y3Bob25JYjhITkRaNnp6V0V2Y2J6Y3RSNEdhbkY0dzZFWjRRRWotbkRNRS1URW12UkVId2tjNkQza3hCNTBCcU5RbmdQWXluWk8wSDl4b1B2SE4yWDRhZFpNTU9hUEtOM1luYkUyT1ptbEYtMm1yUA?oc=5": {
+        "title": "South Korea sees stronger economic growth next year, aims to target inequality",
+        "source": "Reuters",
+        "published_date": "2026-12-22T01:43:43+00:00",
+        "discovered_at": "2026-12-22T17:17:17.901895+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMisAFBVV95cUxOU0tDemlUS1NDZU96WDNoSWdzbzcxTUhyZDNCSnFMMVEydDlYZVNDTXVleUxtM2hHNWR5R1BiQ0JBY25BZnVoX0gycmVYWTl5YU1vVGxtdDdxOVdFYVVOZjdRTnhwTUxXYkNhMENUSXpOVHNqYUxxdnBHNHhndU9HWVhmSkl5U1JYdHhrNWhTZmZoRTAteXhCczVCRmZnLUhMN0owdGhFVmlBeTZ5QTFNUg?oc=5": {
+        "title": "US Postal Service tackles cyber incident in wake of hacking group claims",
+        "source": "Reuters",
+        "published_date": "2026-12-22T00:08:33+00:00",
+        "discovered_at": "2026-12-22T17:17:17.901897+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMirAFBVV95cUxOQm9fRkFXcV9zSkI3TDJTUFZnWFlFRFRnYVlTbEZqN0NBckVZejFoRXAxS1kyRlE3WDNnSWZHb3FqMmthMWc4aDFWN0k5Z0NhQmJIRGQtemo2bDNfRVdDVGs3UXMzbXFBMXBLdjhiLWZXSktCSDd5Q1RXUUtOQmZfRlBQS1ozemVGZ29qTXpVbjBtaDUtVnhQbVBBVHlfRzZXeHV1YngxOVdadXpC?oc=5": {
+        "title": "Japan plans curbs on overseas access to data centre computing power",
+        "source": "Reuters",
+        "published_date": "2026-12-22T10:59:44+00:00",
+        "discovered_at": "2026-12-22T17:17:17.901899+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWk9Pb1pOMmF6SUlaZ2dSUWduUlZfMnAxVWZJNVdxdjV1TXFpVXRkRVM1X2xYNXNWTUMxanUwTkhjN2xhTkNFTFhCc3ZVMzNSd2hTOGxXX2FDSGVENm9ibHRXVzdDM19hS0E0WXVZNXVhYVlqLXdxY3hQT1dqQ24wOHZ3UU1WUnE3RkFrVmxrYXRoM0dPeFBHOURRbXZBYTZqZmZiVTM2djV4X1JHTVowbmJXbFNLeFlfcnladTNmNFQ2eVE?oc=5": {
+        "title": "Germany makes scant digital progress since 2021, trails EU peers, institute says",
+        "source": "Reuters",
+        "published_date": "2026-12-22T08:45:30+00:00",
+        "discovered_at": "2026-12-22T17:17:17.901903+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiugFBVV95cUxQY3U5ajc3YVhURFBoazU2dEpwblFWYjNnMWJpbFNRNzlhY0t4dGdUOVhRc244dVNYa1ZiUjR5NlBTaUtlOERtaFRwTjBWUnctUG51dFhCNHY1dERQWXlEMmRucnVVVlVwX3hPaFBydW1VUmd2VTRQa3JqT0tKUHN4UC1aNTBHckdlbm13aHdLUG5wY3I5YU54V1NGTThlYjlNNWZuUDdIcEpVZDZjdVdHRndTeVRHNWlYemc?oc=5": {
+        "title": "China summons chipmakers over threat from new US export controls, FT reports",
+        "source": "Reuters",
+        "published_date": "2026-12-22T05:29:24+00:00",
+        "discovered_at": "2026-12-22T17:17:17.901905+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMivAFBVV95cUxQOTVIQW9jSTJuR1l1M1dIdi1pUFlGNWR1YW5iZFYtcU9NcnF2c1FSNG9hNjJ1dndhQWFDQVlRdWNGa2dmSXg3U0gxYmF2S1ZjZjVaTEhQaEZHU2dGdzk2YmVFQmQyV2YwUjh5ZV9Db0ViT2V0QU01M05KRVRvemdLblhvemQzaUo1N2xOY19mbEJfbUJkMGVDWVI3WkI1eFpQV2JSWkN6anVIcVJBUU1qVU9iTjRlbGlqM3ZkcQ?oc=5": {
+        "title": "Chastened by the US midterms, data center industry tries to win over wary Americans",
+        "source": "Reuters",
+        "published_date": "2026-12-22T11:51:03+00:00",
+        "discovered_at": "2026-12-22T17:17:17.901907+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMilgFBVV95cUxQU042ZWpGOFBkYzZhbHBhYTFkNGxsQ1JlYmxzR2JhYkZhcXJJSFJWZUNJNGRlVVBTT1ppUFU4cGVQLTRSSVhXcTJWa0VraTlMWVRXT3dJUHdvclVZcDZZbUx4Nk5TZzJyOXpNeENTS2lrNzZKV253dzBxNlJYVXdNS3VhSGhyQmFLVmFxWmdkQ0pxVWNCb0E?oc=5": {
+        "title": "PODCAST: US chip bill angers allies",
+        "source": "Reuters",
+        "published_date": "2026-12-22T13:28:21+00:00",
+        "discovered_at": "2026-12-22T17:17:17.901909+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMimwFBVV95cUxNeTNJNWdNaFpFNFRJcWsxYTZGbjhMZC1qVjZPQm9NU3drcUljcGZibm8yb1ZiemJSOWRvSlN4ckdSNkJQWExPZnBfWFh2R0QyZl9YWWU4YlF2S0JOUEcxLTdpNFJUU2NUcm5HQmUxRGgwbWY2dlk0ZUdmNzlKS3V6UzRnWHNVXy0xTlZPbkRQc2ZsLXhHQ3lEbi1TTQ?oc=5": {
+        "title": "Megadeals to drive global M&A surge into 2027, bankers say",
+        "source": "Reuters",
+        "published_date": "2026-12-22T17:10:47+00:00",
+        "discovered_at": "2026-12-22T17:17:17.901912+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMivgFBVV95cUxPTDg1MUNoN2RfcWJNVFc4bHdoZmhjbk91WWFBUUc4czgwWGZyMXZkdkE0ZERPX1JfUmRDWE1KWC16SlRFd2xFeEtGakRlbkNTUDBBRU1sUVYwemgxYWRTRWZrRzBNTm5EcDU1ZE9jVkMybVhHM2VfbmxEVk5Oc29QeHNYeE1EWG1ibFMxZTR3Y3UzT0xMTEZPcEFkb2I2UVJJMl96NGxrb2hsUUNsTVl3ZWN6WENOSE1ScENRdGtB?oc=5": {
+        "title": "Malaysia's safe-bet status under threat from political strains, US chip curbs",
+        "source": "Reuters",
+        "published_date": "2026-12-22T07:25:16+00:00",
+        "discovered_at": "2026-12-22T17:17:17.901914+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMivwFBVV95cUxObGI2Tzd1SFE5Q2hMRTdPd0hPOUxITS1oLXE3dERCREVuemxDNm5oWjBNdFZWZ0U1MWFKZFZKR2dUUTMwWGdGZHpvOXJzcUVEWmoyVllpeTVXR0RrTUV5d2xVWmhzMTFJNGU4THptaEhmaWZjRzh4Qm9JWk1PQ0dSd3BvckhjZVkxN29kcV81X3JhMUxPR0VhQkc2TlhvRzEwb2JScTNfdW51WkJQaWxtU1BBbFdBdzFaSXdONFV6OA?oc=5": {
+        "title": "Apollo private credit fund redemption requests ease in fourth quarter",
+        "source": "Reuters",
+        "published_date": "2026-12-21T22:37:43+00:00",
+        "discovered_at": "2026-12-22T17:17:17.901917+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOanVuQm5zRTh2QUZRelJnZU8tUmp4b3d2bHRkZkxOd0pQUDc5YTNhWkctU1U4Z2g1YVF1U1Z6T21FN0xqX2xiejBvUVdZMjFwUnIyQTR1QjlLSTRpTzR1RXdFMGFiYm1rZThQUUpLVkljVl9KRjZDOHJMekFyelI2SWF3VTFtSDZyb2FHcWdScDFUZXRCVlRsWm8zNVRqckZlTDByR01HN0dkeG5BY3RZbzUxZl9WMGdXbjczRmxhY0ZCUQ?oc=5": {
+        "title": "Australia's Albanese vows to protect supply chains amid wave of cyberattacks",
+        "source": "Reuters",
+        "published_date": "2026-12-22T03:33:33+00:00",
+        "discovered_at": "2026-12-22T17:17:17.901919+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMimwFBVV95cUxNR2Q2T3JmUGV5Y1RtRnNUeGdhSVh3MGU3R2ZqZng3UVNfcUJJVE55NGRnTWJFX29TZ2NENi0xcUZxTnJUS3VmaG1MUldESi01VXdhMmRESUI3WGl4VEp2LVhSYndFa0hBazV3bDNaRktycUdMU0tjck1wUHA2REllMzI1Wng0dGQ5N1Brakc0ZWlVSEg4dGlTRFYtUQ?oc=5": {
+        "title": "Reckitt cuts annual sales outlook again as China troubles deepen",
+        "source": "Reuters",
+        "published_date": "2026-12-22T10:33:59+00:00",
+        "discovered_at": "2026-12-22T17:17:17.901922+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQN3VfcVltVEphRXNXdU9NM0VOaGJiX0JvbWF0NHpCWU1KRy1iLTJyMHo2SURiNkpRNTkxbnE0ZTEtcFFkb2w5cUEwYVBPMmdMOTlUWjhKaTRoc2d1MWlUS2FoRDh1U0RxRkhDdm1ySGRsQWpCNmkzclMySG9yNFZZSWduOFVFYWgxSmFGbThlczlEeWw4X2p2SGVaVnZYMDVtRzB4dUZOLVktcjdGTTVmYm9hQ0o2VHdmc2M0TnlobHdOTHRScXNOUlhxWVhiU3VTZTRTUEJiUW81a25idGlVYl9fcHV3dGFfRHc?oc=5": {
+        "title": "South Korea says central bank move will not undermine BOK's creditworthiness or independence",
+        "source": "Reuters",
+        "published_date": "2026-12-21T03:52:05+00:00",
+        "discovered_at": "2026-12-22T17:17:17.901924+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQY1Z1RGNEVlF2alRMeVZ1X045RHZ1MHd0M1pUc3MzOE8wbFBwWkpPSU1Db2tZYVF6ejQyYUZPZlVLMTBhZzBCNXkyTWJCR3FjSDZxUDJ6Ml9MSVl6RzRmaHUxdngxcGRCR0hWNU5PUnVmRDdBMVZkVXR5VXY0UUFWN1JpejJNSDZ5bEZCbEo3R1lHWThLelM0Wk94R2l5MDFodEl4UEtiNDQ?oc=5": {
+        "title": "FTSE 100 gains as financial and energy stocks advance; Reckitt falls",
+        "source": "Reuters",
+        "published_date": "2026-12-22T11:03:46+00:00",
+        "discovered_at": "2026-12-22T17:17:17.901926+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiowFBVV95cUxQd2JkU0JDNDJOWk5pcTg5NjZ0N1RYcnAzYkJMb1NQcmFBdGMxZjdfWjY3dzVkMmtOcTdjM3NtemF1eUY4RHM0U3F0QmxGYk4zeG1rZHM1d2NMX0FyY0ZEYlN4cjhkTzNMTkF6QkpVclZiQWJtVlY3R2Q5NzJ4dzFDOVd6czZHZXZacVVzSHpMUDlEdG1iajdwSWJONDBjZXFDU0lv?oc=5": {
+        "title": "FTC sues Roblox, CEO over child safety and privacy",
+        "source": "Reuters",
+        "published_date": "2026-12-22T00:57:39+00:00",
+        "discovered_at": "2026-12-22T17:17:17.901928+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTm94bm1MNTdQRS03OThSTEc0U3BwS0FuWl9xOWdqVzdsbGVJSnp4dnBXT2pzVmdQMmJnZHhDOVZFdFpyWjRxNjd0a0pQNjN0OE95RWJVeXhjZUJBMXBsNWhySFo4ekx3dXl0MGc3a3hjVmZOMlBzODlsNm5LWDRKTmRkUVV1S3ZCenN5RkZRYkdmckxINTNxN1FZeWxMc0xzdHMwelZfQUw0OVZzckRsdG96WXNzM2ZWd19jRngwX2VyZElR?oc=5": {
+        "title": "Vietnam's EVN to raise investment by 6.5% to $5.6 billion in 2027 as power demand surges",
+        "source": "Reuters",
+        "published_date": "2026-12-21T09:01:25+00:00",
+        "discovered_at": "2026-12-22T17:17:17.901930+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbXdoV0F4MER1Y2RROHMxRjRlY2R2VGhDTVlDMFQzMEdXclVDWDdiUEU0a2lHVTlDdFI4LUN6OUZjWTZUcFRjWnhQY3p5VGQ1dmwtVVk2LUJPa0RReW51UXdiQVlYdE5zYXRNY3d5T2lkbTVPWjFzUDBHaUpoVm40aE43aG1NR1NfaWFwWHQ3emw3Wm1JcmpqSEFsOGR2a0lp?oc=5": {
+        "title": "Dollar slips ahead of inflation data",
+        "source": "Reuters",
+        "published_date": "2026-12-22T15:19:07+00:00",
+        "discovered_at": "2026-12-22T17:17:17.901932+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVDRHYTlNLVJGX25CZkZ4V09JLWNCNVg0ZkZ1cUM1b0xhZ2ZlamZpM25KbWpkcjA2T3RQQ0FyVEVvQmFvd3BITmlHQk5CcVd1eFlobjg0ejNaV0JBZjVCdU5UbEFaN2hObE43MmNrbUtWSmxSTmpRbWs0d1hlRk1rcjdhSzFwbENHRk9aNHlJclhZSlJ1WEhGeE5WX29kMGs?oc=5": {
+        "title": "ASML to continue expansion plans despite new US bill on China sales",
+        "source": "Reuters",
+        "published_date": "2026-12-22T09:14:56+00:00",
+        "discovered_at": "2026-12-22T17:17:17.901934+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQMW5URXQtWlNTMFFOMEMxcXJfYnFTTElLenZIMDJ3THNGNnd0R2pTMW5TVV93OV9OTnVCYTY2TjJwWlJKQndaUHVxZnpnUUdZcUtpc2N0Z2ZnYnNSQUd0TkRHZVI0VV9BQk5vWVE3Z2IwcTU0a1hxSkdodkxzNmxsRkpBbUhwM0N4ZHJIYkFtZlJ4SUFUNWF0TFFNeVdkSC10SlBxMkFXRVpuRmo3Wm90WlpmQll0cFFZWkRKWUlmT0MyUnEwaUdZS21VMGlxdmRfZGc?oc=5": {
+        "title": "Malaysia expects El Niño to increase power demand, tighten supply",
+        "source": "Reuters",
+        "published_date": "2026-12-21T04:33:39+00:00",
+        "discovered_at": "2026-12-22T17:17:17.901937+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNTS1ENWRpWm1fUHlfQkZNaHV5UHZZWkxEdnJHY1pieTJOZko4dWRkQVJFVVNZZTlYX0wwSUpVRk1ZSlV4b3lIWHV3TTY1aFMyUkxaQl9vSEVkRkRGZFZqSkl1X3l2WUl1T2tfZUJNb2JhSFRNR21xNXhZZlY5TFo2dHlFaE5aemE1WlhRQkxDclNTXzhPNVExS0JRNk9VWmVwclU1OXc5NTVtbjRTX2hQOGNzN1lyQmlVQy05ckt3VUlhMlE?oc=5": {
+        "title": "COMMENTARY: Critical minerals are still China's trump card with Trump",
+        "source": "Reuters",
+        "published_date": "2026-12-22T07:01:53+00:00",
+        "discovered_at": "2026-12-22T17:17:17.901940+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMixgFBVV95cUxOODQ4RjUxWHBRdmxoZ0VVNTdzdFJfWkducFdXSlpib2xKbjQ5LTNacXdZd1RFT19tZVpvc3JseEM3YlBteVd1aDczcFZCQ3RSazV5M3dvdVE2VExoeGVNZUdvT3U4c3AtZ0dOUGtab0NNZWhzYUdVRnlBLXNOWDQwWDlsYlZ6emhRN0oxM1ItMjJma1BBMzhSaFQ1bEpMeGJhdmgwWG52QnZCd3dxNGt6ek0xM0tDeGJhcFV6V0k5dEJvYjhOTEE?oc=5": {
+        "title": "Chinese movie-goers still hoping to see 'Dune' after Dalai Lama costume clash",
+        "source": "Reuters",
+        "published_date": "2026-12-22T08:26:35+00:00",
+        "discovered_at": "2026-12-22T17:17:17.901942+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObTFaSGktUUFFdzdSTmlySmRXczY1b0RSZjdHTjZPNHcyUzZWRUFIRnVEaW1TQkk5OXNHaGtSdER0SGhualRfVy1PWm0yNElOY29ZYXZ1cElwS2lmbzV4c3ZULU5GazZjeXhlVlM0am1JQTVZSm43c05QOXhla1ZZRk5RNUZoREVuaGFLRWtYR1FjejFWUlZQd2pFeFpHN3dCb1IxazIxVFU?oc=5": {
+        "title": "Argentina receives $1.8 billion from China swap, minister says",
+        "source": "Reuters",
+        "published_date": "2026-12-21T15:13:59+00:00",
+        "discovered_at": "2026-12-22T17:17:17.901944+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiygFBVV95cUxQcEJtdzJQeDlxeEtJOTJnX2RTcVh3SV90blpxNnVrSzI2UVZmNDVHLWZtaWhGYVEyc3J4eWhWVW5uQjZQU09CTFpBZWVqY0Z2UkJLdUluRjlkOFpVdHp1dWpWV2FWOHJQMnI0TXNhR3JJX1pSZWVFelBsQWNsQlN5Y0wzT3ZZaTY4Uk1iWlR4bDdoTGlzOVJzUW53NldmS1F4R2JhR21nRUczYTVwcDFYamRtc1ZjSzFjYVI3ZTVuajRFb0d2c3loT29B?oc=5": {
+        "title": "Egypt's president and Israeli PM discuss Gaza in phone call, Egyptian presidency says",
+        "source": "Reuters",
+        "published_date": "2026-12-21T11:04:43+00:00",
+        "discovered_at": "2026-12-22T17:17:17.901946+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMinwFBVV95cUxPbkF2dnROTzdieEtESTBTX0dGRUZFS0x6ejlpV3drMlZaQUxudUpBZ010T2U0SG10QnZKR01xWjNsMk0ycjh6SGpNNVNTZDEtdzNiY0dYaXdpZmhOZHFjZnBjMmFMbURCLTR3UVplZ0hyZHJrdVZzVWRDdFV2UE9zYXZqSVNfdFJyOVlSa2pOZ3Fma20xdlJCNVk0SEJnaUE?oc=5": {
+        "title": "EU ready to act in response to US Match Act, Commission says",
+        "source": "Reuters",
+        "published_date": "2026-12-22T11:44:09+00:00",
+        "discovered_at": "2026-12-22T17:17:17.901949+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMEQ5elQ2c0paRDNQdmxPTkxUWXlublZKOXB4VDMxTGg0bkV4SDJNZkEtQUxTcU9pWUkwcjJ3WWVnaU00Q0tHSHF5SE5zRHpCYnlpbUJnaURkYTJlWHhvdEE0c3loemd6MnJGOXdZeVdOOVNIclpvT0FxeWVpa3Z3Zld0THVLeEtRM0dSOFhTdU9CZnViZjE5OGFOZFZZbEtYMGhBbzZuQVk1bHc1QUhJSQ?oc=5": {
+        "title": "Sony pulls bid for Japanese lens maker Tamron",
+        "source": "Reuters",
+        "published_date": "2026-12-22T01:45:50+00:00",
+        "discovered_at": "2026-12-22T17:17:17.901951+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMipwFBVV95cUxON3BQeTdVQl8yd0Q2WlM4YUdScGJ4UEVuM2Jrd1hJb3dCMVJWWnlIcjFfVURSRXBMVWV6TUctaXdwNTBwdldIUFYxakFjb0plcnlqTHQxQ2FTSndwdHFFMUw2U1ZaeUYzazJudmNRNmh2YmEzMTg2OE5PVlpsVnJsZml5UllBakNxUmVQRTVWUVM5aEpBdUdQQ1JiS3VUMW9CY2Z4M0w0WQ?oc=5": {
+        "title": "Alexander the Great's ancient 'paradise garden' mosaic is unearthed",
+        "source": "Reuters",
+        "published_date": "2026-12-22T10:29:10+00:00",
+        "discovered_at": "2026-12-22T17:17:17.901953+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZ0tGX2F2QlFDUVNNQ0hlRnJaMHBVeGJJNmEtbHJWa1FsZGdOQ3o2ZlFWQWFaWlQ1UXNsdVFENlFJeDlJaDJ4UGhhR3lLZzBoazhoNXdjbkYtUjNyLWludVF4emFDMmJLQUpiUlN2eDFQSVZVcTc0NTZBbkQyUUkyak9XRFM4OU1DRDIxTC1IbUJxS2tPcmJEaDdCU1VsellyRHNncjdhRQ?oc=5": {
+        "title": "Canadian dollar hits one-week high as risk appetite improves",
+        "source": "Reuters",
+        "published_date": "2026-12-21T18:39:43+00:00",
+        "discovered_at": "2026-12-22T17:17:17.901955+00:00",
+        "status": "PENDING"
+    },
+    "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/": {
+        "title": "AI in science: 5 existential questions, answered",
+        "source": "MIT Tech Review AI",
+        "published_date": "2026-12-22T10:00:00+00:00",
+        "discovered_at": "2026-12-22T17:17:17.901958+00:00",
+        "status": "PENDING"
+    },
+    "https://the-decoder.com/anthropic-filters-out-select-training-data-that-could-turn-claude-against-the-company/": {
+        "title": "Anthropic filters out select training data that could turn Claude against the company",
+        "source": "The Decoder",
+        "published_date": "2026-12-22T14:47:18+00:00",
+        "discovered_at": "2026-12-22T17:17:17.901960+00:00",
+        "status": "PENDING"
+    },
+    "https://the-decoder.com/amazon-opens-its-product-catalog-to-ai-assistant-instinct/": {
+        "title": "Amazon opens its product catalog to AI assistant Instinct",
+        "source": "The Decoder",
+        "published_date": "2026-12-22T14:16:48+00:00",
+        "discovered_at": "2026-12-22T17:17:17.901962+00:00",
+        "status": "PENDING"
+    },
+    "https://the-decoder.com/moonshots-kimi-k3-2-flash-matches-pro-in-benchmarks-but-burns-through-far-more-tokens/": {
+        "title": "Moonshot's Kimi K3.2 Flash matches Pro in benchmarks but burns through far more tokens",
+        "source": "The Decoder",
+        "published_date": "2026-12-22T14:12:59+00:00",
+        "discovered_at": "2026-12-22T17:17:17.901964+00:00",
+        "status": "PENDING"
+    },
+    "https://the-decoder.com/how-to-prompt-claude-opus-5-6-according-to-anthropics-new-guide/": {
+        "title": "How to prompt Claude Opus 5.6 according to Anthropic's new guide",
+        "source": "The Decoder",
+        "published_date": "2026-12-22T11:47:55+00:00",
+        "discovered_at": "2026-12-22T17:17:17.901966+00:00",
+        "status": "PENDING"
+    },
+    "https://the-decoder.com/claude-code-creator-boris-cherny-says-the-software-singularity-has-arrived/": {
+        "title": "Claude Code creator Boris Cherny says the \"software singularity\" has arrived",
+        "source": "The Decoder",
+        "published_date": "2026-12-22T09:40:04+00:00",
+        "discovered_at": "2026-12-22T17:17:17.901968+00:00",
+        "status": "PENDING"
+    },
+    "https://the-decoder.com/around-9100-malicious-skills-trick-ai-agents-into-installing-malware/": {
+        "title": "Around 9,100 malicious skills trick AI agents into installing malware",
+        "source": "The Decoder",
+        "published_date": "2026-12-22T08:32:23+00:00",
+        "discovered_at": "2026-12-22T17:17:17.901970+00:00",
+        "status": "PENDING"
+    },
+    "https://the-decoder.com/your-meta-muse-ai-agent-can-now-talk-directly-to-your-friends-agents-to-sort-out-plans/": {
+        "title": "Your Meta Muse AI agent can now talk directly to your friends' agents to sort out plans",
+        "source": "The Decoder",
+        "published_date": "2026-12-22T08:25:09+00:00",
+        "discovered_at": "2026-12-22T17:17:17.901972+00:00",
+        "status": "PENDING"
+    },
+    "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites": {
+        "title": "Google admits AI search is making ‘far fewer people’ visit websites",
+        "source": "The Verge AI",
+        "published_date": "2026-12-22T13:27:18+00:00",
+        "discovered_at": "2026-12-22T17:17:17.901975+00:00",
+        "status": "PENDING"
+    },
+    "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces": {
+        "title": "Meta Muses can now talk to each other",
+        "source": "The Verge AI",
+        "published_date": "2026-12-22T10:41:22+00:00",
+        "discovered_at": "2026-12-22T17:17:17.901977+00:00",
+        "status": "PENDING"
+    },
+    "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/": {
+        "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+        "source": "TechCrunch AI",
+        "published_date": "2026-12-22T16:41:50+00:00",
+        "discovered_at": "2026-12-22T17:17:17.901980+00:00",
+        "status": "PENDING"
+    },
+    "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/": {
+        "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+        "source": "TechCrunch AI",
+        "published_date": "2026-12-22T15:45:15+00:00",
+        "discovered_at": "2026-12-22T17:17:17.901983+00:00",
+        "status": "PENDING"
+    },
+    "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/": {
+        "title": "Are we in the middle of the next crypto war?",
+        "source": "TechCrunch AI",
+        "published_date": "2026-12-22T15:00:00+00:00",
+        "discovered_at": "2026-12-22T17:17:17.901985+00:00",
+        "status": "PENDING"
+    },
+    "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/": {
+        "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+        "source": "TechCrunch AI",
+        "published_date": "2026-12-22T13:33:18+00:00",
+        "discovered_at": "2026-12-22T17:17:17.901987+00:00",
+        "status": "PENDING"
+    },
+    "https://huggingface.co/papers/2612.34628": {
+        "title": "Self-Managing Agent Teams Achieve Collective Intelligence",
+        "source": "Hugging Face Papers",
+        "published_date": "2026-12-21T00:00:00+00:00",
+        "discovered_at": "2026-12-22T17:17:17.901991+00:00",
+        "status": "PENDING"
+    },
+    "https://huggingface.co/papers/2612.34550": {
+        "title": "Ichnia: From General to Medical Deep Research",
+        "source": "Hugging Face Papers",
+        "published_date": "2026-12-21T00:00:00+00:00",
+        "discovered_at": "2026-12-22T17:17:17.901993+00:00",
+        "status": "PENDING"
+    },
+    "https://huggingface.co/papers/2612.33656": {
+        "title": "Hidden Positives: Why Code Retrieval Benchmarks Underestimate Model Quality",
+        "source": "Hugging Face Papers",
+        "published_date": "2026-12-20T00:00:00+00:00",
+        "discovered_at": "2026-12-22T17:17:17.901995+00:00",
         "status": "PENDING"
     }
 }

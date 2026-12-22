@@ -1,8 +1,59 @@
 {
   "version": 1,
   "site": "https://genai-pro.com",
-  "updated_at": "2026-12-22T01:55:20.163391+00:00",
+  "updated_at": "2026-12-22T17:18:32.872946+00:00",
   "articles": [
+    {
+      "id": "2026-12-22-anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-new-safety-limits",
+      "slug": "2026-12-22-anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-new-safety-limits",
+      "published_at": "2026-12-22T17:18:32.860025+00:00",
+      "title": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 with new safety limits",
+      "dek": "The upgraded models top the Artificial Analysis Index, cut cost per task, and arrive with doubled usage caps and a holiday reset for subscribers.",
+      "lead": "Anthropic unveiled Claude Opus 5.6 and Claude Sonnet 5.6 on Dec. 21, positioning Opus 5.6 at the top of the Artificial Analysis Intelligence Index. The new models keep predecessor pricing while delivering higher scores and a cost‑per‑task under half that of the previous leader, Fable 5.2. Anthropic also announced tighter usage restrictions aimed at curbing research that could accelerate unsafe AI capabilities.",
+      "category": "FOUNDATIONAL MODELS",
+      "tags": [
+        "Anthropic",
+        "Claude Opus",
+        "Claude Sonnet",
+        "LLM pricing",
+        "AI safety"
+      ],
+      "read_minutes": 2,
+      "sections": [
+        {
+          "heading": "",
+          "body": "Opus 5.6 claims the #1 spot on the Artificial Analysis Intelligence Index, registering a maximum score of 65. The model outperforms its predecessor, Opus 5.5, across all effort levels—low‑effort Opus 5.6 scores 59 versus Opus 5.5’s 55 at maximum effort. The index boost translates into a cost‑per‑task that is under half of what Fable 5.2 required, making the upgrade financially attractive for heavy users.\n\nClaude Sonnet 5.6 arrives alongside Opus 5.6 with identical pricing to earlier releases. Anthropic doubled the per‑user usage ceiling and offered a free usage reset for subscribers over the holiday stretch. The company framed the rollout as its final model push before Christmas, emphasizing immediate capability gains without raising subscription fees."
+        },
+        {
+          "heading": "",
+          "body": "The launch is shadowed by Anthropic’s new policy to block research on LLM pre‑training starting with the next Opus iteration. Co‑founder Sam McCandlish warned that unchecked discovery of compute multipliers could accelerate recursive self‑improvement, raising the risk of powerful AI being used for harmful purposes. By restricting pre‑training research, Anthropic aims to keep its most capable models from becoming tools for rapid capability scaling.\n\nEngineers should watch how the usage caps and safety limits affect adoption curves, especially in enterprise settings where cost per task and model access are critical. Competitors may respond with looser research policies or alternative pricing structures, potentially reshaping the market for high‑performance LLMs."
+        }
+      ],
+      "takeaways": [
+        "Claude Opus 5.6 scores 65 on the Intelligence Index, up 3 points from Fable 5.2 and 10 points from Opus 5.5.",
+        "Cost per task for Opus 5.6 is less than 50 % of the cost for Fable 5.2, the former benchmark model.",
+        "Pricing remains unchanged from prior versions, but usage limits double and subscribers get a free reset during the holiday period.",
+        "Anthropic will block LLM pre‑training research on the next Opus model, citing concerns over compute multipliers and recursive self‑improvement."
+      ],
+      "analyst_note": "",
+      "sources": [
+        {
+          "name": "Simon Willison",
+          "title": "Quoting Artificial Analysis",
+          "url": "https://simonwillison.net/2026/Dec/21/artificial-analysis/"
+        },
+        {
+          "name": "Simon Willison",
+          "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+          "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/"
+        }
+      ],
+      "media": {
+        "url": "https://raw.githubusercontent.com/frasheed-dev/GenAI-Pro-Agent/main/data/media/2026-12-22-anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-new-safety-limits.jpg",
+        "type": "image",
+        "alt": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 with new safety limits"
+      }
+    },
     {
       "id": "2026-12-22-aws-adds-claude-opus-5-6-and-sonnet-5-6-to-bedrock-raising-the-bar-for-h",
       "slug": "2026-12-22-aws-adds-claude-opus-5-6-and-sonnet-5-6-to-bedrock-raising-the-bar-for-h",
