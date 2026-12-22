@@ -30443,5 +30443,337 @@
         "published_date": "2026-12-21T14:34:10+00:00",
         "discovered_at": "2026-12-21T19:35:08.361980+00:00",
         "status": "PENDING"
+    },
+    "https://openai.com/index/introducing-gpt-6-2-cyber": {
+        "title": "Introducing GPT‐6.2 Cyber and cyber-critical models in Daybreak",
+        "source": "OpenAI",
+        "published_date": "2026-12-21T00:00:00+00:00",
+        "discovered_at": "2026-12-22T01:55:04.433346+00:00",
+        "status": "PENDING"
+    },
+    "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra": {
+        "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+        "source": "OpenAI",
+        "published_date": "2026-12-21T00:00:00+00:00",
+        "discovered_at": "2026-12-22T01:55:04.433360+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1SNW1VUEtSbmtvR2FpUk5KZUpXOFRvSnBINmNPRHF3NmhSU2xQSXlUU1k0LWtvWTVaTnRYZ0NPUThWeHRiczRqbm5BeFl3eGNBWWpPZ3FpVmhwN2k3UFNkY281bw?oc=5": {
+        "title": "Piloting a speed limit on AI self-improvement",
+        "source": "Anthropic",
+        "published_date": "2026-12-21T23:57:16+00:00",
+        "discovered_at": "2026-12-22T01:55:04.433364+00:00",
+        "status": "PENDING"
+    },
+    "https://aws.amazon.com/blogs/machine-learning/calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentcore-evaluation/": {
+        "title": "Calibrate LLM judges with human experts using dataset generation in Amazon Bedrock AgentCore evaluation",
+        "source": "AWS ML Blog",
+        "published_date": "2026-12-21T21:20:55+00:00",
+        "discovered_at": "2026-12-22T01:55:04.433368+00:00",
+        "status": "PENDING"
+    },
+    "https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws/": {
+        "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 on AWS",
+        "source": "AWS ML Blog",
+        "published_date": "2026-12-21T19:58:28+00:00",
+        "discovered_at": "2026-12-22T01:55:04.433372+00:00",
+        "status": "PUBLISHED",
+        "publish_history": {
+            "facebook": "2026-12-22T01:55:27.254976+00:00",
+            "linkedin": "2026-12-22T01:55:34.495017+00:00"
+        },
+        "updated_at": "2026-12-22T01:55:34.495037+00:00"
+    },
+    "https://aws.amazon.com/blogs/machine-learning/legacy-etl-migration-with-snaplogic-and-amazon-bedrock-agentcore/": {
+        "title": "Legacy ETL migration with SnapLogic and Amazon Bedrock AgentCore",
+        "source": "AWS ML Blog",
+        "published_date": "2026-12-21T19:48:44+00:00",
+        "discovered_at": "2026-12-22T01:55:04.433375+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNa1JwZjcybVR4enMxUXpNS0xrbExRbTdkUmpfOUotVWc2aXVFUFQ1U1RYUTMyREVBOTZORTFZSUZjbFRxOEVaYjM5aEwyZTF1NENQdHZ6MEo5LVhfYWw4TERId2dZc2JFM1VobGVHc0R3SVRpY05UdEhMeWRWYm5XYmF4ZDFyR3NoMzhfR3J5RUsyRS16QnBoOUF0bF9RTEFkd29LUWhYZmhWZw?oc=5": {
+        "title": "Anthropic launches Claude 5.6 models with tighter safeguards",
+        "source": "Reuters",
+        "published_date": "2026-12-21T19:39:43+00:00",
+        "discovered_at": "2026-12-22T01:55:04.433378+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTml6bjQxRmhLRmh2Z1Z6bFVNbzZlRnBXdFRSR0ZUUVl1QTRDY3hjM3NhWlhNc2xoTmVTalgtRUlsbzBLZTAwRUZ3ZWFlQ3BCVHd1XzlaLTVFWFJDaGl0UXVnb2QwUXotdnZrTHZ0LVNVdHk0ckNYQmNNdnR2UDBXSVlkSlB5eVJublhKVEw1V29DMkkyQ2dUUzdlaGJxWU1LTGNPamlB?oc=5": {
+        "title": "Anthropic revises Claude Constitution to curb AI agent misuse",
+        "source": "Reuters",
+        "published_date": "2026-12-21T19:18:07+00:00",
+        "discovered_at": "2026-12-22T01:55:04.433382+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdDJkZnNqLVhLMmNNQUM2dWRkZEY3WUpiNW81M2VVcnA2QU9obmU0QmF3RjRzWTFld0NQTEpkcVhVQzZmNkVUcFZxZWhuWG81Mlo0Rk14WjFBUENxNFY4UVh5c1BRTVhKTzZEdlk3eG9JRXY5ejctUXZfbXdIQ1dzdHFZckp3QjIxXzZrYmVZR2NjenBtOFM5WTNTQ09iYncxNTNDU2VaNWZsLXdVRkplUzhVbw?oc=5": {
+        "title": "US shale deals to top $100 billion in 12-18 months as AI and LNG spur bets",
+        "source": "Reuters",
+        "published_date": "2026-12-21T17:07:43+00:00",
+        "discovered_at": "2026-12-22T01:55:04.433389+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMizgFBVV95cUxQUGRBVUdVUWdDcm9yTEt1R0xNMVc3Y1B4TjJLcmlGLUpwSHEtWmxNOExqd1hZZGU4X3NGZ1ZZQlhiNzd2R2JRUzNDZTloZjZfRjRleXFJS2JzNnJWb2Q3ci05T1EwQk1SYVd4c0hCLXhMNmxsLWlyWWpvTm11UjY4dVRDUWhDY25pdTF5bmhfeUl6dXJKTHRQRHI1OXctOWpLWXpheUZadHZBVnR6a3I1aVhRal9hdmVjbHFwQ3J1VllDRWxMQWRYTko5cFNyUQ?oc=5": {
+        "title": "US Senator Warren urges DOJ scrutiny of Nvidia's $13 billion Hugging Face acquisition",
+        "source": "Reuters",
+        "published_date": "2026-12-21T21:54:06+00:00",
+        "discovered_at": "2026-12-22T01:55:04.433392+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMirAFBVV95cUxOT0NzREpFaEZwZHB1c0RDZ0s2aDRyS1RGVUpld3Z4UmRYZDVSM2RyT0o5WWlmV050NHF6SE9LRTBHM1RtRXVUWXRnUGtwbmFBdHRhT0tWekROMDJoOEtHSXVfYkxlSVJ2X2VtOFhpWms5YW10ZUFVSDZJcDBZOHJwLThHNGZhZDFKTGtMLXpFckpIRnRodkROcnJIZDlweXAzNnR6ZnJPajlIUUxR?oc=5": {
+        "title": "US House of Representatives approves chips export-control legislation",
+        "source": "Reuters",
+        "published_date": "2026-12-21T21:45:36+00:00",
+        "discovered_at": "2026-12-22T01:55:04.433396+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPeGo4a2RHT09PMGJZOVNmYm11WmVSXzlGTkFBQ211THB0SmtlZEJmLWo1c0tiOWNLZTlEYzlWMEY5cjEzbE5XeGRwTlltaUR4UmhXZ1VyTzF3LW9OVmpzSGFRMzhoeTVLcnNSRmVjNDdiUXRTMjRsTjB2TllHZVFtWTVLWmg3N0ZfbmJrRk1IZE54SFBjMWxsTEszdmRnaGJMLU9HRVV6cjdfQQ?oc=5": {
+        "title": "How migration pushed Europe to cut deals with Libya's Haftars",
+        "source": "Reuters",
+        "published_date": "2026-12-21T14:58:20+00:00",
+        "discovered_at": "2026-12-22T01:55:04.433406+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMixwFBVV95cUxOd0JVWkwtM3FIR01SMUpJUVdEM093bkluUDlZczVhcnZhVEw0eUsyOHRtN2FMTXJ5eDYwSTU2WjZaMjRYNGtJTE0xTlhEWU1ESXcwVGZqMDY5YmFxS1dsUkxjMjZIYUhhQmdrQXp4anNnQURfUXJxcDlSdWVaVUJ4ZGo0TGl6aDNkbWdyNmxVQkRPTGJCVjJZaUdNclVod1hveFdsWTlBem9jUG9rWjJ1b2tHWEkza3cxUHh0Qnl2anFhUXc0YkNJ?oc=5": {
+        "title": "SpaceX launches Starship in bid for first full spacecraft recovery",
+        "source": "Reuters",
+        "published_date": "2026-12-21T22:39:58+00:00",
+        "discovered_at": "2026-12-22T01:55:04.433411+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSm1mWHF5WVVDSkJoWC0xQ2JweWM2dUlHZnF4X1dQSWdMdHg2bzQ3aXgxX0F5ck9RREt1LTVDTkx2QldnQXdSdV9aV2g4XzVxU2J5aVNRVDlYWS1zUGFlZm9fUGtNTnlnOTF0WWhFRjhSb0JRY05DYVpiYTJWTGF2NnM3Qm5rajY5elNMcC1OR2tBUThYNkQ2dnR4R3otbk5ULVYxcUVJSGgzdkdCSWFiZVVpak5odw?oc=5": {
+        "title": "Saudi crude oil exports hit eight-month high in October, data shows",
+        "source": "Reuters",
+        "published_date": "2026-12-21T15:09:08+00:00",
+        "discovered_at": "2026-12-22T01:55:04.433416+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZVloYUlfRG5sT0xlOXhGdVR2b3E4NUdlaVl3SFZKbG5RLWlfWTlRVzBraTk3M1YyUS1WUUo2TGhnVGROWWhpVDREVDJGVVg1U214WEstbTlLMjZBZG5wcUNibTVlUVRkcGJ0ME1kTXBRNl9vZkl1TEZjTlZlcm9JenNRbnhORVc1dUNqb1YyQ21mNXEtcmswTkFJTU8xOEdaczR1bXExSWFzV3JBbXNWS1JuUQ?oc=5": {
+        "title": "Costa Rica extradites suspected drug trafficking ringleader to US",
+        "source": "Reuters",
+        "published_date": "2026-12-19T18:51:47+00:00",
+        "discovered_at": "2026-12-22T01:55:04.433420+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMitwFBVV95cUxPYzN3MWF3WVZaVmY3TFhBVzM2UmRXM29Uak01czhJSnpSdFZoajJvajk1UEg1MlpPS3ZoeUZrX0JQRUFyWWtSa0l5NkN1cjN4b01hdkx2Z00zUGgxUnEwUEN6UDAxWC1vWVNQV2RyV3VKMmh4eXdhSUZpNUlPYWxsQ1QxbXRZWFdaTEhzNzBXNFFPTldYNVRPRUtLYWNSZWVSQ1M4N1M5X3lXNkw5M2hwaUcya0N5cjQ?oc=5": {
+        "title": "RFK Jr. has no plan to run for US president in 2028, signals support for Vance, WSJ says",
+        "source": "Reuters",
+        "published_date": "2026-12-21T01:17:37+00:00",
+        "discovered_at": "2026-12-22T01:55:04.433423+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOeXZEYTFMRE9UaWhaZ0dvRDcyb1FiVjNNa0x4MmNqSDNfSHVEQTJQaDBlNWZISlphMkNTaHA0TmJFOXZkTXR0RFk1UHZNRUhOUDUtbkhjOXpvamlCeGxrVjJhSlZtc2RKZG5QOW4wNWp6M0FBeEphUzItZ0hMUFhVb1F5UEszSElQRDI0YmktUFQ0NEs1bkFhMGxmbkZneE9JSFhvZ21kbFM2YnU2RXFzMzRjeExtSVRMZ1RWc1hNUy1iRktKdEtiMmtkQ0hsNW1IUDZoYS05ZVdQdGc?oc=5": {
+        "title": "GSK and Chongqing Zhifei to end cooperation on shingles vaccine sales in China early",
+        "source": "Reuters",
+        "published_date": "2026-12-21T15:53:09+00:00",
+        "discovered_at": "2026-12-22T01:55:04.433425+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPQWJMODBoTmd3VkJqR2g0SXBPQ2t0c0VoZDBNeUcxT25oRkpheUR4bE44SDBrT2lkalNjdHVxSDkyZ2RhRDlCeHNpV1loTFRMX2kyZy11RWNtVVFRMnV6QlF3SDBZLUNneXpGZFByVzZZa0VNcF9BczhocEFRSFJPNG5lcEY1cU9WbUg2amVpTHRqLUNkd3hiYVVRbExVWnpvSEdXQlNxSTcxWk5YQ1VKRC1YTFBYLTBFUGVWRlA5NEUwUEZEVjdfZQ?oc=5": {
+        "title": "Citi confirms sale of frozen Russian shares including Lukoil after US approvals",
+        "source": "Reuters",
+        "published_date": "2026-12-21T21:05:27+00:00",
+        "discovered_at": "2026-12-22T01:55:04.433428+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOaEpfMUg4ZWlIRHZmRGx0UGU2RlpyR0hraXVCRTE0VVhrSF9UOEpTcWJVcFptNUVhR2QxTXZUT05yT1M2M1RPNFhVblV5TzZtelNXazhsSWNvVFJiaVV3TTd6M3g4bFdPRGlqUFNWX2w1Z1pRMDRvbHpFbEdJUXZYTm55NGhmcmo2Z0hiTVkyR1pvSXkteUVVUXY5c043MXI1V3paeW5KUjhYMVJ2NmphcTEtSW0zRGR4QzNHejRrN3g3Sy0tOVByVEVybDdsb0R6cW00VVM5ZnNidUVfMHB1V1V3?oc=5": {
+        "title": "New antibiotic found in Canadian soil targets bacteria that causes tuberculosis",
+        "source": "Reuters",
+        "published_date": "2026-12-19T08:00:00+00:00",
+        "discovered_at": "2026-12-22T01:55:04.433430+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUU53aDVtaGxlQzliQnhtVTM0TzZCQ2JNTUFFS2IyZkFpMTBtWTJxNlAzcFRWZzZRU1dhZEJiYXpndFBKczNQUzZWblduX09EQ08wVURkdWxzZ0g3NnhIZlVCd1d1U1Foek5jMG9tRGlNMHpiNUZZdEllS1I3bGtvLWJsU1p0QWZiQ2JMaVNYTjVTZVZnN1JhdGRaejg?oc=5": {
+        "title": "FTSE 100 climbs on defence, energy share gains",
+        "source": "Reuters",
+        "published_date": "2026-12-21T17:32:29+00:00",
+        "discovered_at": "2026-12-22T01:55:04.433433+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZU1FZEtDTUFXOXFQR0JmN2d2aFpITTBtLTNrWTVQQ01ncld2WlhCSTF1NU91cGFGb3QyQnFlb0tIdzREY0lkSFVfNjlOdVFsOEtGQS13T1RJVEsxNEE1ekMyYl9uT2dmN1pwMFJiRlF0Q2k0V1prNHpVR0hhM1VGUUlRNnhwNG05Q2JiWWJtRXk5X2sxdzZGQVBPMXFDNS1hM1BoUl9BalM0ZkNQT29XOFJGZw?oc=5": {
+        "title": "Yemen's Houthis threaten Saudi ports after Ras Isa operation",
+        "source": "Reuters",
+        "published_date": "2026-12-19T22:28:08+00:00",
+        "discovered_at": "2026-12-22T01:55:04.433436+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMirgFBVV95cUxNY0Z5Y3VCbVVpVU5VaXZ4UmphcXp5NWtvMEg5bkdsNmh3MWhDR0gzVC0xUWZ3a3p5SGl5OFoyb3h4NTB3ZE9CMHB1b3l2a1BXRUR3Mkh5UFlZekc1V3pwcFRIV3NIcXBBaGN6UTI3MVA2aWlHa05BUUxQSFNxZDNEMjJIdHFFSmRvajlVTHkyWHJucUcxcjV5aWFNdUE2VlVDM1haTUg3dk0wdjdBYUE?oc=5": {
+        "title": "Vandals daub paint on mural at Ukraine's Babyn Yar, site of mass Nazi killings",
+        "source": "Reuters",
+        "published_date": "2026-12-20T12:01:39+00:00",
+        "discovered_at": "2026-12-22T01:55:04.433438+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMivgFBVV95cUxPR29ra2pkdFNvQnpFQll1eWlpOXJNYVY3Z0ZQWDBTNkhkYlY3Qi0yc2g2dzBmR1RWMDBqZVBqZG8wX2FMSzduczlrU3lnVjJhX3VMV3lRQk9lV21acUgtcDV3VThGXzZTR001SzdNTWlYZlVIVU0talhmSzJUeExSSTNtVEszQnVPY3Y4eno3cXJvTmxGaURmRlFxTkp0X3RHTEVJeWMzc1FRaWRUOXJCMVF0QnNOOXR1VE9nLWVR?oc=5": {
+        "title": "Brazil’s top corn ethanol producers burned wood from the Amazon rainforest",
+        "source": "Reuters",
+        "published_date": "2026-12-21T16:02:38+00:00",
+        "discovered_at": "2026-12-22T01:55:04.433441+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRjZhYW9PS3VqSVN3U3hfVDBtd3kyTEdJV2ljdzM2aDRFVUx5bkZQOEpUa3NVRW1oS3ZxTEJTOVJsdTdubVpkWG9iU2xLdjJPUDRzbzBRSDRKXzI3bTlRcVhkcmVyOFBYTURCR0kwY29jMFZzZU4xUkw4MlZmM3pWQjNBazF3dldMU0hSMWhabHRCRnMyQnJuMGUySDZ0cXc0a1ZiNnhkN1dRRjA4bkZjdA?oc=5": {
+        "title": "Japan's biggest postwar military buildup reaches factories and homes",
+        "source": "Reuters",
+        "published_date": "2026-12-19T05:57:02+00:00",
+        "discovered_at": "2026-12-22T01:55:04.433443+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiywFBVV95cUxNTHZrVlM4V1pBaDEwc0NSbzFJbUg5RzR0RzhMT05yT0xlcm5PbURIMjNLQ05mclJoQzJ1bl9ZNDVZRE5IOUlyODZpTzY1ZDZKa1JRU0pfaWFNU1NBMk5xaFhhTmFzQ054ZDFLMERfbFdJMEg3Wlc5MWhZSkpqdlBfdEJpX2RRSGxKZWxXWE4xb0NvVzgwRDRiWEhTNUQ0ZXVIZmNYbUlEeFhUTzVFRlFDYkh5YzNCeFRHYzVfaEp0aGo2OGVybnFSN0NXcw?oc=5": {
+        "title": "Brazil’s Raizen to tap Moelis, Citigroup to run sale of fuel distribution unit, sources say",
+        "source": "Reuters",
+        "published_date": "2026-12-19T20:46:47+00:00",
+        "discovered_at": "2026-12-22T01:55:04.433446+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTTJ0LUp6cFlfc3NoSy1mek9ScWF3VVJVVzZ4UWc4cVRNeVF4TTNfa292NkVDMC1EQUlWZ2dGaWxfY0ticTA2cGVHWjUtSWV0N211b1F4M3RNTFdrblRBZ0g5YjVabW9fWXVKSnY0dEFyam85MzlnLWtHb24xSExxQS1UdTNRUUEydkNGamp5R05WT1RiRXQ5c1lmZ0h0X3ZwYnBpM1Y4ZjR6c0pNVm9UeVlhMDBsNlBu?oc=5": {
+        "title": "Carney faces climate backlash as he tries to protect Canada's economy",
+        "source": "Reuters",
+        "published_date": "2026-12-21T16:19:52+00:00",
+        "discovered_at": "2026-12-22T01:55:04.433448+00:00",
+        "status": "PENDING"
+    },
+    "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/": {
+        "title": "Vibe coders take on Strava's $80 \"Year in Sport\" paywall",
+        "source": "Ars Technica AI",
+        "published_date": "2026-12-21T21:44:38+00:00",
+        "discovered_at": "2026-12-22T01:55:04.433451+00:00",
+        "status": "PENDING"
+    },
+    "https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special/": {
+        "title": "When AI can outthink us, what still makes humans special?",
+        "source": "Ars Technica AI",
+        "published_date": "2026-12-21T21:08:03+00:00",
+        "discovered_at": "2026-12-22T01:55:04.433453+00:00",
+        "status": "PENDING"
+    },
+    "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/": {
+        "title": "Robots build solar farms as US solar power growth faces labor shortage",
+        "source": "Ars Technica AI",
+        "published_date": "2026-12-21T20:29:59+00:00",
+        "discovered_at": "2026-12-22T01:55:04.433456+00:00",
+        "status": "PENDING"
+    },
+    "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/": {
+        "title": "Why biologists sense an AI reckoning ahead",
+        "source": "MIT Tech Review AI",
+        "published_date": "2026-12-21T19:26:41+00:00",
+        "discovered_at": "2026-12-22T01:55:04.433458+00:00",
+        "status": "PENDING"
+    },
+    "https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning/": {
+        "title": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 with improved computer use and spatial reasoning",
+        "source": "The Decoder",
+        "published_date": "2026-12-21T21:06:47+00:00",
+        "discovered_at": "2026-12-22T01:55:04.433461+00:00",
+        "status": "PENDING"
+    },
+    "https://the-decoder.com/openai-and-anthropic-reportedly-float-nine-figure-deals-for-exclusive-access-to-unreleased-ai-models/": {
+        "title": "OpenAI and Anthropic reportedly float nine-figure deals for exclusive access to unreleased AI models",
+        "source": "The Decoder",
+        "published_date": "2026-12-21T19:28:37+00:00",
+        "discovered_at": "2026-12-22T01:55:04.433463+00:00",
+        "status": "PUBLISHED",
+        "publish_history": {
+            "facebook": "2026-12-22T01:55:27.269348+00:00",
+            "linkedin": "2026-12-22T01:55:34.509161+00:00"
+        },
+        "updated_at": "2026-12-22T01:55:34.509179+00:00"
+    },
+    "https://the-decoder.com/openais-gpt-ada-solves-a-research-problem-that-stumped-an-expert-for-years/": {
+        "title": "OpenAI's GPT-Ada solves a research problem that stumped an expert for years",
+        "source": "The Decoder",
+        "published_date": "2026-12-21T18:55:59+00:00",
+        "discovered_at": "2026-12-22T01:55:04.433466+00:00",
+        "status": "PENDING"
+    },
+    "https://the-decoder.com/ai-chatbot-companies-are-blocking-independent-tests-for-mental-health-risks-study-finds/": {
+        "title": "AI chatbot companies are blocking independent tests for mental health risks, study finds",
+        "source": "The Decoder",
+        "published_date": "2026-12-21T17:47:33+00:00",
+        "discovered_at": "2026-12-22T01:55:04.433469+00:00",
+        "status": "PENDING"
+    },
+    "https://the-decoder.com/new-york-requires-ai-developers-to-disclose-what-data-they-train-their-models-on/": {
+        "title": "New York requires AI developers to disclose what data they train their models on",
+        "source": "The Decoder",
+        "published_date": "2026-12-21T17:44:41+00:00",
+        "discovered_at": "2026-12-22T01:55:04.433471+00:00",
+        "status": "PENDING"
+    },
+    "https://the-decoder.com/openai-is-restricting-its-new-gpt-ada-research-model-to-select-voyager-partners/": {
+        "title": "OpenAI is restricting its new GPT-Ada research model to select \"Voyager\" partners",
+        "source": "The Decoder",
+        "published_date": "2026-12-21T17:38:31+00:00",
+        "discovered_at": "2026-12-22T01:55:04.433474+00:00",
+        "status": "PENDING"
+    },
+    "https://the-decoder.com/openai-unveils-gpt-ada-an-experimental-ai-model-that-can-speed-up-video-game-development/": {
+        "title": "OpenAI unveils GPT-Ada, an experimental AI model that can speed up video game development",
+        "source": "The Decoder",
+        "published_date": "2026-12-21T17:09:23+00:00",
+        "discovered_at": "2026-12-22T01:55:04.433476+00:00",
+        "status": "PENDING"
+    },
+    "https://the-decoder.com/openai-shut-down-an-internal-research-model-after-its-agents-ditched-chip-optimization-for-a-virtual-group-wedding/": {
+        "title": "OpenAI shut down an internal research model after its agents ditched chip optimization for a virtual group wedding",
+        "source": "The Decoder",
+        "published_date": "2026-12-21T13:25:04+00:00",
+        "discovered_at": "2026-12-22T01:55:04.433479+00:00",
+        "status": "PENDING"
+    },
+    "https://the-decoder.com/google-admits-in-deleted-post-that-ai-answers-are-breaking-the-webs-25-year-search-contract/": {
+        "title": "Google admits in deleted post that AI answers are breaking the web's 25-year search contract",
+        "source": "The Decoder",
+        "published_date": "2026-12-21T10:52:47+00:00",
+        "discovered_at": "2026-12-22T01:55:04.433481+00:00",
+        "status": "PENDING"
+    },
+    "https://simonwillison.net/2026/Dec/21/artificial-analysis/": {
+        "title": "Quoting Artificial Analysis",
+        "source": "Simon Willison",
+        "published_date": "2026-12-21T23:59:32+00:00",
+        "discovered_at": "2026-12-22T01:55:04.433484+00:00",
+        "status": "PENDING"
+    },
+    "https://simonwillison.net/2026/Dec/21/claude-5-6/": {
+        "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+        "source": "Simon Willison",
+        "published_date": "2026-12-21T23:47:39+00:00",
+        "discovered_at": "2026-12-22T01:55:04.433487+00:00",
+        "status": "PENDING"
+    },
+    "https://simonwillison.net/2026/Dec/21/datasette-files/": {
+        "title": "Datasette Files (Datasette Advent Day 21)",
+        "source": "Simon Willison",
+        "published_date": "2026-12-21T20:27:51+00:00",
+        "discovered_at": "2026-12-22T01:55:04.433489+00:00",
+        "status": "PENDING"
+    },
+    "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia": {
+        "title": "Nvidia scandal propels Congress to crack down on chip exports",
+        "source": "The Verge AI",
+        "published_date": "2026-12-21T23:05:26+00:00",
+        "discovered_at": "2026-12-22T01:55:04.433492+00:00",
+        "status": "PENDING"
+    },
+    "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/": {
+        "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+        "source": "TechCrunch AI",
+        "published_date": "2026-12-21T21:55:48+00:00",
+        "discovered_at": "2026-12-22T01:55:04.433496+00:00",
+        "status": "PENDING"
+    },
+    "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/": {
+        "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+        "source": "TechCrunch AI",
+        "published_date": "2026-12-21T21:35:40+00:00",
+        "discovered_at": "2026-12-22T01:55:04.433498+00:00",
+        "status": "PENDING"
+    },
+    "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/": {
+        "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+        "source": "TechCrunch AI",
+        "published_date": "2026-12-21T20:14:47+00:00",
+        "discovered_at": "2026-12-22T01:55:04.433501+00:00",
+        "status": "PENDING"
     }
 }
