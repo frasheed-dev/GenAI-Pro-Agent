@@ -1,8 +1,59 @@
 {
   "version": 1,
   "site": "https://genai-pro.com",
-  "updated_at": "2026-12-22T17:18:32.872946+00:00",
+  "updated_at": "2026-12-22T23:59:44.393921+00:00",
   "articles": [
+    {
+      "id": "2026-12-22-zuora-refines-agentic-rl-with-bedrock-agentcore-and-sagemaker",
+      "slug": "2026-12-22-zuora-refines-agentic-rl-with-bedrock-agentcore-and-sagemaker",
+      "published_at": "2026-12-22T23:59:44.330578+00:00",
+      "title": "Zuora Refines Agentic RL with Bedrock AgentCore and SageMaker",
+      "dek": "Zuora upgraded its on‑call reliability agent by replaying production traces, using Amazon Bedrock AgentCore for prompt tuning, and fine‑tuning Qwen3.6‑27B with reinforcement learning in SageMaker.",
+      "lead": "Zuora’s Customer Reliability Engineering (CRE) agent now runs on an open‑weight Qwen3.6‑27B model after a three‑step optimization loop that leverages Amazon Bedrock AgentCore and SageMaker AI. The workflow—mock environment, prompt recommendation, and multi‑turn RL fine‑tuning—improved incident recall without any human‑labeled data. The change lets the agent handle 80‑100 daily alerts while preserving the company’s strict P2 incident detection standards.",
+      "category": "AI AGENTS",
+      "tags": [
+        "Zuora",
+        "Amazon Bedrock",
+        "AgentCore",
+        "SageMaker",
+        "RL fine‑tuning"
+      ],
+      "read_minutes": 2,
+      "sections": [
+        {
+          "heading": "",
+          "body": "Zuora’s internal platform, Ananta, routes alerts from its telemetry stack to a CRE agent that queries dashboards, runs SQL against a constantly updating database, and returns one of four fixed verdicts. Each incident session averages six to nine conversational turns and 20‑30 tool calls, and the agent processes 80‑100 alerts per day. To replace the Claude Sonnet 4.5 model with the open‑weight Qwen3.6‑27B, Zuora first captured production traces into a replayable mock environment, enabling safe experimentation without affecting live operations.\n\nNext, the team used Amazon Bedrock AgentCore, a framework that connects agents to any model and supplies observability data. AgentCore generated prompt‑level optimization recommendations by analyzing trace patterns, allowing Zuora to adjust the system prompt directly from observed behavior. Finally, the revised prompt and model were fine‑tuned with multi‑turn reinforcement learning in Amazon SageMaker AI. The RL loop trained the model on the same trace data, teaching it to select the correct tool calls and produce accurate verdicts across the full alert spectrum."
+        },
+        {
+          "heading": "",
+          "body": "The three‑step loop illustrates a practical path for enterprises that lack large labeled datasets but need high‑recall agentic systems. By treating the production agent’s own decisions as reference labels, Zuora sidestepped costly annotation while still achieving measurable gains. The shadow‑age deployment—running the new model alongside the existing one—provided a risk‑free validation layer, a pattern other firms can replicate when migrating to open‑weight models.\n\nLooking ahead, teams should monitor the cost‑performance trade‑off of open‑weight versus proprietary models, especially as RL fine‑tuning scales. AgentCore’s prompt‑recommendation feature may become a de‑facto standard for rapid agent iteration, but its effectiveness hinges on high‑quality trace collection. Companies that invest in robust telemetry pipelines will reap the biggest benefits from this optimization loop."
+        }
+      ],
+      "takeaways": [
+        "Zuora built a replayable mock environment from live telemetry traces to evaluate model changes safely.",
+        "AgentCore’s observability surfaced prompt‑level recommendations that boosted recall without additional training.",
+        "Fine‑tuning Qwen3.6‑27B with multi‑turn reinforcement learning in SageMaker yielded a production‑ready agent handling 6‑9 turns and 20‑30 tool calls per incident.",
+        "The shadow‑age deployment allowed side‑by‑side comparison against the Claude Sonnet 4.5 baseline before full rollout."
+      ],
+      "analyst_note": "",
+      "sources": [
+        {
+          "name": "AWS ML Blog",
+          "title": "Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI",
+          "url": "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai/"
+        },
+        {
+          "name": "OpenAI",
+          "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+          "url": "https://openai.com/index/chatgpt-financial-services-updates"
+        }
+      ],
+      "media": {
+        "url": "https://raw.githubusercontent.com/frasheed-dev/GenAI-Pro-Agent/main/data/media/2026-12-22-zuora-refines-agentic-rl-with-bedrock-agentcore-and-sagemaker.jpg",
+        "type": "image",
+        "alt": "Zuora Refines Agentic RL with Bedrock AgentCore and SageMaker"
+      }
+    },
     {
       "id": "2026-12-22-anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-new-safety-limits",
       "slug": "2026-12-22-anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-new-safety-limits",
