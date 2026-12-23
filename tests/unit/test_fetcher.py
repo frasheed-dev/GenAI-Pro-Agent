@@ -65,3 +65,44 @@ def test_fetch_hf_daily_papers_sorts_by_upvotes_and_filters_old(monkeypatch: pyt
     assert [p["title"] for p in papers] == ["Top Paper", "Low Vote Paper"]
     assert papers[0]["source"] == "Hugging Face Papers"
     assert papers[0]["link"] == "https://huggingface.co/papers/2512.00003"
+
+
+def test_topic_dedup_blocks_cross_outlet_repeats_without_false_positives() -> None:
+    recent_topics = [
+        "AWS adds Claude Opus 5.6 and Sonnet 5.6 to Bedrock, raising the bar for hosting",
+        "OpenAI launches GPT-Live-1.2 with real-time video and voice",
+        "OpenAI's Skydive and Google's Gemini Agent debut as AI-powered desktop assistants",
+    ]
+    candidates = [
+        {
+            "source": "Simon Willison",
+            "title": "Quoting Artificial Analysis",
+            "summary": "Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6, taking #1 on the index.",
+        },
+        {
+            "source": "The Verge AI",
+            "title": "OpenAI rolls out GPT-Live-1.2 with full-duplex video for ChatGPT",
+            "summary": "ChatGPT adds full-duplex video.",
+        },
+        {
+            "source": "The Decoder",
+            "title": "OpenAI launches Skydive for real-time desktop control",
+            "summary": "Desktop assistant.",
+        },
+        {
+            "source": "AWS ML Blog",
+            "title": "Zuora Refines Agentic RL with Bedrock AgentCore and SageMaker",
+            "summary": "Reinforcement learning case study.",
+        },
+        {
+            "source": "Reuters",
+            "title": "OpenAI pauses autonomous agent test amid safety audit",
+            "summary": "Safety review update.",
+        },
+    ]
+
+    kept = fetcher.filter_duplicate_topics(candidates, recent_topics)
+    assert [a["title"] for a in kept] == [
+        "Zuora Refines Agentic RL with Bedrock AgentCore and SageMaker",
+        "OpenAI pauses autonomous agent test amid safety audit",
+    ]

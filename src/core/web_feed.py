@@ -5,7 +5,7 @@ from __future__ import annotations
 import json
 import os
 import re
-from datetime import UTC, datetime
+from datetime import UTC, datetime, timedelta
 from pathlib import Path
 
 import requests
@@ -173,6 +173,47 @@ def load_web_feed(feed_path: str | Path = DEFAULT_FEED_PATH) -> dict:
     except json.JSONDecodeError:
         pass
     return {"version": 1, "site": "https://genai-pro.com", "updated_at": None, "articles": []}
+
+
+def get_recent_published_topics(
+    days: int = 7,
+    feed_path: str | Path = DEFAULT_FEED_PATH,
+    *,
+    limit: int = 20,
+    now: datetime | None = None,
+) -> list[str]:
+    """Return recent web-brief headlines (and their primary source titles) published within `days`."""
+    cutoff = (now or datetime.now(UTC)) - timedelta(days=days)
+    feed = load_web_feed(feed_path)
+    topics: list[str] = []
+    seen: set[str] = set()
+
+    for item in feed.get("articles", []):
+        if not isinstance(item, dict):
+            continue
+        raw_ts = str(item.get("published_at") or "").strip()
+        if raw_ts:
+            try:
+                pub_dt = datetime.fromisoformat(raw_ts.replace("Z", "+00:00"))
+                if pub_dt.tzinfo is None:
+                    pub_dt = pub_dt.replace(tzinfo=UTC)
+                else:
+                    pub_dt = pub_dt.astimezone(UTC)
+                if pub_dt < cutoff:
+                    continue
+            except ValueError:
+                pass
+
+        for text in [
+            str(item.get("title") or "").strip(),
+            *[str(s.get("title") or "").strip() for s in item.get("sources") or [] if isinstance(s, dict)],
+        ]:
+            if text and text not in seen:
+                seen.add(text)
+                topics.append(text)
+        if len(topics) >= limit:
+            break
+    return topics[:limit]
 
 
 def publish_to_web_feed(

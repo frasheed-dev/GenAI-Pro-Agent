@@ -299,18 +299,38 @@ def _select_ai_relevant_fallback(articles: list[dict], limit: int = 2) -> list[d
     return [item[2] for item in scored[:limit]]
 
 @traced("pipeline.curate")
-def curate_articles(articles):
+def curate_articles(articles, recent_headlines: list[str] | None = None):
     """
     Takes a list of fetched articles and asks the LLM to identify the 2 most
-    important Generative AI news items.
+    important Generative AI news items, avoiding topics already published recently.
     """
     if not articles:
         return []
 
+    if recent_headlines is None:
+        try:
+            from core.web_feed import get_recent_published_topics
+
+            recent_headlines = get_recent_published_topics(days=7, limit=10)
+        except Exception:
+            recent_headlines = []
+
+    recent_block = ""
+    if recent_headlines:
+        bullets = "\n".join(f"- {h}" for h in recent_headlines[:10])
+        recent_block = (
+            "RECENTLY PUBLISHED (DO NOT REPEAT): Skip any article covering the same "
+            "product launch, model release, benchmark, or announcement as these recent briefs, "
+            "even if reported by a different outlet:\n"
+            f"{bullets}\n\n"
+        )
+
     prompt = (
         "You are an expert AI news curator. Review the following recent news articles.\n"
         "Select strictly the top 1 or 2 most impactful developments specifically related to "
-        "Generative AI, Large Language Models, or major AI product releases.\n\n"
+        "Generative AI, Large Language Models, or major AI product releases.\n"
+        "Ensure the selected articles cover DISTINCT topics from each other and from the recently published list.\n\n"
+        f"{recent_block}"
         "Return the result ONLY as a SINGLE valid JSON list containing the integer indices of the selected articles.\n"
         "Do not include any other text. For example: [0, 3]\n\n"
     )

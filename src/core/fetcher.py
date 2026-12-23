@@ -9,8 +9,97 @@ import requests
 
 from core.config import RSS_FEEDS, SOURCE_PRIORITY
 from core.security import detect_injection, is_safe_link, sanitize_articles, sanitize_text
-from core.state_manager import add_articles, load_state
+from core.state_manager import add_articles, get_recent_published_titles, load_state
 from core.telemetry import set_attrs, traced
+from core.web_feed import get_recent_published_topics
+
+_TOPIC_STOPWORDS = frozenset({
+    "the", "and", "for", "with", "from", "that", "this", "into", "over", "after",
+    "amid", "more", "new", "now", "its", "are", "has", "have", "will", "can", "how",
+    "why", "what", "says", "said", "launches", "launch", "launched", "rolls", "out",
+    "adds", "added", "unveils", "announces", "announced", "introduces", "introducing",
+    "shows", "makes", "make", "push", "raising", "bar", "real", "time", "quoting",
+    "models", "model", "news", "today", "update", "updates", "report", "finds",
+    "study", "using", "about", "their", "your", "our", "first", "next", "latest",
+    "big", "major", "top", "best", "full", "open", "free", "based", "powered",
+})
+_GENERIC_AI_BRANDS = frozenset({
+    "ai", "genai", "llm", "llms", "openai", "anthropic", "google", "meta", "microsoft",
+    "nvidia", "aws", "amazon", "apple", "agent", "agents", "agentic", "chatgpt",
+    "gemini", "claude", "deepmind", "tech", "enterprise", "research", "code", "coding",
+})
+_TOKEN_RE = re.compile(r"[a-z0-9]+(?:[.-][a-z0-9]+)*")
+
+
+def _extract_topic_tokens(text: str) -> tuple[set[str], set[str], set[str]]:
+    """Return (all_content_tokens, brand_tokens, specific_tokens) for topic dedup."""
+    raw_tokens = _TOKEN_RE.findall((text or "").lower())
+    expanded: set[str] = set()
+    for tok in raw_tokens:
+        if len(tok) <= 1:
+            continue
+        expanded.add(tok)
+        # Also split hyphenated product tokens like "gpt-live-1.2" -> {"gpt", "live", "1.2"}
+        if "-" in tok:
+            for part in tok.split("-"):
+                if len(part) >= 2:
+                    expanded.add(part)
+
+    content = {t for t in expanded if t not in _TOPIC_STOPWORDS}
+    brands = content & _GENERIC_AI_BRANDS
+    specific = content - _GENERIC_AI_BRANDS
+    return content, brands, specific
+
+
+def is_duplicate_topic(candidate: dict, recent_topics: list[str]) -> bool:
+    """Return True if `candidate` covers the same release/event as any recent headline."""
+    if not recent_topics:
+        return False
+    title = str(candidate.get("title") or "").strip()
+    summary = str(candidate.get("summary") or "").strip()
+    cand_text = title
+    if title.lower().startswith("quoting ") or len(title.split()) <= 5:
+        cand_text = f"{title} {summary[:220]}".strip()
+
+    cand_all, cand_brands, cand_specific = _extract_topic_tokens(cand_text)
+    if not cand_all:
+        return False
+
+    for recent in recent_topics:
+        rec_all, rec_brands, rec_specific = _extract_topic_tokens(recent)
+        if not rec_all:
+            continue
+
+        common_all = cand_all & rec_all
+        min_len = min(len(cand_all), len(rec_all))
+        if len(common_all) >= 4 and min_len > 0 and (len(common_all) / min_len) >= 0.50:
+            return True
+
+        common_specific = cand_specific & rec_specific
+        common_brands = cand_brands & rec_brands
+        has_version_token = any(any(ch.isdigit() for ch in tok) for tok in common_specific)
+
+        if len(common_specific) >= 3:
+            return True
+        if len(common_specific) >= 2 and (has_version_token or bool(common_brands)):
+            return True
+    return False
+
+
+def filter_duplicate_topics(articles: list[dict], recent_topics: list[str]) -> list[dict]:
+    """Drop candidate articles whose topic duplicates a recently published brief or an earlier candidate."""
+    if not articles:
+        return []
+    kept: list[dict] = []
+    seen_topics = list(recent_topics)
+    for art in articles:
+        if is_duplicate_topic(art, seen_topics):
+            print(f"[Dedup] Skipping duplicate topic: '{art.get('title', '')}' ({art.get('source', '')})")
+            continue
+        kept.append(art)
+        # Also prevent two different outlets covering the same event in the same run
+        seen_topics.append(str(art.get("title") or ""))
+    return kept
 
 _PARA_RE = re.compile(r"<p\b[^>]*>(.*?)</p>", re.IGNORECASE | re.DOTALL)
 _TAG_RE = re.compile(r"<[^>]+>")
@@ -222,10 +311,20 @@ def fetch_latest_news(hours_ago: int = 72, *, max_per_source: int = 2):
     ]
 
     pending_articles = apply_source_diversity(pending_articles, max_per_source=max_per_source)
+
+    recent_topics = list(dict.fromkeys([
+        *get_recent_published_topics(days=7),
+        *get_recent_published_titles(days=7),
+    ]))
+    before_dedup = len(pending_articles)
+    pending_articles = filter_duplicate_topics(pending_articles, recent_topics)
+    deduped_count = before_dedup - len(pending_articles)
+
     set_attrs(
         feeds=len(RSS_FEEDS),
         quarantined_count=len(quarantined),
         new_articles=new_count,
+        deduped_topics=deduped_count,
         pending_articles=len(pending_articles),
     )
     return pending_articles
