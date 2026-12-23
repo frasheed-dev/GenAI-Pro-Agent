@@ -31487,7 +31487,12 @@
         "source": "The Decoder",
         "published_date": "2026-12-22T19:28:55+00:00",
         "discovered_at": "2026-12-22T23:59:27.459050+00:00",
-        "status": "PENDING"
+        "status": "PUBLISHED",
+        "publish_history": {
+            "facebook": "2026-12-23T04:51:21.193803+00:00",
+            "linkedin": "2026-12-23T04:51:26.156696+00:00"
+        },
+        "updated_at": "2026-12-23T04:51:26.156712+00:00"
     },
     "https://the-decoder.com/vibe-hacking-let-gpt-6-2-cyber-crack-a-routers-firmware-with-almost-no-human-help/": {
         "title": "\"Vibe hacking\" let GPT-6.2 Cyber crack a router's firmware with almost no human help",
@@ -31522,6 +31527,67 @@
         "source": "TechCrunch AI",
         "published_date": "2026-12-22T20:43:51+00:00",
         "discovered_at": "2026-12-22T23:59:27.459065+00:00",
+        "status": "PENDING"
+    },
+    "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/": {
+        "title": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
+        "source": "Simon Willison",
+        "published_date": "2026-12-22T23:58:27+00:00",
+        "discovered_at": "2026-12-23T04:49:57.540652+00:00",
+        "status": "PENDING"
+    },
+    "https://simonwillison.net/2026/Dec/22/datasette-export-database/": {
+        "title": "datasette-export-database 0.3a3",
+        "source": "Simon Willison",
+        "published_date": "2026-12-22T23:57:20+00:00",
+        "discovered_at": "2026-12-23T04:49:57.540661+00:00",
+        "status": "PENDING"
+    },
+    "https://simonwillison.net/2026/Dec/22/llm-anthropic/": {
+        "title": "llm-anthropic 0.32",
+        "source": "Simon Willison",
+        "published_date": "2026-12-22T23:53:09+00:00",
+        "discovered_at": "2026-12-23T04:49:57.540665+00:00",
+        "status": "PENDING"
+    },
+    "https://simonwillison.net/2026/Dec/22/asgi-gzip/": {
+        "title": "asgi-gzip 0.4",
+        "source": "Simon Willison",
+        "published_date": "2026-12-22T23:49:26+00:00",
+        "discovered_at": "2026-12-23T04:49:57.540668+00:00",
+        "status": "PENDING"
+    },
+    "https://simonwillison.net/2026/Dec/21/safehttpx-evaluation/": {
+        "title": "Fetching and streaming user-provided URLs with safehttpx",
+        "source": "Simon Willison",
+        "published_date": "2026-12-21T04:55:00+00:00",
+        "discovered_at": "2026-12-23T04:49:57.540671+00:00",
+        "status": "PENDING"
+    },
+    "https://huggingface.co/papers/2612.35593": {
+        "title": "MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction",
+        "source": "Hugging Face Papers",
+        "published_date": "2026-12-21T00:00:00+00:00",
+        "discovered_at": "2026-12-23T04:49:57.540679+00:00",
+        "status": "PENDING"
+    },
+    "https://huggingface.co/papers/2612.35428": {
+        "title": "Intellect-4",
+        "source": "Hugging Face Papers",
+        "published_date": "2026-12-21T00:00:00+00:00",
+        "discovered_at": "2026-12-23T04:49:57.540681+00:00",
+        "status": "PUBLISHED",
+        "publish_history": {
+            "facebook": "2026-12-23T04:51:21.209243+00:00",
+            "linkedin": "2026-12-23T04:51:26.172048+00:00"
+        },
+        "updated_at": "2026-12-23T04:51:26.172059+00:00"
+    },
+    "https://huggingface.co/papers/2612.35514": {
+        "title": "Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots",
+        "source": "Hugging Face Papers",
+        "published_date": "2026-12-21T00:00:00+00:00",
+        "discovered_at": "2026-12-23T04:49:57.540683+00:00",
         "status": "PENDING"
     }
 }
