@@ -1,8 +1,51 @@
 {
   "version": 1,
   "site": "https://genai-pro.com",
-  "updated_at": "2026-12-23T16:56:27.102134+00:00",
+  "updated_at": "2026-12-23T23:53:23.908178+00:00",
   "articles": [
+    {
+      "id": "2026-12-23-animating-worlds",
+      "slug": "2026-12-23-animating-worlds",
+      "published_at": "2026-12-23T23:53:23.843715+00:00",
+      "title": "Animating worlds",
+      "dek": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+      "lead": "According to OpenAI, a deeper preview of how artists can use AI to create and refine fully editable animations.",
+      "category": "MARKET INTELLIGENCE",
+      "tags": [
+        "GenAI",
+        "AIEngineering",
+        "MarketIntelligence"
+      ],
+      "read_minutes": 1,
+      "sections": [
+        {
+          "heading": "Also in Today's Feed: Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+          "body": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters"
+        }
+      ],
+      "takeaways": [
+        "Animating worlds (OpenAI).",
+        "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters (Hugging Face Blog)."
+      ],
+      "analyst_note": "",
+      "sources": [
+        {
+          "name": "OpenAI",
+          "title": "Animating worlds",
+          "url": "https://openai.com/index/animating-worlds"
+        },
+        {
+          "name": "Hugging Face Blog",
+          "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+          "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2"
+        }
+      ],
+      "media": {
+        "url": "https://raw.githubusercontent.com/frasheed-dev/GenAI-Pro-Agent/main/data/media/2026-12-23-animating-worlds.jpg",
+        "type": "image",
+        "alt": "Animating worlds"
+      }
+    },
     {
       "id": "2026-12-23-google-creative-lab-releases-open-source-gemjam-music-skills-for-ai-agen",
       "slug": "2026-12-23-google-creative-lab-releases-open-source-gemjam-music-skills-for-ai-agen",

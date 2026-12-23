@@ -5536,7 +5536,12 @@
         "source": "Hugging Face Blog",
         "published_date": "2026-12-21T18:12:39+00:00",
         "discovered_at": "2026-12-21T19:35:08.361783+00:00",
-        "status": "PENDING"
+        "status": "PUBLISHED",
+        "publish_history": {
+            "facebook": "2026-12-23T23:53:31.179510+00:00",
+            "linkedin": "2026-12-23T23:53:36.045526+00:00"
+        },
+        "updated_at": "2026-12-23T23:53:36.045534+00:00"
     },
     "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck": {
         "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
@@ -7530,6 +7535,130 @@
         "source": "Hugging Face Papers",
         "published_date": "2026-12-22T00:00:00+00:00",
         "discovered_at": "2026-12-23T16:55:10.664595+00:00",
+        "status": "PENDING"
+    },
+    "https://openai.com/index/animating-worlds": {
+        "title": "Animating worlds",
+        "source": "OpenAI",
+        "published_date": "2026-12-23T00:00:00+00:00",
+        "discovered_at": "2026-12-23T23:53:03.454992+00:00",
+        "status": "PUBLISHED",
+        "publish_history": {
+            "facebook": "2026-12-23T23:53:31.174770+00:00",
+            "linkedin": "2026-12-23T23:53:36.040809+00:00"
+        },
+        "updated_at": "2026-12-23T23:53:36.040823+00:00"
+    },
+    "https://aws.amazon.com/blogs/machine-learning/seattles-inaugural-aws-quick-user-group-smarter-workdays-with-agentic-ai/": {
+        "title": "Seattle’s inaugural AWS Quick User Group: smarter workdays with agentic AI",
+        "source": "AWS ML Blog",
+        "published_date": "2026-12-23T21:52:19+00:00",
+        "discovered_at": "2026-12-23T23:53:03.455008+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMizAFBVV95cUxOa2hCTXVSTTg0bzN2cXJPVnhOX2pxeUExWVVlMW5GNWowYlpiWWI3dklZcWFEVG9GRTZRY0xXTUpGcGk5dUNyaFE4QW1CZ1ZtWDY0Q25wTEtvZGJ6ZWVYTHNGN3JlTGNfd0NSZ3RvNjQ4eXh3eGtRcDY1SzZaZ2VSc1NvXzNVZTRubndMQUxZcFU3N1VKNVFlZXFzRVVjRFBwSUQzOTREVml4cG5RT01xX0RMSEtkNlhtMEZrbkcyT1VFbWtHQU9Hd2Z6QjY?oc=5": {
+        "title": "After Nvidia scandal, Trump must sign, veto or ignore AI chip export restrictions",
+        "source": "Reuters",
+        "published_date": "2026-12-23T17:51:13+00:00",
+        "discovered_at": "2026-12-23T23:53:03.455018+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMivAFBVV95cUxPTUg4YVMzSW9zcVF0R3lnRlFVNEFWVzJULV8xS1UtQS1yTjRnSy16c2c1U2N1QUlNUmFaQk5FTExobUpVbk9DbjJhWWZjT1k4MWZpQnN0VEhPUTNSTkV6ZHJia0g0WHBZTm1xUnpLUUU4MXVWQ1NwbS1CMlFrN3RId2o3X0lCTnJocGZhTmQtd00tNDFrNlJaRmk2UjQ4cFdQdkZQV1pIRVNFeGdKLXBpUmlfS2JCSWYtbHhqVw?oc=5": {
+        "title": "Retail traders flock to Xerox, Kodak as cyberattacks revive analog bets",
+        "source": "Reuters",
+        "published_date": "2026-12-23T15:32:43+00:00",
+        "discovered_at": "2026-12-23T23:53:03.455032+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVDRRWHVwVV9YWWJHc1FpQ0JiMWx2M1hSS2xIbkc5dVdqaDYzeGc4XzRMUVozMTBpZWdGc0E3TWVCdEtzSkpNZ3VDNTJBandZZzNPOC0zanc5MVNkc3VGZFI0aTdELU9TVTNreE5vVUY0MUZzWnNIMjI1SHRFcEwtdEc1a0FZYjVnb05RMnhaS3g3R2c5?oc=5": {
+        "title": "Sticky US inflation keeps Fed on track for 2027 rate hikes",
+        "source": "Reuters",
+        "published_date": "2026-12-23T22:00:38+00:00",
+        "discovered_at": "2026-12-23T23:53:03.455057+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPc1Z0YVNNTGZkbXhHR3ZiYm1jNjdsSEJyNHB3eV93VjFyMlpvSlVuZnhZcXZpTnhMYTBlN0gzVmoteDRYUTQyY195X3ZFSURGWUtlOERkWWNTRXQwb3dJWHdRSDVPZGQ0LU1qLVpzeVVFZHJ2NjFUNHcxQkk5V0M2QjZfWV9NSWFHRzhHTHNvaEYybXpEUWl6ZVI2R3FJV1Bkdl81QXI2MTU?oc=5": {
+        "title": "Indian shares inch higher as oil retreat spurs reversal of intraday losses",
+        "source": "Reuters",
+        "published_date": "2026-12-23T10:29:36+00:00",
+        "discovered_at": "2026-12-23T23:53:03.455061+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMisgFBVV95cUxONGF2X1E4RFF0NjZ4TWtmbU9OemduTHVjNm84M3hnYk9NTnMyODI0Y3FoT3g0NVoyNVRoQ09WMHJBUGxHMDR1LUdNWWlVU2x6OFgwQUNvdERKMnJ0MlJ0SlJ3MC13WFEybDVySkJBWGc1U2lRVmFWTlpodEZWSmlvbU5OMldmMGNRTGM1YlNxRkRIdjJiMEExV1hlMU1QaVBoQlNPdzlQZU9NWUI5aE5mcjNn?oc=5": {
+        "title": "Argentine court convicts members of Maradona's medical team in homicide trial",
+        "source": "Reuters",
+        "published_date": "2026-12-22T23:21:34+00:00",
+        "discovered_at": "2026-12-23T23:53:03.455064+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMikwFBVV95cUxPOHZ4Nmp6YmlIN29faEJFVHN4S2FMMzhiN0Y3YUQyeDUxdU5mNmFndjkzYmFTY1dsUEt6S052WW1LazloY3lsNlp5RzBMZmFQWmRzWG94ZGJiVXN1VkpRMzJrUTdvS1JiYzV6U01JS2dFXzhxTmFFUHBqOWd3RXoySWExZzdybW1kckxzMFpRdGZVdE0?oc=5": {
+        "title": "Gasoline tempers monthly US PCE inflation, but price pressures remain elevated",
+        "source": "Reuters",
+        "published_date": "2026-12-23T18:39:18+00:00",
+        "discovered_at": "2026-12-23T23:53:03.455068+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMitgFBVV95cUxPXzB4al9BTl9WMkxWdmJ3bUZMU2xwVHpIMTZqWXNXSzRZMF8xa19jRU5jM2hjZlkwbFQwWVAzQVBGcWVpbXRuYXVLVVc5MmVEMk5sYkNlYm0tc1pSWGlLbEh1cWdzSG9rNi1sc1dNMTI0NUs3WWNrRm05REl6cEJxNUNYdi1sZ0o1M0ItUjE0X3lJSnB4OFRWTzktUFE0VGVsb2VEYmJoQUg1SVZENERJRnBDUFRIQQ?oc=5": {
+        "title": "Iraqi court jails nine Tunisians for life for belonging to Islamic State",
+        "source": "Reuters",
+        "published_date": "2026-12-22T13:38:30+00:00",
+        "discovered_at": "2026-12-23T23:53:03.455071+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMipwFBVV95cUxNczZlUjlKajdLaWZrQmN2QXh3WjFLcFM5cnZhQ21vN3pMaEZVbmEyRjBOSGtwWDhsRTRJSmVlTlMyVl9MZEJqUjR3cTBobmhDdXQtelAteG5tcmE3Tm8zc3VEZE9yQjhuNHJ2QjJMbFZ3TVN4YUQ2Qm1JNU45aFJ3MVlkRVZveUFzTVIxRlVxUWNrbC11MnQ2SWtaQTFfUEFheXBSdjVaUQ?oc=5": {
+        "title": "SK Hynix says it will invest $10 billion in AI, semiconductors",
+        "source": "Reuters",
+        "published_date": "2026-12-23T23:05:28+00:00",
+        "discovered_at": "2026-12-23T23:53:03.455075+00:00",
+        "status": "PENDING"
+    },
+    "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/": {
+        "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
+        "source": "Ars Technica AI",
+        "published_date": "2026-12-23T18:30:32+00:00",
+        "discovered_at": "2026-12-23T23:53:03.455078+00:00",
+        "status": "PENDING"
+    },
+    "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/": {
+        "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
+        "source": "Ars Technica AI",
+        "published_date": "2026-12-23T17:22:03+00:00",
+        "discovered_at": "2026-12-23T23:53:03.455081+00:00",
+        "status": "PENDING"
+    },
+    "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/": {
+        "title": "See the data behind our investigation of deaths at the border",
+        "source": "MIT Tech Review AI",
+        "published_date": "2026-12-23T17:00:00+00:00",
+        "discovered_at": "2026-12-23T23:53:03.455085+00:00",
+        "status": "PENDING"
+    },
+    "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/": {
+        "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
+        "source": "MIT Tech Review AI",
+        "published_date": "2026-12-23T17:00:00+00:00",
+        "discovered_at": "2026-12-23T23:53:03.455088+00:00",
+        "status": "PENDING"
+    },
+    "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/": {
+        "title": "Anthropic's \"shadow company\" of AI agents shows just how weird the future of work could get",
+        "source": "The Decoder",
+        "published_date": "2026-12-23T20:23:10+00:00",
+        "discovered_at": "2026-12-23T23:53:03.455092+00:00",
+        "status": "PENDING"
+    },
+    "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/": {
+        "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+        "source": "TechCrunch AI",
+        "published_date": "2026-12-23T22:19:38+00:00",
+        "discovered_at": "2026-12-23T23:53:03.455101+00:00",
+        "status": "PENDING"
+    },
+    "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/": {
+        "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+        "source": "TechCrunch AI",
+        "published_date": "2026-12-23T18:51:10+00:00",
+        "discovered_at": "2026-12-23T23:53:03.455104+00:00",
         "status": "PENDING"
     }
 }
