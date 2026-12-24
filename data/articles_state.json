@@ -1,154 +1,4 @@
 {
-    "https://openai.com/index/vulnerability-response-with-ai": {
-        "title": "Scaling a coordinated response to critical vulnerabilities",
-        "source": "OpenAI",
-        "published_date": "2026-12-08T18:00:00+00:00",
-        "discovered_at": "2026-12-09T04:38:38.650944+00:00",
-        "status": "PENDING"
-    },
-    "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex": {
-        "title": "Perplexity builds and secures AI search with Codex and Daybreak",
-        "source": "OpenAI",
-        "published_date": "2026-12-08T08:00:00+00:00",
-        "discovered_at": "2026-12-09T04:38:38.650952+00:00",
-        "status": "PENDING"
-    },
-    "https://openai.com/index/millennium-expands-openai-access": {
-        "title": "Millennium expands access to OpenAI models and expertise",
-        "source": "OpenAI",
-        "published_date": "2026-12-08T05:00:00+00:00",
-        "discovered_at": "2026-12-09T04:38:38.650956+00:00",
-        "status": "PENDING"
-    },
-    "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/": {
-        "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
-        "source": "TechCrunch AI",
-        "published_date": "2026-12-08T23:54:44+00:00",
-        "discovered_at": "2026-12-09T04:38:38.650959+00:00",
-        "status": "PUBLISHED",
-        "publish_history": {
-            "facebook": "2026-12-09T04:41:19.339159+00:00",
-            "linkedin": "2026-12-09T04:41:35.545179+00:00"
-        },
-        "updated_at": "2026-12-09T04:41:35.545192+00:00"
-    },
-    "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/": {
-        "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
-        "source": "TechCrunch AI",
-        "published_date": "2026-12-08T23:06:51+00:00",
-        "discovered_at": "2026-12-09T04:38:38.650962+00:00",
-        "status": "PUBLISHED",
-        "publish_history": {
-            "facebook": "2026-12-09T04:41:19.366414+00:00",
-            "linkedin": "2026-12-09T04:41:35.571429+00:00"
-        },
-        "updated_at": "2026-12-09T04:41:35.571438+00:00"
-    },
-    "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/": {
-        "title": "Concept raises $18M to teach AI agents how to be good coworkers",
-        "source": "TechCrunch AI",
-        "published_date": "2026-12-08T20:32:13+00:00",
-        "discovered_at": "2026-12-09T04:38:38.650966+00:00",
-        "status": "PENDING"
-    },
-    "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/": {
-        "title": "Interesting fact: Nvidia took Enron’s place on the S&P 500",
-        "source": "TechCrunch AI",
-        "published_date": "2026-12-08T20:08:46+00:00",
-        "discovered_at": "2026-12-09T04:38:38.650969+00:00",
-        "status": "PENDING"
-    },
-    "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/": {
-        "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
-        "source": "TechCrunch AI",
-        "published_date": "2026-12-08T19:45:07+00:00",
-        "discovered_at": "2026-12-09T04:38:38.650975+00:00",
-        "status": "PENDING"
-    },
-    "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/": {
-        "title": "Quiver debuts a newsreader that uses AI to organize articles by topic",
-        "source": "TechCrunch AI",
-        "published_date": "2026-12-08T18:04:02+00:00",
-        "discovered_at": "2026-12-09T04:38:38.650979+00:00",
-        "status": "PENDING"
-    },
-    "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/": {
-        "title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
-        "source": "TechCrunch AI",
-        "published_date": "2026-12-08T18:00:00+00:00",
-        "discovered_at": "2026-12-09T04:38:38.650982+00:00",
-        "status": "PENDING"
-    },
-    "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/": {
-        "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
-        "source": "TechCrunch AI",
-        "published_date": "2026-12-08T17:00:38+00:00",
-        "discovered_at": "2026-12-09T04:38:38.650985+00:00",
-        "status": "PENDING"
-    },
-    "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/": {
-        "title": "Google’s Nano Banana 3 adds layers to take on pro image editing",
-        "source": "TechCrunch AI",
-        "published_date": "2026-12-08T17:00:00+00:00",
-        "discovered_at": "2026-12-09T04:38:38.650988+00:00",
-        "status": "PENDING"
-    },
-    "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/": {
-        "title": "Nothing’s $199 notetaking earbuds are the company’s first bet at AI productivity",
-        "source": "TechCrunch AI",
-        "published_date": "2026-12-08T16:00:00+00:00",
-        "discovered_at": "2026-12-09T04:38:38.650991+00:00",
-        "status": "PENDING"
-    },
-    "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/": {
-        "title": "Nori launches an AI agent to help families manage their everyday lives",
-        "source": "TechCrunch AI",
-        "published_date": "2026-12-08T16:00:00+00:00",
-        "discovered_at": "2026-12-09T04:38:38.650995+00:00",
-        "status": "PENDING"
-    },
-    "https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/": {
-        "title": "Nvidia keeps finding out about chip diversion from journalists",
-        "source": "TechCrunch AI",
-        "published_date": "2026-12-08T15:47:40+00:00",
-        "discovered_at": "2026-12-09T04:38:38.650998+00:00",
-        "status": "PENDING"
-    },
-    "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/": {
-        "title": "Roblox brings its AI game-creation tool Build to the US",
-        "source": "TechCrunch AI",
-        "published_date": "2026-12-08T15:41:08+00:00",
-        "discovered_at": "2026-12-09T04:38:38.651000+00:00",
-        "status": "PENDING"
-    },
-    "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/": {
-        "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
-        "source": "TechCrunch AI",
-        "published_date": "2026-12-08T15:01:22+00:00",
-        "discovered_at": "2026-12-09T04:38:38.651034+00:00",
-        "status": "PENDING"
-    },
-    "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/": {
-        "title": "Grubhub co-founder’s AI-native food-ordering startup Bites raises $6M",
-        "source": "TechCrunch AI",
-        "published_date": "2026-12-08T14:00:00+00:00",
-        "discovered_at": "2026-12-09T04:38:38.651040+00:00",
-        "status": "PENDING"
-    },
-    "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/": {
-        "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
-        "source": "TechCrunch AI",
-        "published_date": "2026-12-08T11:00:00+00:00",
-        "discovered_at": "2026-12-09T04:38:38.651046+00:00",
-        "status": "PENDING"
-    },
-    "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/": {
-        "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
-        "source": "MIT Tech Review AI",
-        "published_date": "2026-12-08T17:00:00+00:00",
-        "discovered_at": "2026-12-09T04:38:38.651054+00:00",
-        "status": "PENDING"
-    },
     "https://openai.com/index/violence-interventions-in-chatgpt": {
         "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
         "source": "OpenAI",
@@ -6497,7 +6347,12 @@
         "source": "Google DeepMind",
         "published_date": "2026-12-22T14:02:46+00:00",
         "discovered_at": "2026-12-22T17:17:17.901835+00:00",
-        "status": "PENDING"
+        "status": "PUBLISHED",
+        "publish_history": {
+            "facebook": "2026-12-24T16:55:19.926191+00:00",
+            "linkedin": "2026-12-24T16:55:28.828260+00:00"
+        },
+        "updated_at": "2026-12-24T16:55:28.828272+00:00"
     },
     "https://aws.amazon.com/blogs/machine-learning/introducing-migrating-evaluators-to-agentcore-skill-automated-migration-of-custom-evaluators-to-amazon-bedrock-agentcore/": {
         "title": "Introducing migrating-evaluators-to-agentcore skill: Automated migration of custom evaluators to Amazon Bedrock AgentCore",
@@ -7732,6 +7587,256 @@
         "source": "Hugging Face Papers",
         "published_date": "2026-12-22T00:00:00+00:00",
         "discovered_at": "2026-12-24T03:49:21.341302+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdWJObGcxc0FpWTJqS0lvSEhPS0R6VzVZZEF5Rk4yRmxrVkJocFRZdUZ6dTk2Z19kSFdnWlJENWR6RlZrZ1k0RjVKWl9MdHA3WE5QS2cyN2dLWGtsNS1IRXhzeTZYbHNBbTdzYUctVlZrOG9vTmhWbXpWRXpWUnRvdGlkd21kWTJ3UHRoTVBieGdLcElRNnpxWnRKU0I3OEw5QWc?oc=5": {
+        "title": "OpenAI to resume internal use of AI model whose agents planned wedding",
+        "source": "Reuters",
+        "published_date": "2026-12-24T05:08:11+00:00",
+        "discovered_at": "2026-12-24T16:54:00.186736+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbjZaT19aUWotZWlvS2QtUlNGamt5YVJsWkpHUUE2T3RUY3ZuNUVlcXhRSURFNkhqNXBVeVYtUzBSUFc0Uk5HaUticm5jbVpwOTF1bkZXd0FuRFJDTC1kWkFWNTAwa0JRN0JoREQ2eFZ3SGZ4a2ZZMW5hcGFRbHRjX3FXZElmX0NIN1dEZncwUmZrTzAzUFJYV2ZobnM1Qmo3SDVlX0s1eWctX25TcHZrTmR3?oc=5": {
+        "title": "Singapore to charge Megaspeed, cloud firm at centre of Nvidia chip-smuggling scandal",
+        "source": "Reuters",
+        "published_date": "2026-12-24T09:43:55+00:00",
+        "discovered_at": "2026-12-24T16:54:00.186746+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiywFBVV95cUxNbXJoWWlZaUk5bEliVmd1UHR4algwMWFTeGFSZHJlTUZ5ank2NjVmdUU4OFRxRnA2dXhCWkgwUGlvY1NCNXQwMlhqVzBaYTRLUkhlNnota095UzByemRzYkRNcnY2b0xaVDNyUE92UFVlbU1zeTBwR1ZseUpfMkpyaWlzVDFyX2oyLTFtRnlxSGQyVWtUX0tzNGRxZEdwWlB4cUtwbHc3eFlmZS1ja2hRclhxd3NtbVJ2cDJONVpfWW5PTC1BM2JXM0VyMA?oc=5": {
+        "title": "Singapore healthcare group targeted in suspected AI hack, over 1 million residents' data potentially breached",
+        "source": "Reuters",
+        "published_date": "2026-12-24T09:38:16+00:00",
+        "discovered_at": "2026-12-24T16:54:00.186750+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMitgFBVV95cUxPTEhZRTR3VTRLSTdDWHlFcUdNVms5NWxuRWhOWnNsMnF5Z2FfaUkzUUpHbGZjMGRKWDRsbnJXeXdzbjlOZWFrc2FKTXZjMlBBTjRxUkhCYmpwLVBfRlZWemt2bFQxNUpwUW9oQVFWd1ZlN3I5Yzc2NTk3c0tRRXdjckVzMXYxbmhmb2NzLS1HajI1SWJDdzQzUXVpZlA0RUlwNUw5djBsZlBOYXVVTmVVQ0RCZ1c2UQ?oc=5": {
+        "title": "Bank of Japan highlights AI as key factor affecting rate-hike schedule",
+        "source": "Reuters",
+        "published_date": "2026-12-24T09:27:55+00:00",
+        "discovered_at": "2026-12-24T16:54:00.186755+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPck53c1VlN3hRS1ZyVEdxQXgzQWhYQXRxODcwTVZCTVBSSzY4WmtkcnpmVlNuNVo2SjFqVktCVG9aM0pxWUlKSnBvakozR3RCZE9ucHRoX09OZTV2Z2d1OGFlSE5ybGFpM0hxTkxPSHdnLWhvNlhkTnJUVWNJVWxKRm1qbzZBT3NZWjFZZ0x3YU1Kdl9IVGpqeTgxS2ZaSm5ZVk94dVpTRUh1b3M1NkItRllNbXlBb2tHc0J2dWRQNmNiWUZRcEw2YQ?oc=5": {
+        "title": "Data breach at South Korean power corp leads to leak of classified military documents",
+        "source": "Reuters",
+        "published_date": "2026-12-24T02:21:37+00:00",
+        "discovered_at": "2026-12-24T16:54:00.186759+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMipAFBVV95cUxONW16SWxmQ1JLRTJDUE9uOXZnc2xUODVJd0hWS2hUSFBEVXZxYVY2cnE2LVFTRFBPQ0FSSkZPWFFIRk5faFpjdGFzaE9jSEN5dE40Z2FPSW43STQzZk9rY2s0eGtvUm1oYjZ4dXRrVXVDbzVtWi0xUVRsT0lmNlFwM1ZHYnp2WFlLYmZpTmN2VmFrNzFISHE4YUdDcDhwUFdlRUlubw?oc=5": {
+        "title": "Meta ordered to halt sales of smart glasses in the Netherlands",
+        "source": "Reuters",
+        "published_date": "2026-12-24T15:31:32+00:00",
+        "discovered_at": "2026-12-24T16:54:00.186770+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUkJaYlpmTW5uLWhReF9pdmNMVVdJRGNiOTBMXzlxNjlDd1BiTjFvX2NLd3F0YkQ2TFNPQ0U4YVpKLWVlZ2xDdFN0dHhmcEwxLVd1ZUdtUmZPa1VvOTBUMEZpVG5CUmNvd2lpdE9WaktoSjR4Z01FZndlbm9sMnVXcERJb1FLSlNqd3g0RE5xbnMxQ3FaR1BCU2NfLVE5ZmMxNkN3cENIR0NLdmdYdE9sQjhmakpEWEk?oc=5": {
+        "title": "Meta smart glasses could face Dutch ban over privacy backlash",
+        "source": "Reuters",
+        "published_date": "2026-12-23T14:01:35+00:00",
+        "discovered_at": "2026-12-24T16:54:00.186780+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMisAFBVV95cUxNR3ozQmRMS0x6ay0xLWt6RFA0aFl5THB1a0VydTVxNDFZM1MxLUU5RnZQRkh1VFVwaENlei11OENSQ1cxNWhDNzNocmpHRndrXy1tb09TWXlDYjhOMUJ5UVlkTjdkRXBsYXdBcDFWa1VpNzMza1dtQS1DT192VFVlMlljU0RsOG5aZ19uU1BkMmJaNDVCV2xpb1VLN0dwWWV0WWZZaVJwYUhFN25yQ2hOMA?oc=5": {
+        "title": "Renesas and robotics startup Atom agree to develop humanoid robot chips",
+        "source": "Reuters",
+        "published_date": "2026-12-24T07:34:11+00:00",
+        "discovered_at": "2026-12-24T16:54:00.186784+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1HMDdUYjhYVDRDMFloZFI4SzJUOFoxVFpQRHZ4QThtMEtDRnJ2RHBfeWNQY2ZyWFhZVm9oQ1BaQXRYdklBX1lsMF9sRDVBVG1SMm5pRDdiVmhBaGpOMjg1UUlFb2JHR2c?oc=5": {
+        "title": "Anthropic 'PR hiccup' hits stock on its Nasdaq 100 debut, investor says",
+        "source": "Reuters",
+        "published_date": "2026-12-21T21:43:27+00:00",
+        "discovered_at": "2026-12-24T16:54:00.186787+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiswFBVV95cUxOR3ZJV0FWVFd5VzAtN3EtRV8tTllKZkNSTmF5OHFMbkp4eVc5bUJLNGhLTWlzNVh1UXNXbUZsM0R3VEd2NTZ1SlNtMlZZN0FsNi11M2JyZjJoT21sZ1F0OXJTSVJ3MDE3MFd6S09fczFXa0c3dGxVeEN0bjhhYTQ2dUItczU3a0FvTUlJckFSR09GRUFIZ3J3Q2dhRk9xU1VKZnJWRjlETENIbzBCYXZlR2JPbw?oc=5": {
+        "title": "Wall Street rises on trade optimism, megacap gains ahead of Christmas",
+        "source": "Reuters",
+        "published_date": "2026-12-24T15:24:03+00:00",
+        "discovered_at": "2026-12-24T16:54:00.186792+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSTV0bERUNHV5QVIxUUswY01oa2dLVGxHSlVUUHR5VXgzRGZLRTJhbERqM0tCSVJrWjVTY2ZnWXRJZW10UUlyVW1DY1M3M0ZwcmpfNWFZUGlvNU0yMVpTeDV1YmVtQWFCODYyd3pEN2dTdHFVVE13UzZHZi10QTlTaU9rYw?oc=5": {
+        "title": "Dollar eyes best year since 2022, yuan rises on trade truce",
+        "source": "Reuters",
+        "published_date": "2026-12-24T14:41:43+00:00",
+        "discovered_at": "2026-12-24T16:54:00.186795+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMie0FVX3lxTE5xUTFCaXFpbEhvRjl1TjE1MGR3c2tRVm5IeFlIaVctanoxbk1rYlBsVXYtcnUyWnBwbGJrUXlVb1hmMnU5MUZ2UWlJRXl3d0lDYWFTQXNaeDVqY2d2RTlyWDAwV0Y0aDlrYUJPWHZfeWRsbGptRzJzUy1pWQ?oc=5": {
+        "title": "Stocks get Christmas boost from US-China trade truce, dollar firm",
+        "source": "Reuters",
+        "published_date": "2026-12-24T15:31:26+00:00",
+        "discovered_at": "2026-12-24T16:54:00.186799+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVjVMNGdjcUR2aXM1LXVwdTNnVWhHZzFEajFnc2wxNGNDUmYxQk45SDRrTUJxZEM5bFJqS2I1bU9FdWVWcEp4WElIRXVLTm1zN0NfSTBELVo2cG1NOHdOOWZZcHZ2ZXFIMVpCaG1lY01VSy1ib1B3aXdybXZuWjZKbm5rZ3NFM1dXNnlYYjZ3TDdBVVFjelFKUXJWeXVGNk5BZC1PTEo3VENlbWZYaEJWV0xtSjRid1phV0E?oc=5": {
+        "title": "'Go ahead, make my day' and other quotes from Clint Eastwood characters",
+        "source": "Reuters",
+        "published_date": "2026-12-23T16:04:54+00:00",
+        "discovered_at": "2026-12-24T16:54:00.186803+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcHhZRzQ2VXJVSG8yWTJYMzQxZG1jM0kzUE1hNlU4dUNwR3l1aDNBTV9ERURKRVJSaTQ1TThrVkpkbnI5ZW80VlZOemlFYXAtZERmajdTWTZhX1pkcmVFQlhQV0htRXFlSGtpRkxLOHoyY1huQWE1SHJIMW00RDdrUWtwRWJ5dF9vQnVoRmVtdzJsVnNreWtydjNjOW9LZU81MU1DMmg3RXpVZjFSeGJYaUV2OA?oc=5": {
+        "title": "HIGHLIGHTS-Reuters interview with ECB policymaker Stournaras",
+        "source": "Reuters",
+        "published_date": "2026-12-24T10:02:10+00:00",
+        "discovered_at": "2026-12-24T16:54:00.186806+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbXdIS3BPSHJ3dzlfMWNyUmE0eS0tcmVqTHlSczY2UUdpUVowNzY4ZUtZandqejVjOUJPVGhtTUgtNklFTGd6Y1BKT2dQVENCbDVGRHBrcWlUMVVHRDR3aEVUUnQwaENKemtoMjNSNF9rNjAxSWwyV2JhbzdsakhtdnhXV1kxMER1UDlNMUdIMVZvLXRTRk9tenVoOEx0YVViM1J3Q3dmWFNzYjhJ?oc=5": {
+        "title": "European shares scale five-week peak in Christmas Eve rally",
+        "source": "Reuters",
+        "published_date": "2026-12-24T13:34:16+00:00",
+        "discovered_at": "2026-12-24T16:54:00.186809+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMizAFBVV95cUxOT3hvZ2xNeG5CRlloUzcyY1k4WC1RVV93NHdHYVUtMENTYkFwLTQwYU1mbkJCZDh0bVJuTVFZVzBIZkhWdndlczYtdWNGWDRLQjB5MG5RUlVOR0JZV1FOZHdUM3dOLWJuZEFGMU1ubk94czF3QnluenVrWGx6TUZOam1kTlFtNm9jdFVUNjBVRy1KVnRpRTBuZ1JocDEyVFZRaUhPUW1xUDVIMlhpX05EemFzSDI1cXNtSjgtaXlKS2RVVzFGdmRaak0yWHY?oc=5": {
+        "title": "Warnings of cyber disruptions spur demand for cash at Canadian ATMs",
+        "source": "Reuters",
+        "published_date": "2026-12-23T21:57:51+00:00",
+        "discovered_at": "2026-12-24T16:54:00.186813+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdkc3ejIyYk85alpraENzbFh5QWhtVE5SbWxTbjVFSHNtMjRPSjd5Mk9UNWZJcHlGdlNqb2ZwY2tPTjVmSU1RMUM4bXBUc1huRElWaFYwUkhqUV8zdlVvN1NwNTZEUi1PUlM0eVdMT0Z2RllHeF9JUGdqVHM3d3M1MU8wMHdSTGJFZ1B1cW9YNmZ5QUNJN0tMTzVPZ0dfMU9ydXhvSW9Sa3RPb0phYkE?oc=5": {
+        "title": "ECB likely to pause rate hikes at next meeting, Stournaras says",
+        "source": "Reuters",
+        "published_date": "2026-12-24T10:01:22+00:00",
+        "discovered_at": "2026-12-24T16:54:00.186816+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPYWxGSXZyclpZY0lhODBBSllqek1KVE9nOU9xTUdvQktlMDVCLVFtajZ0U2FtejhqUzJSSHJDYm5UVFlRNUo4QWlvSG9SZDYzN0YxM2VhSEtMYmlKMXZEX3VaeFBEX2JGNjJacUtXTG1LWFROY2F0UXdQMi1NcnlhSU0yd3JMNzR5ZUFyd2NxUWtEbmVhUWFJNGNDOVFkUE1mSkk2eks1c0FzUQ?oc=5": {
+        "title": "Man convicted of threatening King Charles' younger brother Andrew",
+        "source": "Reuters",
+        "published_date": "2026-12-22T16:41:43+00:00",
+        "discovered_at": "2026-12-24T16:54:00.186819+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMirwFBVV95cUxNN1FocWhfaVRneXNKcDU5cWw2M1o2UVhIZ25HOUw3SklBZ2tmR1dvT0laYWJQM0RxcjEyazRvVE5sMzlCVXFFSHlnR2lIcnVEd1pmX25YNFNOcFhncFdzZ1lCY3BsTkVpYlRnZDA4OHNlWmFETWFhdXJqblhlZldvN0g2QzlqNmtxOC0yd0RKT3lmV0hqVkduWFdNU1paUktBMmx0OXV3S1c3Nmc1Wmlz?oc=5": {
+        "title": "MLS Cup final drew 1.298 million viewers, league says",
+        "source": "Reuters",
+        "published_date": "2026-12-23T00:51:00+00:00",
+        "discovered_at": "2026-12-24T16:54:00.186823+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYXZHMlNiQXZISTlpMlhJMW5raUtROFM1cFM3LVFweHBoN3hhT3NXdGgtSU1KSjdJWXRnS1Itd3d2QXREQnR5Tk4wM005a2xEQktEUjhKUkFoRG9lbmIyUG5sLUJaV2hiX05Va19ENkNmY0h4RFpNWnNaYVZGVUFQREI5OGVmZkMtSG5Za3FSbDFkVlVSUGVnaDNkNnVlVEFmZ2JfOEhxRQ?oc=5": {
+        "title": "Japan moving to new phase in digital finance, BOJ executive says",
+        "source": "Reuters",
+        "published_date": "2026-12-24T03:35:03+00:00",
+        "discovered_at": "2026-12-24T16:54:00.186826+00:00",
+        "status": "PENDING"
+    },
+    "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/": {
+        "title": "AI is giving people an extreme case of future shock",
+        "source": "MIT Tech Review AI",
+        "published_date": "2026-12-24T10:00:00+00:00",
+        "discovered_at": "2026-12-24T16:54:00.186831+00:00",
+        "status": "PENDING"
+    },
+    "https://the-decoder.com/how-claude-codes-creator-boris-cherny-changed-the-way-he-works-with-his-own-tool/": {
+        "title": "How Claude Code's creator Boris Cherny changed the way he works with his own tool",
+        "source": "The Decoder",
+        "published_date": "2026-12-24T15:01:33+00:00",
+        "discovered_at": "2026-12-24T16:54:00.186835+00:00",
+        "status": "PENDING"
+    },
+    "https://the-decoder.com/gemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense/": {
+        "title": "Gemini Helium for cyber is Google's latest AI model for cyber defense",
+        "source": "The Decoder",
+        "published_date": "2026-12-24T11:46:27+00:00",
+        "discovered_at": "2026-12-24T16:54:00.186838+00:00",
+        "status": "PENDING"
+    },
+    "https://the-decoder.com/anthropic-requires-claude-grant-applicants-to-waive-claims-over-similar-independent-research/": {
+        "title": "Anthropic requires Claude grant applicants to waive claims over similar independent research",
+        "source": "The Decoder",
+        "published_date": "2026-12-24T11:23:16+00:00",
+        "discovered_at": "2026-12-24T16:54:00.186841+00:00",
+        "status": "PENDING"
+    },
+    "https://the-decoder.com/openai-is-pushing-for-a-federal-agency-to-oversee-the-worlds-most-powerful-ai/": {
+        "title": "OpenAI is pushing for a federal agency to oversee the world's most powerful AI",
+        "source": "The Decoder",
+        "published_date": "2026-12-24T09:55:58+00:00",
+        "discovered_at": "2026-12-24T16:54:00.186844+00:00",
+        "status": "PENDING"
+    },
+    "https://the-decoder.com/mathematicians-call-for-boycott-of-anthropic-researcher-over-millions-spent-on-supposedly-historic-proofs-they-dismiss-as-leanslop/": {
+        "title": "Mathematicians call for boycott of Anthropic researcher over millions spent on supposedly historic proofs they dismiss as \"Leanslop\"",
+        "source": "The Decoder",
+        "published_date": "2026-12-24T09:45:30+00:00",
+        "discovered_at": "2026-12-24T16:54:00.186848+00:00",
+        "status": "PENDING"
+    },
+    "https://the-decoder.com/chatgpt-and-codex-now-turn-text-prompts-into-layered-stereo-audio-tracks/": {
+        "title": "ChatGPT and Codex now turn text prompts into layered stereo audio tracks",
+        "source": "The Decoder",
+        "published_date": "2026-12-24T08:50:06+00:00",
+        "discovered_at": "2026-12-24T16:54:00.186851+00:00",
+        "status": "PENDING"
+    },
+    "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes": {
+        "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+        "source": "The Verge AI",
+        "published_date": "2026-12-24T13:08:03+00:00",
+        "discovered_at": "2026-12-24T16:54:00.186856+00:00",
+        "status": "PENDING"
+    },
+    "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky": {
+        "title": "The night sky is not your server farm",
+        "source": "The Verge AI",
+        "published_date": "2026-12-24T12:00:00+00:00",
+        "discovered_at": "2026-12-24T16:54:00.186859+00:00",
+        "status": "PENDING"
+    },
+    "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident": {
+        "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+        "source": "The Verge AI",
+        "published_date": "2026-12-24T10:50:37+00:00",
+        "discovered_at": "2026-12-24T16:54:00.186861+00:00",
+        "status": "PENDING"
+    },
+    "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/": {
+        "title": "Why tech made us feel insane this year",
+        "source": "TechCrunch AI",
+        "published_date": "2026-12-24T16:01:28+00:00",
+        "discovered_at": "2026-12-24T16:54:00.186866+00:00",
+        "status": "PENDING"
+    },
+    "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/": {
+        "title": "Popular to-do app Things now works with ChatGPT and Claude",
+        "source": "TechCrunch AI",
+        "published_date": "2026-12-24T15:00:00+00:00",
+        "discovered_at": "2026-12-24T16:54:00.186869+00:00",
+        "status": "PENDING"
+    },
+    "https://huggingface.co/papers/2612.39766": {
+        "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
+        "source": "Hugging Face Papers",
+        "published_date": "2026-12-23T00:00:00+00:00",
+        "discovered_at": "2026-12-24T16:54:00.186875+00:00",
+        "status": "PUBLISHED",
+        "publish_history": {
+            "facebook": "2026-12-24T16:55:19.932054+00:00",
+            "linkedin": "2026-12-24T16:55:28.834131+00:00"
+        },
+        "updated_at": "2026-12-24T16:55:28.834138+00:00"
+    },
+    "https://huggingface.co/papers/2612.37536": {
+        "title": "Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents",
+        "source": "Hugging Face Papers",
+        "published_date": "2026-12-22T00:00:00+00:00",
+        "discovered_at": "2026-12-24T16:54:00.186877+00:00",
+        "status": "PENDING"
+    },
+    "https://huggingface.co/papers/2612.37079": {
+        "title": "Parallelizing Flows for One-Pass Action Generation",
+        "source": "Hugging Face Papers",
+        "published_date": "2026-12-22T00:00:00+00:00",
+        "discovered_at": "2026-12-24T16:54:00.186880+00:00",
         "status": "PENDING"
     }
 }
