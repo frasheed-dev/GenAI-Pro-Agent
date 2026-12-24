@@ -7830,13 +7830,142 @@
         "source": "Hugging Face Papers",
         "published_date": "2026-12-22T00:00:00+00:00",
         "discovered_at": "2026-12-24T16:54:00.186877+00:00",
-        "status": "PENDING"
+        "status": "PUBLISHED",
+        "publish_history": {
+            "facebook": "2026-12-24T23:50:29.327693+00:00",
+            "linkedin": "2026-12-24T23:50:36.618380+00:00"
+        },
+        "updated_at": "2026-12-24T23:50:36.618392+00:00"
     },
     "https://huggingface.co/papers/2612.37079": {
         "title": "Parallelizing Flows for One-Pass Action Generation",
         "source": "Hugging Face Papers",
         "published_date": "2026-12-22T00:00:00+00:00",
         "discovered_at": "2026-12-24T16:54:00.186880+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR0U4ZmpvLUlxb3lxY2VYV2F5WmdmZDNDcGMtaURZUFpqVkFLOXgtRTBHaF9JQkh4ZWN0aHQ4eThKZ3VOZjA5NlM0cjhqb0NFNXAxbkVyT1IyWmZNTzZpU3FYMDFaSnM3OTktYU1pOEpoUWhJcWtlTExleGxhaWxSekZ3enlwZVBDcGNoWQ?oc=5": {
+        "title": "Trump to sign bill restricting China's access to AI chips; Beijing warns of countermeasures",
+        "source": "Reuters",
+        "published_date": "2026-12-24T21:50:57+00:00",
+        "discovered_at": "2026-12-24T23:49:05.552462+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRWphYURCLU93bWx4YWhhN1Vib1JmSy1ZSmRBTExEdnFDcFA4U2VjSmJNNVd6bkNncWptbXBvN0lGUHIwWEl5ZF94U0JJYVJmTmdscFB3RTlrOWdrOXVWWDdvM3VmQkdCejFGTTRObHo4WENsMHVydEtmUFo0US1qY21OV0J6OVVad1JicUxBNk5sLWtmQ3dUOHZyRmh2QW1ORVg3X1MyeTZyMWhER05EYmNYTldrWDNYOFZpOUxWaTI?oc=5": {
+        "title": "Wall St Week Ahead Investors eye Fed minutes to close out volatile US stocks year",
+        "source": "Reuters",
+        "published_date": "2026-12-24T10:03:44+00:00",
+        "discovered_at": "2026-12-24T23:49:05.552498+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPelJoUmd5U2FEQkl0dm9UeFY3VmkybDdaWXYyc0xOcWd0bnJDcXB6OUJlWEdJMU1aQzg1Q1luOVVGZTk0ZEFqYkxmVUxDN0Z3bWdOVDVReDBXSHJpXzFnNzJnU1RWdEVLaFJFYTFDd2tBOTdJWG1JSF9IeEVXZU5UVnFqajgtcFhVNUtwbnM5N2xJbm5UOTM1UnZjclJucE5EaVp3Y2ZqX3RoNkR2THctOFM2SnZrV25vcjY1TWktU1dyUQ?oc=5": {
+        "title": "Indian shares post worst week in 2 months on rate, oil woes",
+        "source": "Reuters",
+        "published_date": "2026-12-24T10:32:13+00:00",
+        "discovered_at": "2026-12-24T23:49:05.552517+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeUJ3VE5EQmJaQ0NCa3FkVW1xaG5nelk2M1djbUkxbnZqTzQxdFRRSjZXY2dGNVg3MmxmbEZDU1MxNE5qbU5hLS15V29GeTE1UjNoTWdqdWtLWEpsMEhZZjZBMHZiU3FJcFM5M0phUm45STZ2N3lQWG1IcDdlc0sxcU9NR0RNbURmVFdWTG1LUEhNNm1XcFBqSXhJYjRWREdDZmhoTXY5bnpjdXpw?oc=5": {
+        "title": "Roblox agrees to pay $75 million in Texas child safety lawsuit",
+        "source": "Reuters",
+        "published_date": "2026-12-23T21:18:02+00:00",
+        "discovered_at": "2026-12-24T23:49:05.552522+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiswFBVV95cUxQd0FMajJrcndGNTZTX0dEWVowWTlaNGEtcWxEWEROZGY0amFoaHJ0MGZHOFBZM25OdjNscG1JVVdHMWdaaF81czRkdnZOajRVNXJleWpzTlRVSDFTTXlSREFiT0RDcDdxdVpIV2Z0TGI0Sml2YVVmNW13UjFETFQxWnRIVFlZNHc0X0k2Y3BQOGIxeDRLUXdsb25DRkYtX3ZWdnhzTlppSjJKNVcxV0x1S05Kdw?oc=5": {
+        "title": "Fire destroys several hundred homes in Cape Town settlement",
+        "source": "Reuters",
+        "published_date": "2026-12-24T15:51:44+00:00",
+        "discovered_at": "2026-12-24T23:49:05.552526+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUDZNN3B1a29yY01BLTcyZXJFa2NRaDgtSnc4ZUJDX3g0dF9YOWNsd3VBb0doQ29HamNmbExnZXJjR05hSzF6aC05dTl6Wl9tNUU4X0FmeUdmTkpJN2tIYzBkNE94bjdzeUtkRnJDTF9kQm4zRUowU0VjV0JSV0lWakRsTnlSTDRoVF96NHFHNkg2aWlKdDRjSG1ybzhLLVc3Y3BjNDRB?oc=5": {
+        "title": "UN appoints senior insider as caretaker chief after deadlock",
+        "source": "Reuters",
+        "published_date": "2026-12-24T01:06:06+00:00",
+        "discovered_at": "2026-12-24T23:49:05.552530+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMirgFBVV95cUxObEJ1Y3hKNTJpel8zbjQwMVpOakVHSV9KS0JhY1JjY3REak1xTVdkalUtN1QyYkc5TFRfSFdDT1lsU3diQ3RLUkRrSEttS2dldWtrMFVGa0lHR3lkZVpFWWJReEEwY2VFRXNjU3h1QUtMNzBHR3F5MVVzYTE2SzMxcUQ3RnJodDlQZkJtcExIdDF6SWxlVzdpeXVpWWllSWpGQmY0MTM4NDNNZ2N4aVE?oc=5": {
+        "title": "South Korean court upholds SK Chey's divorce settlement, ending years-long battle",
+        "source": "Reuters",
+        "published_date": "2026-12-24T03:07:54+00:00",
+        "discovered_at": "2026-12-24T23:49:05.552534+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMilAFBVV95cUxOaXpVc3VrZ0czUUh6WVdpV0RMclVXUlI4cUJyWW5wYk44SklkSXM1LXdaN3doZjRRSDVwdnVvamdqWnh2UXktUklHZHV4UnE1eUlyblZGbEY5dnVrREZDQWU5SENWR0EtZ3NkOWMxMG9Tc0g1NTlwQjE5VE1wTnpmTlctcDBwUGJBRTFpN3Y4QjhTQTRr?oc=5": {
+        "title": "Maersk says container ship hit by debris off UAE",
+        "source": "Reuters",
+        "published_date": "2026-12-22T17:33:37+00:00",
+        "discovered_at": "2026-12-24T23:49:05.552537+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiywFBVV95cUxNZVRlVEx1MUZybzJuOFdhRFR0bThKTkZCY0JOd0RoNUNkbnpGclprcWRiOTk1TnVtdzdXY3d0Z0FVU05uNVZqZnJuNHM2b1hGWHBxODZ2cVZKU01ZTW55aU1WNWV2SVJBYnQyNTBPV0kyTmVKZ2IwYl9UVnNjRnpTanFMZFBpWThVQk51R3dFT2JyRi1kaTg3aVJTMHQ2c0JJZDZtb2xhZ0wwRHpsZDdjTVBGVUJCTm8xSmFtUWM3TVpIN2pSdWxkRnIydw?oc=5": {
+        "title": "Global investors grow more bullish on China, fret tech disruptions, Teneo survey shows",
+        "source": "Reuters",
+        "published_date": "2026-12-23T16:02:14+00:00",
+        "discovered_at": "2026-12-24T23:49:05.552540+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMixwFBVV95cUxPN051dDBMTW9QaHk1V1NMYU56cFBjQzN4TzhrLXR5SDBZdlhBVDU4aE1nbll5eHRBWjFuakIwRTZ0TzJQXzJkbEplSW03elo2bmNDN2dtTVFmUHlON1VDbjlDcDRDc2RVcEd1MHd5Ynd4Ukd0cDRNSmhDbmlid1VrRksyNVJMbDZOcDFoOGFWaUQ2eDRqbzcxOG5WVF9WU2NkbEl6NVlDYi1raVdUaUJXWEIzY2VpUWthMXk1NFVnTHlYZzJFOVU4?oc=5": {
+        "title": "Commerzbank CEO and three board members agree to step down as UniCredit takes control",
+        "source": "Reuters",
+        "published_date": "2026-12-22T00:19:57+00:00",
+        "discovered_at": "2026-12-24T23:49:05.552544+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNRWxCWllPZll5Rl9JcTRLSTI0VUo2U1Y1THVuRVFHY1czbE43c2FHUmd4OEg0MjRkTzBPdGZncms4bVRGb3VlNFg0bXVnbkhTUG9BUnp1OGdiYTJ6ZUJ6SnVtM2k5dVNTeVZtYnpQcGw3Vnk4My1JNFpFdTNEa3NFLXNKQ3BEX25aaWpnMzJDT3dOTDFFZXZpVXEyUThBbGJLYTlPODQ5NXRRSzYzUk1LdDN1UDlTaV9YQnI3YllLa2NDUlB2bHhuenVyeFpPN0NaMTFiUg?oc=5": {
+        "title": "Bombardier cuts 2026 jet delivery, revenue forecasts after labor disruptions",
+        "source": "Reuters",
+        "published_date": "2026-12-22T14:57:56+00:00",
+        "discovered_at": "2026-12-24T23:49:05.552548+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdk5mZVljU1dnMFBMSlhGMWhlWXp3Z1NxeHp3TEtwUXlGNF9Tay1IN0daVG5CZWVUS0RXTDJCalZQT2RKNWpBZWJBU2duZXZCN1BqR1VvdlF2TEZNVlFjeVlQc05fbVFFelpTZVdYeG5LbHpXUllrTFEzWGtjZV8zMUxadFV1QlYwWVp4M2t6a2o2RHFtbXdjZzZzSC1BS3kyNE5CNzlIRmtGeElPSzhCYkt4eDJEU1BWOVNWcGZkbUY?oc=5": {
+        "title": "China expels ex-Chongqing mayor, cites corruption, 'political' books",
+        "source": "Reuters",
+        "published_date": "2026-12-23T12:29:20+00:00",
+        "discovered_at": "2026-12-24T23:49:05.552552+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMingFBVV95cUxPUFFzMUkwazRwM0xMa0FpNkduZGNNVnhJbHV2QWFBQVl3N3VwZDRTN25vdVZUbzZGd0lsUVlHRWFxX3VyTmtjVWFscWszMFc5UE9BaE9iRkhHWmt2dnRrZ2dTZXZKNm5QRng1VlRfdFZyWEJKeXZKeTZnbUdBNVluSjdFRWlSbmMxeGNjU1dHRXZVU3ZlRGhnbEsyRFFVUQ?oc=5": {
+        "title": "Dollar may wrong-foot bears again in 2027, investors say",
+        "source": "Reuters",
+        "published_date": "2026-12-23T06:03:00+00:00",
+        "discovered_at": "2026-12-24T23:49:05.552556+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbVFLUzJicTRxMUZVN1ZjR3FHbXVYdkhsd2EwcFMyTDdRNEtHcC1nV2k5MmNYOUlEdHB6MGk5YnNYaTQtTVpnb0ZHdEx4U1R1UlMtYk9aQ3o0YzZhSjQySzBDQ19hNFRVWWRhSy1mZ1c1UkFOcWx5bkJrUmxQbTE1MW9aYnluQUVUQlY0NUdDTGFqSmdtT2FRbGtPYkZwV2hHckZ5UUFCcFppRHFYMGRmNGtEMlpua3lnWjFuckNWcm1mZw?oc=5": {
+        "title": "India's Nasscom urges Trump's offshoring review to include broader benefits of global tech operations",
+        "source": "Reuters",
+        "published_date": "2026-12-24T17:44:36+00:00",
+        "discovered_at": "2026-12-24T23:49:05.552559+00:00",
+        "status": "PENDING"
+    },
+    "https://simonwillison.net/2026/Dec/24/dbshare-town/": {
+        "title": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
+        "source": "Simon Willison",
+        "published_date": "2026-12-24T22:58:15+00:00",
+        "discovered_at": "2026-12-24T23:49:05.552570+00:00",
+        "status": "PENDING"
+    },
+    "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update": {
+        "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+        "source": "The Verge AI",
+        "published_date": "2026-12-24T18:00:00+00:00",
+        "discovered_at": "2026-12-24T23:49:05.552575+00:00",
+        "status": "PUBLISHED",
+        "publish_history": {
+            "facebook": "2026-12-24T23:50:29.321774+00:00",
+            "linkedin": "2026-12-24T23:50:36.612248+00:00"
+        },
+        "updated_at": "2026-12-24T23:50:36.612266+00:00"
+    },
+    "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/": {
+        "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+        "source": "TechCrunch AI",
+        "published_date": "2026-12-24T22:32:42+00:00",
+        "discovered_at": "2026-12-24T23:49:05.552580+00:00",
         "status": "PENDING"
     }
 }

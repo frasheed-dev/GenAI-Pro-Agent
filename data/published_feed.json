@@ -1,8 +1,59 @@
 {
   "version": 1,
   "site": "https://genai-pro.com",
-  "updated_at": "2026-12-24T16:55:13.077149+00:00",
+  "updated_at": "2026-12-24T23:50:24.245301+00:00",
   "articles": [
+    {
+      "id": "2026-12-24-rabbit-r1-gets-os3-overhaul-as-memorax-launches-efficient-memory-writers",
+      "slug": "2026-12-24-rabbit-r1-gets-os3-overhaul-as-memorax-launches-efficient-memory-writers",
+      "published_at": "2026-12-24T23:50:24.223008+00:00",
+      "title": "Rabbit R1 Gets OS3 Overhaul as MemoraX Launches Efficient Memory Writers",
+      "dek": "Rabbit revamps its under‑performing R1 with a multi‑agent OS3 platform, while MemoraX introduces dedicated memory‑writing models that cut token use by half for long‑term AI agents.",
+      "lead": "Rabbit announced OS3, an agentic operating system that upgrades the R1 gadget with better battery life, support for up to 20 networked devices, and a remote voice interface. The move follows a 3/10 launch review and aims to reposition the R1 as a hub for local AI agents. In parallel, MemoraX released a family of memory‑writing models built on Qwen3.5‑9B that halve token consumption while keeping answer quality high.",
+      "category": "AI AGENTS",
+      "tags": [
+        "Rabbit R1",
+        "OS3",
+        "AI agents",
+        "memory writing",
+        "MemoraX"
+      ],
+      "read_minutes": 2,
+      "sections": [
+        {
+          "heading": "",
+          "body": "Rabbit’s OS3 is billed as an \"agentic operating system\" that arrived on macOS, Windows, and Linux in September and now lands on the R1 hardware. The update adds a multi‑agent framework called Rabbits, each with file and app access on the host device. Users can link up to 20 devices to a single account, using the R1 as a remote voice interface to dispatch agents across laptops, desktops, and even a landline‑connected prototype. Battery life improvements and a pending mobile app round out the feature set, while the core AI model remains optional: Rabbit hosts its own models for $20 a month or accepts external API keys, including the possibility of a local model.\n\nSeparately, the MemoraX team published MemoraX‑W1, a suite of dedicated memory‑writing models trained on Qwen3.5‑9B. The models follow a five‑field schema to produce structured, traceable memories and are evaluated with the new MemoraX‑MemBench benchmark. Two variants emerged: a Quality Writer that maximizes downstream answer accuracy, and an Efficient Writer that slashes token usage by 52.1% at the cost of a modest 3.13‑point QA score reduction. Across eight public benchmarks, MemoraX‑W1 topped all competitors, demonstrating that specialized memory writers can outperform generic LLM prompting for long‑term agent recall."
+        },
+        {
+          "heading": "",
+          "body": "Rabbit’s strategy leans on local execution to boost privacy and reduce cloud costs, but the reliance on hosted or third‑party models means the backend remains cloud‑centric. Engineers should monitor latency and data‑egress implications as the R1 scales to dozens of devices, especially when agents need to access large files across a heterogeneous fleet.\n\nMemoraX’s approach highlights a trade‑off that many teams face: balancing memory completeness against storage efficiency. The explicit token‑reduction objective provides a tunable knob for product teams, allowing them to trade a few QA points for lower inference costs. Future work will likely explore hybrid pipelines that combine dedicated writers with prompt‑based extraction, and benchmark how these choices affect real‑world agent performance."
+        }
+      ],
+      "takeaways": [
+        "OS3 lets a single Rabbit R1 control up to 20 devices per account, turning the gadget into a voice‑driven remote for local agents.",
+        "Rabbit offers hosted models at $20 per month or lets users plug in third‑party API keys, keeping the core model flexible.",
+        "MemoraX W1’s Efficient Writer reduces memory tokens by 52.1% with only a 3.13‑point drop in offline QA score.",
+        "Both releases target the growing demand for private, on‑device AI agents that can retain long‑term context."
+      ],
+      "analyst_note": "",
+      "sources": [
+        {
+          "name": "The Verge AI",
+          "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update"
+        },
+        {
+          "name": "Hugging Face Papers",
+          "title": "Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents",
+          "url": "https://huggingface.co/papers/2612.37536"
+        }
+      ],
+      "media": {
+        "url": "https://raw.githubusercontent.com/frasheed-dev/GenAI-Pro-Agent/main/data/media/2026-12-24-rabbit-r1-gets-os3-overhaul-as-memorax-launches-efficient-memory-writers.jpg",
+        "type": "image",
+        "alt": "Rabbit R1 Gets OS3 Overhaul as MemoraX Launches Efficient Memory Writers"
+      }
+    },
     {
       "id": "2026-12-24-bringing-real-time-security-oversight-to-ai-agents",
       "slug": "2026-12-24-bringing-real-time-security-oversight-to-ai-agents",
