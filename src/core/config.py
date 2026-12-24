@@ -69,6 +69,10 @@ class Settings(BaseSettings):
     groq_model: str | None = Field(default=None, alias="GROQ_MODEL")
     nvidia_api_key: str | None = Field(default=None, alias="NVIDIA_API_KEY")
     nvidia_model: str | None = Field(default=None, alias="NVIDIA_MODEL")
+    nvidia_image_model: str = Field(
+        default="black-forest-labs/flux.1-schnell",
+        alias="NVIDIA_IMAGE_MODEL",
+    )
     openrouter_api_key: str | None = Field(default=None, alias="OPENROUTER_API_KEY")
     openrouter_model: str | None = Field(default=None, alias="OPENROUTER_MODEL")
     hf_token: str | None = Field(default=None, alias="HF_TOKEN")

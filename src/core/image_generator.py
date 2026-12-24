@@ -1,4 +1,8 @@
+import base64
+import hashlib
+import math
 import os
+import random
 import re
 from io import BytesIO
 from urllib.parse import quote
@@ -13,41 +17,131 @@ def create_circular_mask(size):
     draw.ellipse((0, 0) + size, fill=255)
     return mask
 
-def generate_fallback_background(width=1080, height=1350):
+
+def generate_fallback_background(width=1080, height=1350, seed_text=""):
+    """Generate an Obsidian & Signal Gold editorial geometric graphic matching genai-pro.com's dark theme.
+
+    Deterministic per `seed_text` so every fallback card has a unique, intentional visual
+    composition on both LinkedIn and genai-pro.com instead of a blank gradient rectangle.
     """
-    Generates a sleek, high-quality dark-bluish gradient background as a final fallback
-    when all AI image generation services (Google, Hugging Face, Pollinations) are unavailable.
-    """
-    print("🎨 Generating programmatic dark bluish background (Final Fallback)...")
-    img = Image.new("RGBA", (width, height), (20, 61, 89, 255))
+    print("🎨 Generating Obsidian & Signal Gold editorial fallback graphic...")
+    seed_bytes = hashlib.sha256((seed_text or "genai-pro-editorial").encode("utf-8")).digest()
+    rng = random.Random(int.from_bytes(seed_bytes[:8], "big"))
+
+    img = Image.new("RGBA", (width, height), (11, 15, 23, 255))
     draw = ImageDraw.Draw(img)
-    
-    # Smooth vertical dark navy to deep teal gradient
-    top_color = (12, 35, 52)      # Deep Navy
-    bottom_color = (25, 75, 105)   # Rich Dark Teal
-    
+
+    # 1. Deep Obsidian vertical gradient (#0B0F17 -> #131B29 -> #090D14)
+    top_color = (11, 15, 23)
+    mid_color = (19, 27, 41)
+    bot_color = (9, 13, 20)
+    mid_y = int(height * 0.42)
     for y in range(height):
-        ratio = y / height
-        r = int(top_color[0] + (bottom_color[0] - top_color[0]) * ratio)
-        g = int(top_color[1] + (bottom_color[1] - top_color[1]) * ratio)
-        b = int(top_color[2] + (bottom_color[2] - top_color[2]) * ratio)
+        if y <= mid_y:
+            ratio = y / max(mid_y, 1)
+            r = int(top_color[0] + (mid_color[0] - top_color[0]) * ratio)
+            g = int(top_color[1] + (mid_color[1] - top_color[1]) * ratio)
+            b = int(top_color[2] + (mid_color[2] - top_color[2]) * ratio)
+        else:
+            ratio = (y - mid_y) / max(height - mid_y, 1)
+            r = int(mid_color[0] + (bot_color[0] - mid_color[0]) * ratio)
+            g = int(mid_color[1] + (bot_color[1] - mid_color[1]) * ratio)
+            b = int(mid_color[2] + (bot_color[2] - mid_color[2]) * ratio)
         draw.line([(0, y), (width, y)], fill=(r, g, b, 255))
-        
-    # Add a subtle radial ambient light glow in the upper-middle region
-    glow_center_x, glow_center_y = int(width * 0.5), int(height * 0.35)
-    max_radius = int(width * 0.6)
-    
+
+    # 2. Subtle dot-matrix engineering grid (matches genai-pro.com background)
+    grid_overlay = Image.new("RGBA", (width, height), (0, 0, 0, 0))
+    grid_draw = ImageDraw.Draw(grid_overlay)
+    step = max(28, width // 30)
+    for x in range(step // 2, width, step):
+        for y in range(step // 2, height, step):
+            grid_draw.ellipse([x - 1, y - 1, x + 1, y + 1], fill=(148, 163, 184, 30))
+    img = Image.alpha_composite(img, grid_overlay)
+
+    # 3. Ambient Signal Gold + muted Indigo radial glows in upper focal zone
+    cx = int(width * rng.uniform(0.44, 0.56))
+    cy = int(height * rng.uniform(0.32, 0.40))
     glow_overlay = Image.new("RGBA", (width, height), (0, 0, 0, 0))
     glow_draw = ImageDraw.Draw(glow_overlay)
-    
-    for r in range(max_radius, 0, -5):
-        alpha = int(45 * (1.0 - (r / max_radius)))
-        glow_draw.ellipse(
-            [glow_center_x - r, glow_center_y - r, glow_center_x + r, glow_center_y + r],
-            fill=(40, 115, 155, alpha)
-        )
-        
+
+    max_gold_r = int(min(width, height) * 0.46)
+    for r in range(max_gold_r, 0, -8):
+        alpha = int(34 * ((1.0 - r / max_gold_r) ** 1.6))
+        glow_draw.ellipse([cx - r, cy - r, cx + r, cy + r], fill=(245, 158, 11, alpha))
+
+    sec_x = int(width * (0.25 if cx > width * 0.5 else 0.75))
+    sec_y = int(height * rng.uniform(0.24, 0.36))
+    max_sec_r = int(min(width, height) * 0.34)
+    for r in range(max_sec_r, 0, -8):
+        alpha = int(26 * ((1.0 - r / max_sec_r) ** 1.6))
+        glow_draw.ellipse([sec_x - r, sec_y - r, sec_x + r, sec_y + r], fill=(99, 102, 241, alpha))
+
     img = Image.alpha_composite(img, glow_overlay)
+
+    # 4. Concentric orbital rings, neural constellation nodes & geometric core
+    art_overlay = Image.new("RGBA", (width, height), (0, 0, 0, 0))
+    art_draw = ImageDraw.Draw(art_overlay)
+    base_r = int(min(width, height) * 0.14)
+
+    for idx, mult in enumerate((1.0, 1.55, 2.15, 2.8)):
+        rad = int(base_r * mult)
+        ring_alpha = max(24, 95 - idx * 20)
+        color = (245, 158, 11, ring_alpha) if idx % 2 == 0 else (148, 163, 184, ring_alpha)
+        art_draw.ellipse([cx - rad, cy - rad, cx + rad, cy + rad], outline=color, width=2)
+
+    # Generate constellation nodes along orbital bands in the upper 62% of the canvas
+    nodes: list[tuple[int, int, bool]] = []
+    node_count = rng.randint(11, 15)
+    for i in range(node_count):
+        angle = (2 * math.pi * i / node_count) + rng.uniform(-0.22, 0.22)
+        band = rng.choice((1.0, 1.55, 2.15, 2.65))
+        nx = int(cx + math.cos(angle) * base_r * band)
+        ny = int(cy + math.sin(angle) * base_r * band * 0.86)
+        if 70 <= nx <= width - 70 and 90 <= ny <= int(height * 0.66):
+            nodes.append((nx, ny, i % 3 == 0))
+
+    # Connect nearby nodes with fine gold/slate circuit lines
+    for i, (x1, y1, g1) in enumerate(nodes):
+        for x2, y2, g2 in nodes[i + 1 :]:
+            dist = math.hypot(x2 - x1, y2 - y1)
+            if dist <= base_r * 2.1:
+                line_col = (245, 158, 11, 70) if (g1 or g2) else (148, 163, 184, 48)
+                art_draw.line([(x1, y1), (x2, y2)], fill=line_col, width=2)
+
+    # Central geometric hexagon emblem
+    hex_r = int(base_r * 0.56)
+    rot = rng.uniform(0, math.pi / 3)
+    hex_pts = [
+        (cx + math.cos(rot + k * math.pi / 3) * hex_r, cy + math.sin(rot + k * math.pi / 3) * hex_r)
+        for k in range(6)
+    ]
+    art_draw.polygon(hex_pts, fill=(17, 24, 39, 210), outline=(245, 158, 11, 210))
+    inner_r = int(hex_r * 0.48)
+    inner_pts = [
+        (cx + math.cos(rot + k * math.pi / 3) * inner_r, cy + math.sin(rot + k * math.pi / 3) * inner_r)
+        for k in range(6)
+    ]
+    art_draw.polygon(inner_pts, fill=(245, 158, 11, 45), outline=(245, 158, 11, 180))
+
+    # Draw node halos and crisp cores
+    for nx, ny, is_gold in nodes:
+        if is_gold:
+            art_draw.ellipse([nx - 12, ny - 12, nx + 12, ny + 12], fill=(245, 158, 11, 55))
+            art_draw.ellipse([nx - 6, ny - 6, nx + 6, ny + 6], fill=(245, 158, 11, 235))
+        else:
+            art_draw.ellipse([nx - 9, ny - 9, nx + 9, ny + 9], fill=(129, 140, 248, 45))
+            art_draw.ellipse([nx - 4, ny - 4, nx + 4, ny + 4], fill=(226, 232, 240, 210))
+
+    # Subtle hairline editorial border inset
+    pad = 28
+    art_draw.rounded_rectangle(
+        [pad, pad, width - pad, height - pad],
+        radius=20,
+        outline=(245, 158, 11, 65),
+        width=2,
+    )
+
+    img = Image.alpha_composite(img, art_overlay)
     return img.convert("RGB")
 
 _IMAGE_PROMPT_NOISE_RE = re.compile(
@@ -71,10 +165,45 @@ def sanitize_image_prompt(prompt: str) -> str:
     return cleaned
 
 
+def _generate_with_nvidia_nim(prompt: str, api_key: str, model: str = "black-forest-labs/flux.1-schnell") -> Image.Image | None:
+    """Generate an editorial background via NVIDIA NIM GenAI image endpoint (uses existing NVIDIA_API_KEY)."""
+    url = f"https://ai.api.nvidia.com/v1/genai/{model}"
+    payload = {
+        "prompt": prompt,
+        "width": 1024,
+        "height": 1024,
+        "seed": 0,
+        "steps": 4,
+    }
+    res = requests.post(
+        url,
+        headers={
+            "Authorization": f"Bearer {api_key}",
+            "Accept": "application/json",
+            "Content-Type": "application/json",
+        },
+        json=payload,
+        timeout=30,
+    )
+    if res.status_code != 200:
+        print(f"NVIDIA NIM image endpoint returned HTTP {res.status_code}: {res.text[:160]}")
+        return None
+    data = res.json()
+    b64_img = None
+    if isinstance(data, dict):
+        if data.get("image"):
+            b64_img = data["image"]
+        elif isinstance(data.get("artifacts"), list) and data["artifacts"]:
+            b64_img = data["artifacts"][0].get("base64")
+    if not b64_img:
+        return None
+    return Image.open(BytesIO(base64.b64decode(b64_img)))
+
+
 def generate_background(prompt, width=1080, height=1350, force_fallback=False):
     if force_fallback:
-        print("⚡ Force Fallback requested: Skipping AI services and using programmatic dark bluish background.")
-        return generate_fallback_background(width, height)
+        print("⚡ Force Fallback requested: Skipping AI services and using Obsidian & Signal Gold graphic.")
+        return generate_fallback_background(width, height, seed_text=prompt)
 
     clean_prompt = sanitize_image_prompt(prompt)
 
@@ -83,6 +212,7 @@ def generate_background(prompt, width=1080, height=1350, force_fallback=False):
     cfg = get_settings()
     hf_token = cfg.hf_token
     gemini_key = cfg.gemini_api_key
+    nvidia_key = cfg.nvidia_api_key
 
     # 1. Primary Method: Google Nano Banana (gemini-2.5-flash-image)
     if gemini_key:
@@ -103,9 +233,21 @@ def generate_background(prompt, width=1080, height=1350, force_fallback=False):
                         return Image.open(BytesIO(part.inline_data.data))
 
             print("Google API succeeded but no image data found in response.")
-            print("Falling back to Hugging Face Free Space...")
+            print("Falling back to next image provider...")
         except Exception as e:
             print(f"Google Nano Banana connection error: {e}")
+            print("Falling back to next image provider...")
+
+    # 2. Tier-2 Fallback: NVIDIA NIM FLUX.1-schnell (uses existing NVIDIA_API_KEY)
+    if nvidia_key:
+        print(f"Generating background image via NVIDIA NIM ({cfg.nvidia_image_model}) for: {clean_prompt}")
+        try:
+            nim_img = _generate_with_nvidia_nim(clean_prompt, nvidia_key, cfg.nvidia_image_model)
+            if nim_img is not None:
+                return nim_img
+            print("NVIDIA NIM returned no image data. Falling back to Hugging Face Free Space...")
+        except Exception as e:
+            print(f"NVIDIA NIM image error: {e}")
             print("Falling back to Hugging Face Free Space...")
 
     # 2. Fallback Method: Gradio Free Space (ZeroGPU)
@@ -161,8 +303,8 @@ def generate_background(prompt, width=1080, height=1350, force_fallback=False):
     except Exception as e:
         print(f"Pollinations API connection error: {e}")
 
-    print("⚠️ ALL AI Image Generators failed (Google, Gradio, HF, Pollinations)!")
-    return generate_fallback_background(width, height)
+    print("⚠️ ALL AI Image Generators failed (Google, NVIDIA NIM, Gradio, HF, Pollinations)!")
+    return generate_fallback_background(width, height, seed_text=prompt)
 
 def wrap_text(text, font, max_width):
     lines = []
@@ -366,7 +508,7 @@ def create_news_image(
     
     img = generate_background(image_prompt, force_fallback=force_fallback)
     if not img:
-        img = generate_fallback_background(1080, 1350)
+        img = generate_fallback_background(1080, 1350, seed_text=image_prompt or headline)
 
     if clean_bg_output_path:
         clean_dir = os.path.dirname(clean_bg_output_path)
@@ -385,7 +527,7 @@ def create_news_image(
     
     for y in range(int(height * 0.4), height):
         alpha = int(((y - (height * 0.4)) / (height * 0.6)) * 240)
-        draw.line([(0, y), (width, y)], fill=(20, 61, 89, alpha))
+        draw.line([(0, y), (width, y)], fill=(11, 15, 23, alpha))
         
     img = Image.alpha_composite(img, overlay)
     draw = ImageDraw.Draw(img)
