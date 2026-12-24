@@ -7535,7 +7535,12 @@
         "source": "Hugging Face Papers",
         "published_date": "2026-12-22T00:00:00+00:00",
         "discovered_at": "2026-12-23T16:55:10.664595+00:00",
-        "status": "PENDING"
+        "status": "PUBLISHED",
+        "publish_history": {
+            "facebook": "2026-12-24T03:50:40.016522+00:00",
+            "linkedin": "2026-12-24T03:50:44.109615+00:00"
+        },
+        "updated_at": "2026-12-24T03:50:44.109628+00:00"
     },
     "https://openai.com/index/animating-worlds": {
         "title": "Animating worlds",
@@ -7659,6 +7664,74 @@
         "source": "TechCrunch AI",
         "published_date": "2026-12-23T18:51:10+00:00",
         "discovered_at": "2026-12-23T23:53:03.455104+00:00",
+        "status": "PENDING"
+    },
+    "https://openai.com/index/surprising-agent-behavior-in-eim1": {
+        "title": "A Sonnet for Another Machine",
+        "source": "OpenAI",
+        "published_date": "2026-12-23T00:00:00+00:00",
+        "discovered_at": "2026-12-24T03:49:21.341237+00:00",
+        "status": "PENDING"
+    },
+    "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/": {
+        "title": "Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore",
+        "source": "AWS ML Blog",
+        "published_date": "2026-12-24T01:38:04+00:00",
+        "discovered_at": "2026-12-24T03:49:21.341247+00:00",
+        "status": "PENDING"
+    },
+    "https://aws.amazon.com/blogs/machine-learning/how-hewlett-packard-enterprise-hpe-built-multicloud-financial-management-with-aws-quick/": {
+        "title": "How Hewlett Packard Enterprise (HPE) built multicloud financial management with AWS Quick",
+        "source": "AWS ML Blog",
+        "published_date": "2026-12-23T23:54:25+00:00",
+        "discovered_at": "2026-12-24T03:49:21.341251+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNVJaWkQ4Njh4ZUpDMWc2dk02XzJpbjRqVFhPQkpIeGJXc0JCcldfWm5XRzQ5WXpiaGIxUTJfNklZMHhaakFkYXJsQW9nZ1IwemktTG9xWFhxS2E2eW5OUzRKNmtZZHpPUU9NNW5GYzVmbEt5R3owUkdmZTgweGxZOS1mQmc0ekYxVzl3MngzcGhYRExjQ3pwa21FaUVCS1hwQ1JSZTVPTHpIWldfVFhXM3ZUS1ZnM2ZiWUVlUDRyb2lFT01UYWRoSA?oc=5": {
+        "title": "US senator warns Meta, Google, OpenAI, SpaceX against whistleblower retaliation",
+        "source": "Reuters",
+        "published_date": "2026-12-23T18:02:20+00:00",
+        "discovered_at": "2026-12-24T03:49:21.341258+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMingFBVV95cUxPSU9ady1hTzdBNUE3cnp3SXNCd1JhV3BhX2g2RUg5ZG81RXZVTC13V0xTOElyMUNzcUp3bzhxUG8zYWVxX2JtUHU4UnllY3dEVXFMcHRHVEVKaGJjRTFJYlFXM0dINjVUdG0weTRPdE9ZVkp0M2VxTzBRTHBZSXlQOFFKTWJ1STBRS3FnVlpoV1ZUYVk5VXZ5WDJyZEJKZw?oc=5": {
+        "title": "US, China to extend trade truce for six months despite chip tensions",
+        "source": "Reuters",
+        "published_date": "2026-12-24T02:29:16+00:00",
+        "discovered_at": "2026-12-24T03:49:21.341279+00:00",
+        "status": "PENDING"
+    },
+    "https://simonwillison.net/2026/Dec/23/datasette-edit/": {
+        "title": "Datasette Edit (Datasette Advent Day 23)",
+        "source": "Simon Willison",
+        "published_date": "2026-12-23T23:55:15+00:00",
+        "discovered_at": "2026-12-24T03:49:21.341288+00:00",
+        "status": "PENDING"
+    },
+    "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/": {
+        "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+        "source": "TechCrunch AI",
+        "published_date": "2026-12-23T18:12:10+00:00",
+        "discovered_at": "2026-12-24T03:49:21.341294+00:00",
+        "status": "PENDING"
+    },
+    "https://huggingface.co/papers/2612.37744": {
+        "title": "Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE",
+        "source": "Hugging Face Papers",
+        "published_date": "2026-12-22T00:00:00+00:00",
+        "discovered_at": "2026-12-24T03:49:21.341300+00:00",
+        "status": "PUBLISHED",
+        "publish_history": {
+            "facebook": "2026-12-24T03:50:40.023137+00:00",
+            "linkedin": "2026-12-24T03:50:44.115502+00:00"
+        },
+        "updated_at": "2026-12-24T03:50:44.115509+00:00"
+    },
+    "https://huggingface.co/papers/2612.37602": {
+        "title": "AlienLab: Discovering Counterfactual Scientific Laws through Visually Grounded Experimentation",
+        "source": "Hugging Face Papers",
+        "published_date": "2026-12-22T00:00:00+00:00",
+        "discovered_at": "2026-12-24T03:49:21.341302+00:00",
         "status": "PENDING"
     }
 }

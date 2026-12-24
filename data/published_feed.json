@@ -1,8 +1,59 @@
 {
   "version": 1,
   "site": "https://genai-pro.com",
-  "updated_at": "2026-12-23T23:53:23.908178+00:00",
+  "updated_at": "2026-12-24T03:50:36.026919+00:00",
   "articles": [
+    {
+      "id": "2026-12-24-workx-hybrid-on-device-cloud-desktop-ai-assistant",
+      "slug": "2026-12-24-workx-hybrid-on-device-cloud-desktop-ai-assistant",
+      "published_at": "2026-12-24T03:50:36.011227+00:00",
+      "title": "WorkX: Hybrid On‑Device/Cloud Desktop AI Assistant",
+      "dek": "WorkX swaps between on‑device and cloud models each turn, cutting cloud usage while keeping user data on the machine.",
+      "lead": "WorkX is an open‑source desktop AI agent that combines on‑device and cloud inference. At each interaction it selects a model based on the reasoning complexity and expected tool use, sharing a common execution context to avoid re‑sending prior state to the cloud. This design reduces cloud calls, speeds decoding, and maintains moderate task performance.",
+      "category": "ENTERPRISE AI",
+      "tags": [
+        "AI assistant",
+        "on-device inference",
+        "privacy",
+        "cost efficiency",
+        "hybrid cloud"
+      ],
+      "read_minutes": 1,
+      "sections": [
+        {
+          "heading": "Core Architecture",
+          "body": "WorkX’s core loop evaluates each user turn, estimates the required reasoning depth, and dispatches either an on‑device model or a cloud‑hosted counterpart. Model‑specific working contexts are kept in a shared execution buffer, allowing the system to resume a conversation without re‑sending prior state to the cloud. By handling routine queries locally, the assistant trims round‑trip latency and reduces the volume of data sent off‑machine. For more complex, tool‑driven tasks it falls back to a larger cloud model, preserving the ability to address long‑horizon problems."
+        },
+        {
+          "heading": "Implementation and Availability",
+          "body": "The system leverages recent advances in quantized and distilled models that make many everyday desktop tasks feasible on typical hardware. WorkX’s codebase is publicly available on GitHub, and a hosted demo site provides an example deployment. The open‑source nature enables the community to examine the privacy‑first design and contribute improvements."
+        }
+      ],
+      "takeaways": [
+        "WorkX selects a local or remote model at every turn, using a shared execution context to avoid re‑initializing state.",
+        "Selective routing and device‑side optimizations reduce cloud usage, lowering inference spend while preserving moderate task accuracy.",
+        "The approach is designed for desktop agents that need to handle both simple commands and more complex, tool‑heavy workflows.",
+        "The open‑source repository is available on GitHub, allowing community review of its privacy and cost‑efficiency claims."
+      ],
+      "analyst_note": "",
+      "sources": [
+        {
+          "name": "Hugging Face Papers",
+          "title": "WorkX: A Privacy-first and Cost-efficient AI Assistant",
+          "url": "https://huggingface.co/papers/2612.36899"
+        },
+        {
+          "name": "Hugging Face Papers",
+          "title": "Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE",
+          "url": "https://huggingface.co/papers/2612.37744"
+        }
+      ],
+      "media": {
+        "url": "https://raw.githubusercontent.com/frasheed-dev/GenAI-Pro-Agent/main/data/media/2026-12-24-workx-hybrid-on-device-cloud-desktop-ai-assistant.jpg",
+        "type": "image",
+        "alt": "WorkX: Hybrid On‑Device/Cloud Desktop AI Assistant"
+      }
+    },
     {
       "id": "2026-12-23-animating-worlds",
       "slug": "2026-12-23-animating-worlds",
