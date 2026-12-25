@@ -1,8 +1,59 @@
 {
   "version": 1,
   "site": "https://genai-pro.com",
-  "updated_at": "2026-12-24T23:50:24.245301+00:00",
+  "updated_at": "2026-12-25T03:33:58.064753+00:00",
   "articles": [
+    {
+      "id": "2026-12-25-hpe-deploys-ai-semantic-layer-on-aws-quick-for-multicloud-cost-transpare",
+      "slug": "2026-12-25-hpe-deploys-ai-semantic-layer-on-aws-quick-for-multicloud-cost-transpare",
+      "published_at": "2026-12-25T03:33:58.053075+00:00",
+      "title": "HPE Deploys AI Semantic Layer on AWS Quick for Multicloud Cost Transparency",
+      "dek": "HPE’s new AI‑driven semantic layer lets staff query cloud spend in natural language across AWS and other providers, cutting response time from days to seconds.",
+      "lead": "Hewlett Packard Enterprise has rolled out an AI‑powered semantic layer on AWS Quick that lets any employee ask natural‑language cost questions across AWS and other cloud providers. The system pulls from more than 700 Quick datasets and 80+ data sources, delivering instant, secure answers without tickets. By unifying billing schemas, HPE aims to cut the time spent reconciling multicloud spend from days to seconds.",
+      "category": "ENTERPRISE AI",
+      "tags": [
+        "HPE",
+        "AWS Quick",
+        "multicloud finance",
+        "semantic layer",
+        "cost analytics"
+      ],
+      "read_minutes": 2,
+      "sections": [
+        {
+          "heading": "",
+          "body": "HPE’s Cloud Strategy and Planning team built the semantic layer to address a growing pain point: as the company’s footprint expanded across business units, cost data lived in disparate schemas across multiple cloud service providers. Previously, executives or engineers had to file tickets and navigate a maze of dashboards to answer simple spend questions, such as monthly inter‑region data‑transfer costs.\n\nThe new solution sits on AWS Quick and leverages the service’s analytics stack. It aggregates 700+ datasets, split between SPICE’s super‑fast in‑memory engine (≈60%) and direct query mode (≈40%) for the freshest data. Data flows from 80+ sources—Redshift connections, Athena queries, and external CSP billing exports—into a set of Redshift‑backed materialized views that form the core analytics layer. Athena‑backed views expose raw AWS Cost and Usage Reports, ensuring that the system can answer both high‑level budget queries and granular usage questions without compromising security boundaries between business units."
+        },
+        {
+          "heading": "",
+          "body": "The architecture balances performance and governance. SPICE delivers sub‑second response times for common cost dashboards, while direct query guarantees that sensitive, real‑time spend data never leaves the source environment. However, maintaining materialized views across evolving billing schemas requires ongoing ETL hygiene and monitoring.\n\nFor engineering teams, the rollout demonstrates how a semantic layer can turn a sprawling multicloud cost repository into a self‑service knowledge base. Future work will likely focus on extending the natural‑language model to cover forecasting and anomaly detection, and on tightening cross‑provider security controls as HPE adds more CSPs to the mix."
+        }
+      ],
+      "takeaways": [
+        "The platform manages 700+ Quick datasets, with roughly 60% on SPICE for in‑memory speed and 40% on direct query for real‑time freshness.",
+        "Over 80 registered sources feed the layer, including Amazon Redshift, Amazon Athena, and billing exports from other CSPs.",
+        "Materialized views in Redshift serve as the primary analytics backbone, while Athena‑backed views provide raw CUR access.",
+        "Natural‑language querying eliminates ticket‑based workflows, giving engineers and executives immediate visibility into cross‑region data‑transfer costs."
+      ],
+      "analyst_note": "",
+      "sources": [
+        {
+          "name": "AWS ML Blog",
+          "title": "How Hewlett Packard Enterprise (HPE) built multicloud financial management with AWS Quick",
+          "url": "https://aws.amazon.com/blogs/machine-learning/how-hewlett-packard-enterprise-hpe-built-multicloud-financial-management-with-aws-quick/"
+        },
+        {
+          "name": "Hugging Face Papers",
+          "title": "WorldRUA: Zero-Shot Robot-Use Agents with a Built-in World Model",
+          "url": "https://huggingface.co/papers/2612.38306"
+        }
+      ],
+      "media": {
+        "url": "https://raw.githubusercontent.com/frasheed-dev/GenAI-Pro-Agent/main/data/media/2026-12-25-hpe-deploys-ai-semantic-layer-on-aws-quick-for-multicloud-cost-transpare.jpg",
+        "type": "image",
+        "alt": "HPE Deploys AI Semantic Layer on AWS Quick for Multicloud Cost Transparency"
+      }
+    },
     {
       "id": "2026-12-24-rabbit-r1-gets-os3-overhaul-as-memorax-launches-efficient-memory-writers",
       "slug": "2026-12-24-rabbit-r1-gets-os3-overhaul-as-memorax-launches-efficient-memory-writers",

@@ -1,161 +1,4 @@
 {
-    "https://openai.com/index/violence-interventions-in-chatgpt": {
-        "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-        "source": "OpenAI",
-        "published_date": "2026-12-09T18:00:00+00:00",
-        "discovered_at": "2026-12-10T00:43:17.752288+00:00",
-        "status": "PENDING"
-    },
-    "https://openai.com/index/mazda-openai-automotive-design-astra": {
-        "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
-        "source": "OpenAI",
-        "published_date": "2026-12-09T16:00:00+00:00",
-        "discovered_at": "2026-12-10T00:43:17.752295+00:00",
-        "status": "PENDING"
-    },
-    "https://openai.com/index/how-much-water-and-electricity-does-ai-use": {
-        "title": "How much water and electricity does AI use?",
-        "source": "OpenAI",
-        "published_date": "2026-12-09T09:00:00+00:00",
-        "discovered_at": "2026-12-10T00:43:17.752298+00:00",
-        "status": "PENDING"
-    },
-    "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/": {
-        "title": "Nvidia just issued a slew of new warnings about problems with its business",
-        "source": "TechCrunch AI",
-        "published_date": "2026-12-10T00:38:14+00:00",
-        "discovered_at": "2026-12-10T00:43:17.752302+00:00",
-        "status": "PUBLISHED",
-        "publish_history": {
-            "facebook": "2026-12-10T00:44:00.750367+00:00",
-            "linkedin": "2026-12-10T00:44:17.123971+00:00"
-        },
-        "updated_at": "2026-12-10T00:44:17.123984+00:00"
-    },
-    "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/": {
-        "title": "Former product chief at X launches trust infrastructure startup called Foil",
-        "source": "TechCrunch AI",
-        "published_date": "2026-12-09T22:26:39+00:00",
-        "discovered_at": "2026-12-10T00:43:17.752306+00:00",
-        "status": "PUBLISHED",
-        "publish_history": {
-            "facebook": "2026-12-10T00:44:00.773471+00:00",
-            "linkedin": "2026-12-10T00:44:17.145423+00:00"
-        },
-        "updated_at": "2026-12-10T00:44:17.145431+00:00"
-    },
-    "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/": {
-        "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
-        "source": "TechCrunch AI",
-        "published_date": "2026-12-09T22:19:32+00:00",
-        "discovered_at": "2026-12-10T00:43:17.752310+00:00",
-        "status": "PENDING"
-    },
-    "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/": {
-        "title": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
-        "source": "TechCrunch AI",
-        "published_date": "2026-12-09T21:48:56+00:00",
-        "discovered_at": "2026-12-10T00:43:17.752312+00:00",
-        "status": "PENDING"
-    },
-    "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/": {
-        "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
-        "source": "TechCrunch AI",
-        "published_date": "2026-12-09T21:17:22+00:00",
-        "discovered_at": "2026-12-10T00:43:17.752315+00:00",
-        "status": "PENDING"
-    },
-    "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/": {
-        "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
-        "source": "TechCrunch AI",
-        "published_date": "2026-12-09T20:53:13+00:00",
-        "discovered_at": "2026-12-10T00:43:17.752318+00:00",
-        "status": "PENDING"
-    },
-    "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/": {
-        "title": "AI’s Jevons paradox may be losing steam",
-        "source": "TechCrunch AI",
-        "published_date": "2026-12-09T20:04:30+00:00",
-        "discovered_at": "2026-12-10T00:43:17.752320+00:00",
-        "status": "PENDING"
-    },
-    "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/": {
-        "title": "Claude’s new explore page will let you find artifacts created by your colleagues",
-        "source": "TechCrunch AI",
-        "published_date": "2026-12-09T19:00:00+00:00",
-        "discovered_at": "2026-12-10T00:43:17.752322+00:00",
-        "status": "PENDING"
-    },
-    "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/": {
-        "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
-        "source": "TechCrunch AI",
-        "published_date": "2026-12-09T17:50:19+00:00",
-        "discovered_at": "2026-12-10T00:43:17.752325+00:00",
-        "status": "PENDING"
-    },
-    "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/": {
-        "title": "ChatGPT is once again Apple’s most downloaded free iPhone app in the US",
-        "source": "TechCrunch AI",
-        "published_date": "2026-12-09T17:47:47+00:00",
-        "discovered_at": "2026-12-10T00:43:17.752327+00:00",
-        "status": "PENDING"
-    },
-    "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/": {
-        "title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
-        "source": "TechCrunch AI",
-        "published_date": "2026-12-09T17:00:00+00:00",
-        "discovered_at": "2026-12-10T00:43:17.752329+00:00",
-        "status": "PENDING"
-    },
-    "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/": {
-        "title": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
-        "source": "TechCrunch AI",
-        "published_date": "2026-12-09T16:30:00+00:00",
-        "discovered_at": "2026-12-10T00:43:17.752332+00:00",
-        "status": "PENDING"
-    },
-    "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/": {
-        "title": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
-        "source": "TechCrunch AI",
-        "published_date": "2026-12-09T15:25:26+00:00",
-        "discovered_at": "2026-12-10T00:43:17.752334+00:00",
-        "status": "PENDING"
-    },
-    "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/": {
-        "title": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
-        "source": "TechCrunch AI",
-        "published_date": "2026-12-09T14:30:00+00:00",
-        "discovered_at": "2026-12-10T00:43:17.752336+00:00",
-        "status": "PENDING"
-    },
-    "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/": {
-        "title": "This tiny pink gadget from Amazon listened to my conversations for four days, and everyone else’s, too",
-        "source": "TechCrunch AI",
-        "published_date": "2026-12-09T14:00:00+00:00",
-        "discovered_at": "2026-12-10T00:43:17.752339+00:00",
-        "status": "PENDING"
-    },
-    "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/": {
-        "title": "Reflection Robotics’ new model aims to one-shot electronics manufacturing",
-        "source": "TechCrunch AI",
-        "published_date": "2026-12-09T12:00:00+00:00",
-        "discovered_at": "2026-12-10T00:43:17.752340+00:00",
-        "status": "PENDING"
-    },
-    "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/": {
-        "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
-        "source": "MIT Tech Review AI",
-        "published_date": "2026-12-09T14:54:05+00:00",
-        "discovered_at": "2026-12-10T00:43:17.752344+00:00",
-        "status": "PENDING"
-    },
-    "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/": {
-        "title": "Fraud prevention as a catalyst for growth",
-        "source": "MIT Tech Review AI",
-        "published_date": "2026-12-09T14:22:13+00:00",
-        "discovered_at": "2026-12-10T00:43:17.752347+00:00",
-        "status": "PENDING"
-    },
     "https://openai.com/index/introducing-gpt-6-3-astra": {
         "title": "Introducing GPT‐6.3 Astra",
         "source": "OpenAI",
@@ -7540,7 +7383,12 @@
         "source": "AWS ML Blog",
         "published_date": "2026-12-23T23:54:25+00:00",
         "discovered_at": "2026-12-24T03:49:21.341251+00:00",
-        "status": "PENDING"
+        "status": "PUBLISHED",
+        "publish_history": {
+            "facebook": "2026-12-25T03:34:03.977314+00:00",
+            "linkedin": "2026-12-25T03:34:07.987279+00:00"
+        },
+        "updated_at": "2026-12-25T03:34:07.987293+00:00"
     },
     "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNVJaWkQ4Njh4ZUpDMWc2dk02XzJpbjRqVFhPQkpIeGJXc0JCcldfWm5XRzQ5WXpiaGIxUTJfNklZMHhaakFkYXJsQW9nZ1IwemktTG9xWFhxS2E2eW5OUzRKNmtZZHpPUU9NNW5GYzVmbEt5R3owUkdmZTgweGxZOS1mQmc0ekYxVzl3MngzcGhYRExjQ3pwa21FaUVCS1hwQ1JSZTVPTHpIWldfVFhXM3ZUS1ZnM2ZiWUVlUDRyb2lFT01UYWRoSA?oc=5": {
         "title": "US senator warns Meta, Google, OpenAI, SpaceX against whistleblower retaliation",
@@ -7967,5 +7815,80 @@
         "published_date": "2026-12-24T22:32:42+00:00",
         "discovered_at": "2026-12-24T23:49:05.552580+00:00",
         "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMixAFBVV95cUxONEd0eDZzbmpnUUFpNVE2QjZKdldJVTBlUTJFM1ZYVWlydktaVExRWEJya0Rnd2ZGM2c5M0FUdDRVY0p0MTExX3pXVmFORzNsNi1Ea2VmTFlNa2EzSDQ4TmVzcDlWZVZiZERodzBXOVJTeUhGeTRUWnprUzNqaWdwald1WG5kdExhc1c0LVQ0MWF1ZVpKWktHU29UR1NRcHVzV3NMcUNXS3pnMTBzUlhuRFpsQk1hY2h3b3otNE5vOXltNGVm?oc=5": {
+        "title": "Goldman Sachs to take control of South Korea's TMAP Mobility in $449 million deal",
+        "source": "Reuters",
+        "published_date": "2026-12-24T15:33:25+00:00",
+        "discovered_at": "2026-12-25T03:33:45.671086+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNGNta1ZiVVpOUTJLUVIxc3FTRXR2MF83NC1qTGxQNWxsT2w2cmd2Q3ZrYkMyQ3dLTzUzVnppRFR4VkJvc1lLQjNteGRTWWk5amkxaC1UeWxCbHBTRndOWlFRX3JFeDRHYll3Yk1DM04wejgtVFpqTmdSLTB0bTI0NTNoRE93MjM0bGFMdzRCcmx4SUlFY210dTJmQmJVdVZiZ3NxSWNLYkg?oc=5": {
+        "title": "Reactions to the death of Hollywood great Clint Eastwood",
+        "source": "Reuters",
+        "published_date": "2026-12-23T16:01:07+00:00",
+        "discovered_at": "2026-12-25T03:33:45.671093+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMijgFBVV95cUxQc0h5ODBlNHNoQWJOcnNlYTU3OUEyek05SHhVQ3JQQkRVcC1ENFVwSU16dGxUdmQwak1FTUVrUHZadVlwbjJIYmpvcWp1ekhLX0tqQm5mbTR0Wk5IYnIxRVptd1IzMHc0cGhlQ2lLdkNhMnJ4SFg4b2hjS2liMURpLXg2V2d3MXhSa3hFSVhB?oc=5": {
+        "title": "US third-quarter GDP growth unrevised at 4.3%",
+        "source": "Reuters",
+        "published_date": "2026-12-23T14:23:54+00:00",
+        "discovered_at": "2026-12-25T03:33:45.671101+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMitgFBVV95cUxPeVJnSjNGMjhQOUw4MmZKZTAxN19UR2VoQWIxbk5nVXdCM2JILXBUWmJkRTRHZHluRjBVTkdOVUdJWlRBNWVkM2N4bmNpeHp1YUdZXzBHRlJGTF9EVWRFN1g1VGNIV1JDR3BIRE4xU1d6UnUzcF9CZ2g0clRKLXgtZmdvRmYyRENhaG41eGFzV0pheTNteXBISHZjWFYzbnlDbENtMHhmTDdibndyUmVwS21FeXJqZw?oc=5": {
+        "title": "Brazil's Rio issues highest-level heat alert as temperatures soar",
+        "source": "Reuters",
+        "published_date": "2026-12-23T20:36:00+00:00",
+        "discovered_at": "2026-12-25T03:33:45.671104+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRGNNWTJFb0VDQUZrQTJmYjJoQ0RGMUJSbU5ZQzliQXowcnpnMlRlWVk5dXhNaVEzaUluWkw2OExTSFdsVm91Tm0zZmx5dy1Valpxb1JzLWNQWVVQNk42M3JQTW41cjdveUg1ajJNb3hTRmxqc1YxRG1sU2ZJYnFxQnJEdTVJdU53UlhDbnNmZ1hNbTJDRXY1ZnM3U3daOWkyYUFoUTNOazhycDhhX2V5ZmRna1oySTUtc09XMVlDWDE1cF9oNlVKbnBpaw?oc=5": {
+        "title": "Oil steady as Iran fears ease; crude set for 40% annual gain",
+        "source": "Reuters",
+        "published_date": "2026-12-24T20:01:53+00:00",
+        "discovered_at": "2026-12-25T03:33:45.671107+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMipgFBVV95cUxPV2RaS2dVUVBzb0ZiQzRmaGhVbTNYamJvMjJYWjNidmkycHFZR1VPQldLUWhGeHhiZU9QSUY5RHVhY3QwY0JPc1ZRbVp5Vm8tcHJhWi0zRzl6SnVjU2paaGtYZXQ5QTJIbF9GeWZWLWtxbGxvbXVfaXIwLWJVTzlnN2h2ekJnRVlhT1o5VWh2Z0gxNzNfb2JOLXQzLXdYNlVJb3o3TlZR?oc=5": {
+        "title": "European shares extend winning run as defence sector leads broad-based gains",
+        "source": "Reuters",
+        "published_date": "2026-12-23T17:43:34+00:00",
+        "discovered_at": "2026-12-25T03:33:45.671110+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZjRjMkNWelpfcDk2Mm16dVhtS3RWX0VxQ1JyMk1rR0hodGpRNlcwTFZpRHVRZU1lUUY1TE5mSTVJRkwtdnB2QmZ3WWFVMzhlRGVPeDRqSEFVeUItelVDb2x0Z1hfaWF4b3NCVk5BR2ZOUzRFdURTTV9EakpVNXlOMVM0dkxmWXY0M2gxR1NGemJhMC1vWHV5aTU3MGg3ZGpWSWU0UUNFcjJyUDVvTUNidzN1amhDVUkwMjlubQ?oc=5": {
+        "title": "Argentina's YPF, Shell apply for investment scheme for $23 billion energy projects",
+        "source": "Reuters",
+        "published_date": "2026-12-22T22:23:00+00:00",
+        "discovered_at": "2026-12-25T03:33:45.671112+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiowFBVV95cUxPeDVZVVBzbW5oZmR1d0RLVExBSDlhQ0ZESXlMYm1fMzQ3QWZKdWFSb3RaNjV2VWhMZnJ0a1o5Sjc4S0xhdnZob2RTYTkwNUYxdGx5cUdKeElUVjNhaVFRYUgyTEY4YzFqMmt1N3hyRWVsR3pJbnpHVWZTQXFGb1V3MzU5LXZZbEtEcWdlS3Q4a0w4UGFMR2ZNNkRnb0xtd1B3WnlF?oc=5": {
+        "title": "Trump signs first US farm bill since 2018 as growers struggle with high costs",
+        "source": "Reuters",
+        "published_date": "2026-12-23T11:03:00+00:00",
+        "discovered_at": "2026-12-25T03:33:45.671115+00:00",
+        "status": "PENDING"
+    },
+    "https://huggingface.co/papers/2612.39625": {
+        "title": "Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence",
+        "source": "Hugging Face Papers",
+        "published_date": "2026-12-23T00:00:00+00:00",
+        "discovered_at": "2026-12-25T03:33:45.671123+00:00",
+        "status": "PENDING"
+    },
+    "https://huggingface.co/papers/2612.38306": {
+        "title": "WorldRUA: Zero-Shot Robot-Use Agents with a Built-in World Model",
+        "source": "Hugging Face Papers",
+        "published_date": "2026-12-23T00:00:00+00:00",
+        "discovered_at": "2026-12-25T03:33:45.671125+00:00",
+        "status": "PUBLISHED",
+        "publish_history": {
+            "facebook": "2026-12-25T03:34:03.982233+00:00",
+            "linkedin": "2026-12-25T03:34:07.992108+00:00"
+        },
+        "updated_at": "2026-12-25T03:34:07.992115+00:00"
     }
 }
