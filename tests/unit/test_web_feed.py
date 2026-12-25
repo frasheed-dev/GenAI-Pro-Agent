@@ -62,13 +62,22 @@ def test_draft_web_article_deterministic_fallback(monkeypatch: pytest.MonkeyPatc
                 "source": "Wired AI",
                 "summary": "288 GB HBM3e per GPU. Cuts latency by 40%.",
                 "link": "https://wired.com/rubin",
-            }
+            },
+            {
+                "title": "WebsiteBench",
+                "source": "Hugging Face Papers",
+                "summary": "Agents fail 89.7% of stateful workflows. In a separate experiment providing traces increases its mean per-site",
+                "link": "https://huggingface.co/papers/1",
+            },
         ],
         fetch_context=False,
     )
     assert article["title"] == "NVIDIA Launches Rubin Accelerator"
+    assert article["is_tier3_fallback"] is True
     assert article["lead"]
     assert "Enterprise AI adoption increasingly rewards" not in str(article)
+    assert "increases its mean per-site" not in article["sections"][-1]["body"]
+    assert article["sections"][-1]["body"].endswith("stateful workflows.")
     assert len(article["takeaways"]) >= 1
 
 
@@ -118,3 +127,47 @@ def test_save_web_media_converts_and_keeps_square_aspect(tmp_path: Path) -> None
     assert saved.exists()
     with Image.open(saved) as out_img:
         assert out_img.size == (960, 960)
+
+
+def test_autonomous_quality_gate_skips_tier3_web_stub(monkeypatch: pytest.MonkeyPatch, tmp_path: Path) -> None:
+    from types import SimpleNamespace
+
+    import main as agent_main
+
+    img_file = tmp_path / "card.png"
+    img_file.write_bytes(b"fake")
+    webhook_calls: list[str] = []
+
+    fake_cfg = SimpleNamespace(
+        otel_exporter="none",
+        otel_service_name="test",
+        visual_engine="legacy",
+        agentic_visuals=False,
+        generate_carousel=False,
+        generate_video=False,
+        allow_tier3_web_publish=False,
+        validate_for_runtime=lambda **_kw: None,
+    )
+    monkeypatch.setattr(agent_main, "get_settings", lambda: fake_cfg)
+    monkeypatch.setattr(
+        agent_main,
+        "fetch_latest_news",
+        lambda **_kw: [{"title": "Story", "summary": "Short.", "link": "https://openai.com/s", "source": "OpenAI"}],
+    )
+    monkeypatch.setattr(agent_main, "curate_articles", lambda arts: arts)
+    monkeypatch.setattr(
+        agent_main,
+        "generate_image_metadata",
+        lambda _s: {"headline": "Story", "image_prompt": "abstract geometry", "category": "AI"},
+    )
+    monkeypatch.setattr(agent_main, "create_news_image", lambda **_kw: str(img_file))
+    monkeypatch.setattr(
+        agent_main,
+        "draft_web_article",
+        lambda _c: {"title": "Stub", "lead": "Stub", "sections": [], "is_tier3_fallback": True},
+    )
+    monkeypatch.setattr(agent_main, "post_to_make", lambda **kw: webhook_calls.append(kw["platform"]) or True)
+
+    agent_main._run_pipeline(selected_platforms=["LinkedIn"], is_autonomous=True)
+    assert webhook_calls == []
+

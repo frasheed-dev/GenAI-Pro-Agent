@@ -1,6 +1,8 @@
+import inspect
 import json
 import re
 import time
+from collections.abc import Callable
 
 from google import genai
 
@@ -37,13 +39,28 @@ def _call_gemini(prompt: str):
         contents=prompt,
     )
 
+_THINK_BLOCK_RE = re.compile(r"<think>[\s\S]*?</think>", re.IGNORECASE)
+
+
+def _strip_reasoning_blocks(text: str) -> str:
+    """Remove `<think>...</think>` reasoning blocks emitted by reasoning-tuned models."""
+    if not text:
+        return ""
+    cleaned = _THINK_BLOCK_RE.sub("", text)
+    # Also strip unclosed trailing <think>... if token limit truncated inside reasoning
+    if "<think>" in cleaned.lower():
+        cleaned = re.split(r"<think>", cleaned, maxsplit=1, flags=re.IGNORECASE)[0]
+    return cleaned.strip()
+
+
 def extract_text(response):
+    raw = ""
     try:
-        return response.text
+        raw = response.text or ""
     except ValueError:
         if response.candidates and response.candidates[0].content.parts:
-            return "".join([part.text for part in response.candidates[0].content.parts])
-        return ""
+            raw = "".join([part.text for part in response.candidates[0].content.parts])
+    return _strip_reasoning_blocks(raw)
 
 class LLMResponseWrapper:
     def __init__(self, text):
@@ -55,8 +72,15 @@ def is_prepayment_error(err_str):
     return any(k in err_lower for k in ["prepayment credits", "depleted", "billing", "quota", "resourceexhausted", "resource_exhausted", "402", "429"])
 
 
-def _openai_compatible_chat(url: str, token: str, model_id: str, prompt: str, extra_headers: dict | None = None):
-    """Call an OpenAI-compatible chat completions endpoint (GitHub Models, Groq, OpenRouter)."""
+def _openai_compatible_chat(
+    url: str,
+    token: str,
+    model_id: str,
+    prompt: str,
+    extra_headers: dict | None = None,
+    max_tokens: int = 2400,
+):
+    """Call an OpenAI-compatible chat completions endpoint (GitHub Models, Groq, NVIDIA NIM, OpenRouter)."""
     import requests
 
     headers = {
@@ -72,10 +96,10 @@ def _openai_compatible_chat(url: str, token: str, model_id: str, prompt: str, ex
         json={
             "model": model_id,
             "messages": [{"role": "user", "content": prompt}],
-            "max_tokens": 1400,
+            "max_tokens": max_tokens,
             "temperature": 0.4,
         },
-        timeout=30,
+        timeout=35,
     )
     if res.status_code >= 400:
         snippet = (res.text or "").strip().replace("\n", " ")[:240]
@@ -99,9 +123,36 @@ def _model_candidates(override: str | None, defaults: tuple[str, ...]) -> tuple[
     return (cleaned, *(m for m in defaults if m != cleaned))
 
 
-def generate_with_hf_fallback(prompt):
+def _accepts_kwarg(fn: Callable, kwarg: str) -> bool:
+    """Check whether `fn` accepts `kwarg` (keeps monkeypatched single-arg test lambdas working)."""
+    try:
+        sig = inspect.signature(fn)
+    except (TypeError, ValueError):
+        return False
+    return any(
+        p.name == kwarg or p.kind == inspect.Parameter.VAR_KEYWORD
+        for p in sig.parameters.values()
+    )
+
+
+def _passes_validator(res, validator: Callable[[str], bool] | None, label: str) -> bool:
+    """Return True if `validator` is None or `extract_text(res)` satisfies `validator`."""
+    if validator is None:
+        return True
+    try:
+        ok = bool(validator(extract_text(res)))
+    except Exception as exc:
+        print(f"[LLM Validator] {label} output rejected ({exc}); trying next candidate...")
+        return False
+    if not ok:
+        print(f"[LLM Validator] {label} returned malformed/truncated output; trying next candidate...")
+    return ok
+
+
+def generate_with_hf_fallback(prompt, *, validator: Callable[[str], bool] | None = None):
     """
     Tier-2 free LLM fallback router (GitHub Models -> Groq -> NVIDIA NIM -> OpenRouter -> Hugging Face).
+    Advances to the next model/provider if `validator` rejects a truncated or non-JSON response.
     Preserves function name for backward compatibility with existing callers/tests.
     """
     cfg = get_settings()
@@ -126,16 +177,16 @@ def generate_with_hf_fallback(prompt):
                     prompt,
                     extra_headers=gh_headers,
                 )
-                if res:
+                if res and _passes_validator(res, validator, f"GitHub Models ({model_id})"):
                     return res
             except Exception as ex:
                 print(f"[LLM Fallback] GitHub Models {model_id} notice: {ex}")
 
-    # 2b. Groq Free Tier (1,000+ req/day, €0/mo)
+    # 2b. Groq Free Tier (1,000+ req/day, €0/mo — prioritize deterministic Llama-3.3-70B ahead of reasoning models)
     if cfg.groq_api_key:
         groq_models = _model_candidates(
             cfg.groq_model,
-            ("openai/gpt-oss-120b", "llama-3.3-70b-versatile", "llama-3.1-8b-instant"),
+            ("llama-3.3-70b-versatile", "openai/gpt-oss-120b", "llama-3.1-8b-instant"),
         )
         for model_id in groq_models:
             try:
@@ -146,7 +197,7 @@ def generate_with_hf_fallback(prompt):
                     model_id,
                     prompt,
                 )
-                if res:
+                if res and _passes_validator(res, validator, f"Groq ({model_id})"):
                     return res
             except Exception as ex:
                 print(f"[LLM Fallback] Groq {model_id} notice: {ex}")
@@ -166,7 +217,7 @@ def generate_with_hf_fallback(prompt):
                     model_id,
                     prompt,
                 )
-                if res:
+                if res and _passes_validator(res, validator, f"NVIDIA NIM ({model_id})"):
                     return res
             except Exception as ex:
                 print(f"[LLM Fallback] NVIDIA NIM {model_id} notice: {ex}")
@@ -187,7 +238,7 @@ def generate_with_hf_fallback(prompt):
                     prompt,
                     extra_headers={"HTTP-Referer": "https://www.genai-pro.com", "X-Title": "GenAI Pro"},
                 )
-                if res:
+                if res and _passes_validator(res, validator, f"OpenRouter ({model_id})"):
                     return res
             except Exception as ex:
                 print(f"[LLM Fallback] OpenRouter {model_id} notice: {ex}")
@@ -208,12 +259,14 @@ def generate_with_hf_fallback(prompt):
                 res = client.chat_completion(
                     messages=[{"role": "user", "content": prompt}],
                     model=m,
-                    max_tokens=1024,
+                    max_tokens=1800,
                 )
                 if res and hasattr(res, "choices") and len(res.choices) > 0:
                     text_out = res.choices[0].message.content
                     if text_out:
-                        return LLMResponseWrapper(text_out)
+                        wrapped = LLMResponseWrapper(text_out)
+                        if _passes_validator(wrapped, validator, f"Hugging Face ({m})"):
+                            return wrapped
             except Exception as ex:
                 print(f"[LLM Fallback] HF model {m} notice: {ex}")
     return None
@@ -229,18 +282,36 @@ def is_unretryable_gemini_error(err_msg: str) -> bool:
         "403" in err_msg
     )
 
-def generate_with_retry(prompt, max_retries=5, delay=15):
+def _call_tier2_fallback(prompt: str, validator: Callable[[str], bool] | None):
+    if validator is not None and _accepts_kwarg(generate_with_hf_fallback, "validator"):
+        return generate_with_hf_fallback(prompt, validator=validator)
+    return generate_with_hf_fallback(prompt)
+
+
+def generate_with_retry(
+    prompt,
+    max_retries=5,
+    delay=15,
+    *,
+    validator: Callable[[str], bool] | None = None,
+):
     """Wraps the Gemini API call with exponential backoff retry logic and fast-fail auth/quota fallback handling."""
     with span("llm.generate", **{"llm.prompt_chars": len(prompt), "llm.max_retries": max_retries}) as sp:
-        return _generate_with_retry(prompt, max_retries, delay, sp)
+        return _generate_with_retry(prompt, max_retries, delay, sp, validator=validator)
 
 
-def _generate_with_retry(prompt, max_retries, delay, sp):
+def _call_generate_with_retry(prompt: str, *, validator: Callable[[str], bool] | None = None):
+    if validator is not None and _accepts_kwarg(generate_with_retry, "validator"):
+        return generate_with_retry(prompt, validator=validator)
+    return generate_with_retry(prompt)
+
+
+def _generate_with_retry(prompt, max_retries, delay, sp, *, validator: Callable[[str], bool] | None = None):
     global _gemini_disabled_for_run
     if _gemini_disabled_for_run:
         print("[LLM] Gemini disabled earlier in this run; routing directly to fallback tier...")
         sp.set_attribute("llm.fallback_reason", "gemini_disabled_for_run")
-        fallback_res = generate_with_hf_fallback(prompt)
+        fallback_res = _call_tier2_fallback(prompt, validator)
         if fallback_res:
             sp.set_attribute("llm.tier", "tier2_fallback")
             return fallback_res
@@ -249,6 +320,8 @@ def _generate_with_retry(prompt, max_retries, delay, sp):
     for attempt in range(max_retries):
         try:
             result = _call_gemini(prompt)
+            if not _passes_validator(result, validator, "Gemini"):
+                raise ValueError("Gemini output failed structural validator")
             sp.set_attribute("llm.tier", "gemini")
             sp.set_attribute("llm.attempts", attempt + 1)
             return result
@@ -259,7 +332,7 @@ def _generate_with_retry(prompt, max_retries, delay, sp):
                 print(f"⚠️ [LLM] Gemini Auth/Quota Error: {err_msg[:120]}...")
                 print("[LLM] Skipping retries and switching to Tier-2 fallback cascade...")
                 sp.set_attribute("llm.fallback_reason", "auth_or_quota")
-                hf_res = generate_with_hf_fallback(prompt)
+                hf_res = _call_tier2_fallback(prompt, validator)
                 if hf_res:
                     sp.set_attribute("llm.tier", "huggingface")
                     return hf_res
@@ -271,7 +344,7 @@ def _generate_with_retry(prompt, max_retries, delay, sp):
                 delay *= 2  # Exponential backoff
             else:
                 sp.set_attribute("llm.fallback_reason", "retries_exhausted")
-                hf_res = generate_with_hf_fallback(prompt)
+                hf_res = _call_tier2_fallback(prompt, validator)
                 if hf_res:
                     sp.set_attribute("llm.tier", "huggingface")
                     return hf_res
@@ -342,8 +415,15 @@ def curate_articles(articles, recent_headlines: list[str] | None = None):
     prompt += format_untrusted_block(lines)
         
     print("Asking Gemini to curate the articles...")
+
+    def _valid_curation_json(raw: str) -> bool:
+        m = re.search(r"\[.*?\]", raw.strip(), re.DOTALL)
+        candidate = m.group(0) if m else raw.strip()
+        arr = json.loads(candidate)
+        return isinstance(arr, list) and all(isinstance(x, int) for x in arr)
+
     try:
-        response = generate_with_retry(prompt)
+        response = _call_generate_with_retry(prompt, validator=_valid_curation_json)
         text = extract_text(response).strip()
         # Robustly extract JSON array using non-greedy regex to ignore conversational fluff or multiple arrays
         match = re.search(r'\[.*?\]', text, re.DOTALL)
@@ -807,8 +887,17 @@ def generate_image_metadata(post_content):
     )
     
     print("Asking Gemini to generate image metadata...")
+
+    def _valid_metadata_json(raw: str) -> bool:
+        cleaned = raw.replace("```json", "").replace("```", "").strip()
+        m = re.search(r"\{.*\}", cleaned, re.DOTALL)
+        obj = json.loads(m.group(0) if m else cleaned)
+        if isinstance(obj, list) and obj:
+            obj = obj[0]
+        return isinstance(obj, dict) and bool(obj.get("headline")) and bool(obj.get("image_prompt"))
+
     try:
-        response = generate_with_retry(prompt)
+        response = _call_generate_with_retry(prompt, validator=_valid_metadata_json)
         text = extract_text(response).strip()
         
         # Clean up markdown formatting if the LLM wrapped it
@@ -908,6 +997,17 @@ def draft_reel_script(curated_articles):
         return None
 
 
+def _trim_incomplete_trailing_sentence(text: str) -> str:
+    """Trim a mid-sentence character-truncated tail from RSS excerpts while keeping complete sentences."""
+    cleaned = re.sub(r"\s+", " ", (text or "")).strip()
+    if not cleaned or cleaned[-1] in ".!?\"'”":
+        return cleaned
+    last_end = max(cleaned.rfind(". "), cleaned.rfind("! "), cleaned.rfind("? "))
+    if last_end >= 15:
+        return cleaned[: last_end + 1].strip()
+    return f"{cleaned}."
+
+
 def _build_fallback_web_article(curated_articles: list[dict]) -> dict:
     """Clean, zero-slop deterministic web brief used when all cloud LLMs are unavailable."""
     lead_art = curated_articles[0] if curated_articles else {
@@ -918,26 +1018,26 @@ def _build_fallback_web_article(curated_articles: list[dict]) -> dict:
     }
     title = lead_art.get("title", "Generative AI Industry Update").strip()
     source = lead_art.get("source", "Primary Source").strip()
-    summary = re.sub(r"\s+", " ", lead_art.get("summary", "")).strip()
+    summary = _trim_incomplete_trailing_sentence(lead_art.get("summary", ""))
     meta = build_dynamic_image_metadata(f"{title}: {summary}")
 
     sents = [s.strip() for s in re.split(r"(?<=[.!?])\s+", summary) if len(s.strip()) > 15]
     dek = sents[0] if sents else f"Reported by {source}: {title}."
-    normalized_summary = summary
-    if summary.startswith(("These ", "This ", "The ", "A ", "An ", "It ", "They ", "Researchers ", "Engineers ", "Developers ", "Users ", "Companies ")):
-        normalized_summary = summary[0].lower() + summary[1:]
-    lead_para = (
-        f"According to {source}, {normalized_summary}"
-        if summary and summary.lower() != title.lower()
-        else f"{source} reported on {title}. Follow the primary source below for the full technical details."
-    )
+    if summary and summary.lower() != title.lower():
+        # Avoid broken "According to X, an early assessment of..." fragments when summary is a noun-phrase subtitle
+        if re.match(r"^(?:A|An)\s+\w+", summary):
+            lead_para = f"{source} published {summary[0].lower() + summary[1:]}"
+        else:
+            lead_para = f"{source} reports: {summary}"
+    else:
+        lead_para = f"{source} reported on {title}. Follow the primary source below for the full technical details."
 
     sections = []
     if len(sents) > 1:
         sections.append({"heading": f"Key Details from {source}", "body": " ".join(sents[1:])})
     if len(curated_articles) > 1:
         other = curated_articles[1]
-        other_sum = re.sub(r"\s+", " ", other.get("summary", "")).strip()
+        other_sum = _trim_incomplete_trailing_sentence(other.get("summary", ""))
         sections.append({
             "heading": f"Also in Today's Feed: {other.get('title', 'Related Story')}",
             "body": other_sum or f"Reported by {other.get('source', 'industry sources')}.",
@@ -959,6 +1059,7 @@ def _build_fallback_web_article(curated_articles: list[dict]) -> dict:
         "sections": sections,
         "takeaways": takeaways,
         "analyst_note": "",
+        "is_tier3_fallback": True,
     }
 
 
@@ -969,7 +1070,7 @@ def _sanitize_web_article(data: dict, allowed_links: list[str]) -> dict:
     for sec in data.get("sections", []):
         if isinstance(sec, dict) and sec.get("body"):
             sections.append({"heading": clean(sec.get("heading", "")), "body": clean(sec["body"])})
-    return {
+    out = {
         "title": clean(data.get("title", "GenAI Pro Brief")),
         "dek": clean(data.get("dek", "")),
         "lead": clean(data.get("lead", "")),
@@ -980,6 +1081,9 @@ def _sanitize_web_article(data: dict, allowed_links: list[str]) -> dict:
         "analyst_note": clean(data.get("analyst_note", "")),
         "image_query": clean(data.get("image_query", ""))[:60],
     }
+    if data.get("is_tier3_fallback"):
+        out["is_tier3_fallback"] = True
+    return out
 
 
 @traced("pipeline.draft_web_article")
@@ -1039,8 +1143,18 @@ def draft_web_article(curated_articles: list[dict], *, fetch_context: bool = Tru
     )
     prompt += format_untrusted_block(source_blocks)
 
+    def _valid_web_article_json(raw: str) -> bool:
+        cleaned = raw.strip().replace("```json", "").replace("```", "").strip()
+        m = re.search(r"\{.*\}", cleaned, re.DOTALL)
+        obj = json.loads(m.group(0) if m else cleaned)
+        if not isinstance(obj, dict) or not str(obj.get("title", "")).strip():
+            return False
+        has_lead = bool(str(obj.get("lead", "")).strip())
+        secs = [s for s in (obj.get("sections") or []) if isinstance(s, dict) and str(s.get("body", "")).strip()]
+        return has_lead and len(secs) >= 1
+
     try:
-        response = generate_with_retry(prompt)
+        response = _call_generate_with_retry(prompt, validator=_valid_web_article_json)
         text = extract_text(response).strip().replace("```json", "").replace("```", "").strip()
         match = re.search(r"\{.*\}", text, re.DOTALL)
         if match:

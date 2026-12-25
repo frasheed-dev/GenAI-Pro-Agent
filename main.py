@@ -136,24 +136,43 @@ def _run_pipeline(selected_platforms=None, is_autonomous=AUTONOMOUS_MODE):
         print("\n❌ CRITICAL ERROR: Failed to generate universal image metadata from Gemini. Aborting to prevent Make.com errors (scenario requires image).")
         sys.exit(1)
     
-    # --- Stage 3.8: Unified Web Hub Brief (run BEFORE social so posts link directly to genai-pro.com) ---
+    # --- Stage 3.8: Unified Web Hub Brief (prepared BEFORE social so posts link directly to genai-pro.com) ---
     print("\n[Stage 3.8] Drafting full web brief for genai-pro.com...")
     web_article = draft_web_article(curated)
+    if is_autonomous and web_article.get("is_tier3_fallback") and not cfg.allow_tier3_web_publish:
+        print(
+            "\n⚠️ [Quality Gate] All cloud LLMs failed structured web brief generation (Tier-3 stub). "
+            "Skipping autonomous publish this cycle to protect genai-pro.com editorial quality "
+            "(set ALLOW_TIER3_WEB_PUBLISH=true to override)."
+        )
+        return
+
     feed_entry = build_feed_entry(web_article, curated)
     web_media_source = clean_bg_path if (clean_bg_path and os.path.exists(clean_bg_path)) else image_path
     web_media = fetch_pexels_photo(web_article.get("image_query") or web_article.get("title", ""))
-    if not web_media and web_media_source and is_autonomous:
-        web_media = save_web_media(web_media_source, feed_entry["slug"], alt=feed_entry["title"])
-    if web_media:
-        feed_entry["media"] = web_media
     web_article_url = f"https://www.genai-pro.com/articles/{feed_entry['slug']}"
-    if is_autonomous:
-        feed_path = publish_to_web_feed(feed_entry)
-        print(f"✅ Published web brief '{feed_entry['slug']}' to {feed_path}")
-    else:
+
+    if not is_autonomous:
+        if web_media:
+            feed_entry["media"] = web_media
         os.makedirs("drafts", exist_ok=True)
         draft_feed_path = publish_to_web_feed(feed_entry, feed_path="drafts/published_feed_draft.json")
         print(f"🛡️ Saved draft web brief '{feed_entry['slug']}' to {draft_feed_path}")
+
+    web_feed_persisted = False
+    failed_platforms: list[str] = []
+
+    def _persist_live_web_feed_once() -> None:
+        nonlocal web_feed_persisted, web_media
+        if web_feed_persisted:
+            return
+        if not web_media and web_media_source:
+            web_media = save_web_media(web_media_source, feed_entry["slug"], alt=feed_entry["title"])
+        if web_media:
+            feed_entry["media"] = web_media
+        feed_path = publish_to_web_feed(feed_entry)
+        web_feed_persisted = True
+        print(f"✅ Published web brief '{feed_entry['slug']}' to {feed_path}")
 
     # --- Platform Posting Loop ---
     for platform in platforms:
@@ -170,8 +189,9 @@ def _run_pipeline(selected_platforms=None, is_autonomous=AUTONOMOUS_MODE):
         # Check if generation actually succeeded
         if not post_content or "Error generation failed" in post_content:
             print(f"\n❌ CRITICAL ERROR: Post preparation failed for {platform} (LLM drafting issue).")
-            print(f"Aborting the entire process to prevent sending incomplete payloads to Make.com. Reason: {post_content}")
-            sys.exit(1)
+            print(f"Skipping {platform} to prevent sending incomplete payloads to Make.com. Reason: {post_content}")
+            failed_platforms.append(platform)
+            continue
         
         # 5. Publish / Draft Mode
         if is_autonomous:
@@ -182,12 +202,12 @@ def _run_pipeline(selected_platforms=None, is_autonomous=AUTONOMOUS_MODE):
             
             if success:
                 print(f"Post payload successfully handed off to Make.com for {platform}!")
+                _persist_live_web_feed_once()
                 for article in curated:
                     mark_as_published(article["link"], platform.lower())
             else:
                 print(f"\n❌ CRITICAL ERROR: Make.com Webhook failed to process or upload image for {platform}.")
-                print("Aborting further platform posting to prevent cascading scenario crashes.")
-                sys.exit(1)
+                failed_platforms.append(platform)
                 
         else:
             print(f"\n[Stage 5] 🛡️ APPROVAL MODE: Saving draft locally for {platform}...")
@@ -204,6 +224,10 @@ def _run_pipeline(selected_platforms=None, is_autonomous=AUTONOMOUS_MODE):
             print(post_content)
             print("\n---------------------\n")
             print(f"If you approve this, you can manually copy/paste it to {platform}!")
+
+    if failed_platforms:
+        print(f"\n❌ Pipeline finished with platform failures: {', '.join(failed_platforms)}")
+        sys.exit(1)
     
     print("\nTo allow me to post automatically next time, set AUTONOMOUS_MODE=True in your .env file.")
 

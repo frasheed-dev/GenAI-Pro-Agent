@@ -190,3 +190,48 @@ def test_generate_with_hf_fallback_uses_nvidia_nim_with_override(monkeypatch: py
     assert calls == [
         ("https://integrate.api.nvidia.com/v1/chat/completions", "nv-test-key", "custom/nemotron-test")
     ]
+
+
+def test_extract_text_strips_reasoning_think_blocks() -> None:
+    wrapped = llm_processor.LLMResponseWrapper('<think>\ninternal reasoning\n</think>\n{"ok": true}')
+    assert llm_processor.extract_text(wrapped) == '{"ok": true}'
+
+    unclosed = llm_processor.LLMResponseWrapper('{"ok": true}<think>truncated reasoning')
+    assert llm_processor.extract_text(unclosed) == '{"ok": true}'
+
+
+def test_generate_with_hf_fallback_rejects_truncated_json_and_advances(monkeypatch: pytest.MonkeyPatch) -> None:
+    import json
+    from types import SimpleNamespace
+
+    calls: list[str] = []
+    fake_cfg = SimpleNamespace(
+        github_token="gh-test",
+        github_model="openai/gpt-4.1-mini",
+        groq_api_key="groq-test",
+        groq_model="llama-3.3-70b-versatile",
+        nvidia_api_key=None,
+        nvidia_model=None,
+        openrouter_api_key=None,
+        openrouter_model=None,
+        hf_token=None,
+        hf_model=None,
+    )
+
+    def fake_chat(_url: str, _token: str, model_id: str, _prompt: str, **_kwargs):
+        calls.append(model_id)
+        if model_id != "llama-3.3-70b-versatile":
+            return llm_processor.LLMResponseWrapper('{"title": "Truncated mid-json')
+        return llm_processor.LLMResponseWrapper('{"title": "Complete JSON"}')
+
+    monkeypatch.setattr(llm_processor, "get_settings", lambda: fake_cfg)
+    monkeypatch.setattr(llm_processor, "_openai_compatible_chat", fake_chat)
+
+    res = llm_processor.generate_with_hf_fallback(
+        "draft json",
+        validator=lambda raw: isinstance(json.loads(raw), dict) and "title" in json.loads(raw),
+    )
+    assert res is not None
+    assert json.loads(llm_processor.extract_text(res))["title"] == "Complete JSON"
+    assert "llama-3.3-70b-versatile" in calls
+    assert len(calls) == 4  # 3 GitHub model candidates rejected -> succeeded on Groq primary

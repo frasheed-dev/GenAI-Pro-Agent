@@ -65,6 +65,8 @@ jobs:
         run: uv run --no-sync python main.py
 
       - name: Commit State Tracking
+        # Commit any partial platform state + web feed if at least one platform published before a failure
+        if: always()
         run: |
           git config --local user.name "github-actions[bot]"
           git config --local user.email "github-actions[bot]@users.noreply.github.com"

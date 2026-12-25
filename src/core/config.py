@@ -108,6 +108,7 @@ class Settings(BaseSettings):
     generate_video: bool = Field(default=False, alias="GENERATE_VIDEO")
     generate_carousel: bool = Field(default=False, alias="GENERATE_CAROUSEL")
     agentic_self_critique: bool = Field(default=True, alias="AGENTIC_SELF_CRITIQUE")
+    allow_tier3_web_publish: bool = Field(default=False, alias="ALLOW_TIER3_WEB_PUBLISH")
 
     # Visual engine: "legacy" (Pillow compositor) or "animated" (HTML/SVG -> Playwright -> FFmpeg)
     visual_engine: Literal["legacy", "animated"] = Field(default="legacy", alias="VISUAL_ENGINE")
