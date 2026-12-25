@@ -1,8 +1,59 @@
 {
   "version": 1,
   "site": "https://genai-pro.com",
-  "updated_at": "2026-12-25T16:56:00.925492+00:00",
+  "updated_at": "2026-12-25T23:37:03.613784+00:00",
   "articles": [
+    {
+      "id": "2026-12-25-nvidia-open-sources-nano-code2video-agent-that-builds-3d-scenes-from-cod",
+      "slug": "2026-12-25-nvidia-open-sources-nano-code2video-agent-that-builds-3d-scenes-from-cod",
+      "published_at": "2026-12-25T23:37:03.597735+00:00",
+      "title": "Nvidia open-sources nano-code2video agent that builds 3D scenes from code",
+      "dek": "The new tool creates editable Blender assets from prompts, cuts token usage by two‑thirds and is available on GitHub.",
+      "lead": "Nvidia released an open‑source agent called nano‑code2video that translates code into fully editable 3D scenes. In a rally‑racing demo the system built a Blender car, simulated tire physics and rendered mud being wiped off the windshield. A built‑in “nano‑skill” reduces token consumption and spending by more than half while keeping video quality intact.",
+      "category": "AI AGENTS",
+      "tags": [
+        "Nvidia",
+        "code2video",
+        "GPT-6.3 Astra",
+        "Blender",
+        "open source"
+      ],
+      "read_minutes": 2,
+      "sections": [
+        {
+          "heading": "",
+          "body": "The Nvidia team, led by Yukang Chen, paired the nano‑code2video agent with the publicly available GPT‑6.3 Astra model. The combined system generated a rally‑car scene in Blender that included a detailed chassis, realistic tire friction, and a dynamic water‑wipe effect on the windshield. According to the authors, the visual fidelity matches the rally video OpenAI showed when unveiling its unreleased GPT‑Ada model.\n\nProduction required 515 parallel agents running for 33 hours. During that window the agents processed 6.28 billion tokens, incurring a compute bill of $4,518.60. The new nano‑skill, which operates from the first line of code, rewrites prompts to be as concise as possible, delivering the same output while slashing token consumption by 69 % and overall spending by 53 %. Code length shrank by 51 % without degrading the rendered video."
+        },
+        {
+          "heading": "",
+          "body": "From an engineering perspective the biggest trade‑off is raw compute versus token efficiency. The demo’s $4.5 k cost illustrates that even with aggressive token pruning, large‑scale video generation remains resource‑intensive. Teams considering adoption must weigh the upfront hardware budget against the long‑term savings from leaner prompts.\n\nThe open‑source release invites the community to extend the nano‑skill to other 3D pipelines and to experiment with alternative language models. Future work will likely focus on reducing the agent count needed for a single render and on tighter integration with asset‑management tools, which could make on‑demand 3D content generation viable for game studios and visual effects houses."
+        }
+      ],
+      "takeaways": [
+        "nano‑code2video generates editable 3D assets directly from code; the rally demo produced a complete car model with physics in Blender.",
+        "The demo ran 515 agents for 33 hours, consumed 6.28 billion tokens and cost $4,518.60 in compute.",
+        "The always‑on nano‑skill trims token usage by 69 %, cuts actual spend by 53 % and reduces code size by 51 % versus the prior Nanolize workflow.",
+        "Both the nano‑skill and the surrounding framework are released on GitHub, extending Nvidia’s Nanolize code‑optimisation project."
+      ],
+      "analyst_note": "",
+      "sources": [
+        {
+          "name": "The Decoder",
+          "title": "Nvidia's open-source nano-code2video agent turns code into editable 3D scenes",
+          "url": "https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/"
+        },
+        {
+          "name": "Hugging Face Papers",
+          "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+          "url": "https://huggingface.co/papers/2612.41450"
+        }
+      ],
+      "media": {
+        "url": "https://raw.githubusercontent.com/frasheed-dev/GenAI-Pro-Agent/main/data/media/2026-12-25-nvidia-open-sources-nano-code2video-agent-that-builds-3d-scenes-from-cod.jpg",
+        "type": "image",
+        "alt": "Nvidia open-sources nano-code2video agent that builds 3D scenes from code"
+      }
+    },
     {
       "id": "2026-12-25-hugging-face-launches-3dgameagentbench-to-stress-test-coding-agents",
       "slug": "2026-12-25-hugging-face-launches-3dgameagentbench-to-stress-test-coding-agents",
