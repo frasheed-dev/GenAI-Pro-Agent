@@ -7631,7 +7631,12 @@
         "source": "The Verge AI",
         "published_date": "2026-12-24T13:08:03+00:00",
         "discovered_at": "2026-12-24T16:54:00.186856+00:00",
-        "status": "PENDING"
+        "status": "PUBLISHED",
+        "publish_history": {
+            "facebook": "2026-12-25T16:56:05.955259+00:00",
+            "linkedin": "2026-12-25T16:56:11.075041+00:00"
+        },
+        "updated_at": "2026-12-25T16:56:11.075052+00:00"
     },
     "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky": {
         "title": "The night sky is not your server farm",
@@ -7890,5 +7895,276 @@
             "linkedin": "2026-12-25T03:34:07.992108+00:00"
         },
         "updated_at": "2026-12-25T03:34:07.992115+00:00"
+    },
+    "https://news.google.com/rss/articles/CBMinAFBVV95cUxNU2RRZlBoVWt1VllULW5TN1BPNDZXX3RTRjd6eVJyVDRzMl9GMmtwS01XRFlxWi1ESTN1cERFWlFKSFZVdlkyREdKbGlCYVdLV3VIVUcyNTNTLW5Ub2NVZXQ1VWt5VEdyRGVQZWJnbmVKOVVfYmw5VGlDVHVfTXNIWTA4WW1SSTJ1NjZCeThnRVF5V2Z3X0tDejZQMEk?oc=5": {
+        "title": "Pope Leo issues Christmas 'wake-up' call over AI and global wars",
+        "source": "Reuters",
+        "published_date": "2026-12-25T14:13:51+00:00",
+        "discovered_at": "2026-12-25T16:55:42.848967+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUXlpZnZhNmZpM3ZBTmFydzMxeW94SXVjWTRTXzg3dHF4ZkFXOUZTd190d0FfYlFZWURORWRoNUVIWUdGMnV0a29GWkRWcE12YXlteDdSZjlaTGVEc2F3RVNMVzA3SEpRc2d4Z3dfZ19sOHRTUk55MXcxV0E1am9jdkhuMG1HTjVQc2tadGl6NGFjRHV0Z25Nb29wVUlncUxDSUk4bGlidk5LdW9UakhWdWN6LVFIX3J1?oc=5": {
+        "title": "South Korea says suspected AI hack exposes data of 860,000 travellers",
+        "source": "Reuters",
+        "published_date": "2026-12-25T06:37:13+00:00",
+        "discovered_at": "2026-12-25T16:55:42.848978+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTE9sNjRRUHZ0RjR3cURnT20wa1ptRGQ0WS1nLUxuQnB4R0wtS21TYlVUb3dBRG5IcDZTWVhTbnBlSHBxQWVjZGFZUVJyckVJaFVHbnRReFBfazk3UldseDBncjFUNzRVemxqbjdKSVdRUi03YnhlcmxzZUt1d3VxWUQ2RVlwc1p5S1FxeHNZTTdIQ3FqWEV0a3BmaGJOaFNJNS1fU19jbTgtTDlMVW5GdjdqMVc?oc=5": {
+        "title": "King Charles warns AI must not eclipse humanity in Christmas message",
+        "source": "Reuters",
+        "published_date": "2026-12-25T15:42:49+00:00",
+        "discovered_at": "2026-12-25T16:55:42.848982+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMixwFBVV95cUxOb3BBVmdUQUFIX3NvSWJWbk5PeDhEd2R0Vm5YVHBsNVBhWGZfdjV0UEhqMVJzcW5xZkkxd1ktZ1lDLVlQXzRzOTZqUTFqVng4S3dPUTF5ZENiUXllbGQzOXYxYlIwcXQzYm4xVDJjNEZEUE5Sb0NuVGhHM0kzNy1kaG1kb3Q0VVdKTUxEdUZ3cTl2a2JVelRaOFhVNnNtZkNvSDBaVkhuY0lPMHViY05ZcmJnTktjNlZzeU5tWlpLWWYwaWRMYXJV?oc=5": {
+        "title": "What has Trump said on bill passed by Congress to restrict China's access to AI chips?",
+        "source": "Reuters",
+        "published_date": "2026-12-25T06:09:28+00:00",
+        "discovered_at": "2026-12-25T16:55:42.848985+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMikAFBVV95cUxQN2VDUjMzRWo0VEdvRWRaUlJITnA3OGlGVG1yM0lCQm9ibThtR3B5a0kwdHlrNlJlZ2dKVXJnZnN5YUJqOEp4RkdqdUNWM1RNV3JOaEE3cmNsd25qVlhQRk1uY3JTd3AwaGVndXRmNDFleEZ6TExNYlZsWVVHOTBsTnczWWlrNzdLQnJxbEM2aDE?oc=5": {
+        "title": "EQT-backed AI services firm Straive files for IPO in India",
+        "source": "Reuters",
+        "published_date": "2026-12-25T14:29:35+00:00",
+        "discovered_at": "2026-12-25T16:55:42.848992+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMijwFBVV95cUxPdjVLeUx4QVB5eVFFQXRscGdfSHJMNEpYYzMtOTZ3NHlCMDhuWG01TV9qLUFhR2RnNFlmbU0zX2o4SnJXVGh0d0dXTkVVMEhPWmJPQ0hWaG1qc21qQ3IyVzZ4UHJIbWRSVjlCMXR1OVA0UkpERndmdFhFUzY2MHhlMjBPSEdRVmdjYjBoRFN1dw?oc=5": {
+        "title": "PODCAST: Chips bill, Nike and holiday 'wellness' shopping",
+        "source": "Reuters",
+        "published_date": "2026-12-25T08:41:07+00:00",
+        "discovered_at": "2026-12-25T16:55:42.849004+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRzdWclU2UFVaTkNYUHBBMDZTZ3k5N2hISlpTa19ib0tDMDFpVUxIUE95eFNONWJuZnk2NEFuZDdrZFpmdWFMek9xUGxucnUxckJ0R2swMnFyY0tSVjRWdUJvcERjelczMWt6NU5VbXNKUFJOYWFCaHg5VllRR3VYdVhLUFdIVlc0NnBaRFhseGdUWkp6NVdpcGNaSzQ2Q0tzbWVHOGtLQndVVm42bm03c3EwTkFQZ00?oc=5": {
+        "title": "Australia's east coast battered by rare Christmas Day storms",
+        "source": "Reuters",
+        "published_date": "2026-12-25T07:45:43+00:00",
+        "discovered_at": "2026-12-25T16:55:42.849013+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZTR2TWtnVjZSYl9LVWNleTNaSkxCaUVmWkExUmg0Q3NGSHlkb010eV9jN19CUGktckJwZndsYW1aNjVKM3JFdnhic3YzN3lQWGIyMkR5ZUkwaDBrcDVqUjdIVUpNUF9mWEttc0dqanBPT0ZEQ0xmb21fN2hidzQyRXhscjB1T1pQRWF4RGl6X2htdEVqV1BlY2ZFbG5BcGtzUG1DRVUxVkJDTEdLX0k5ZjdrMk5OWHdIQXRSYTRvc1B6QVVFUjFJ?oc=5": {
+        "title": "Kenya declares end of Ebola outbreak after 42-day countdown",
+        "source": "Reuters",
+        "published_date": "2026-12-23T11:48:48+00:00",
+        "discovered_at": "2026-12-25T16:55:42.849019+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUkhheW93cDJ5MEZyRVA2TVRRRndNV2w0emd2UldJdTR2RnZCeXFvZjJ4NHFnMUYwNUd6aHRselhib2VNQjRvX1ZfRFRKeUdmR2w4T3NQZldWVFpjMGNMMUI2dDl6LUM4elRXQUJITy0xNFlNd2VuYW5VNVdiUXB4TUdSY3JCSXh0bnBBZ0NvTzVGeWFIWVFfcUtFeDNfM2hFNFV3bE41MFdkeGYtTDA5Zy1qbw?oc=5": {
+        "title": "PODCAST: Trade truce extension, rare earths and Russia-Ukraine Christmas ceasefire",
+        "source": "Reuters",
+        "published_date": "2026-12-25T07:35:36+00:00",
+        "discovered_at": "2026-12-25T16:55:42.849023+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbDIyeXhiQkVOaVJUUWlUaDVNaXI0MUZ6X1NDa2h1dG9ITTVVcExiU2I1dldnSWw3LVRsMGlSNDVncjFqazUtZUlfVi16anh0WTZFRU9wWGlfek04Q21kWTNQU1NaNDFxblhsWFRTZDRMYi1UdlpGUk9wZUFUUEh5SEFRcEdtVEFpVGJWVFAydlk2WEpCUks2NU9rNUY?oc=5": {
+        "title": "Pope Leo, on Christmas Eve, appeals for unity in 'complicated' world",
+        "source": "Reuters",
+        "published_date": "2026-12-25T03:03:01+00:00",
+        "discovered_at": "2026-12-25T16:55:42.849027+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVEhNMWZQUzhuQmpDSHVlT0dPYXNWMW5maTJzRllDWjhIekw2SGdSTnJ0MElXVTZHZEFCaVFtRldRVDVLTUxtZkZiX0FvUlBYU1NESGFWQTdNcUVnS3dWVEJyeGtTNUZQbzlTSTJaaEhEOXl2UzZFWXgwUDBTQmlWRlBwNTZSYld6YnJFbzVGNUkwNjh2UXFablRmbF9RejBERWZuTDhhMXRNZHU5eDBOVGc4NWhvT3BqdnFldVdlZXU4VzQ?oc=5": {
+        "title": "Abu Dhabi's IRH Global Trading to invest $1.25 billion in energy unit of India's Essar",
+        "source": "Reuters",
+        "published_date": "2026-12-23T13:45:43+00:00",
+        "discovered_at": "2026-12-25T16:55:42.849030+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbGhxRUxxY1BxaTNjS2Z6Q1FMN0ZFZ0F2b1NLQ3ZuSU04RnRhN3BuUFdCYXVaR0k1ZDNNeXJKTV9tZHNfdHlpbGlrdnF2aWM0bi1xZmg5eGtQaC0zMW5qdmNpSnczeGFHT0xVNTBUNFEwV0lRaHlUaHNwbk1hWUp4dlVRLXRocFZ0Z09TWDZPVFZLRVNkcmVhUGoxdnduOTdwT19aQ3BhWHBQQ0o2UFBZdg?oc=5": {
+        "title": "US core capital goods unexpectedly fall in November",
+        "source": "Reuters",
+        "published_date": "2026-12-23T14:01:43+00:00",
+        "discovered_at": "2026-12-25T16:55:42.849034+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOYXE2cGxnNnJvYWVleDlQc0prUDRyNnNQRF9ZT0d2YWRtRTZBaDQ2dkJZNGZtM2J2YVpMNjQwSW9ZdEdmb1N2VlVCSkVxVDlxdFJCUDNLNjJDN2Vrc284LU9xQkdUdEVsUTU1ZnZVdFY0bFotdG5uOXV0a1JwTUl6VFBkWEdnQW82Q2ZpcGczd3dqb0lxc3JyTzFmV3hiYzk1N3I2aUUwSXFfdw?oc=5": {
+        "title": "France free of bird flu, minister says",
+        "source": "Reuters",
+        "published_date": "2026-12-24T10:43:47+00:00",
+        "discovered_at": "2026-12-25T16:55:42.849037+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiygFBVV95cUxPdlFRWmI4V1ZFMUtCR0RMcEgyNWdzMDBndnZwbjhqTGNqMjNmRFdPQl9oMGYwRVBtMTdSaGU3T2NTckFHREVyOEUwa3lUa0NjeTlRa0RNWTl3bjlNWktwRlJwQ2g3bDBqNXRhRnE0NjVwS25BS2Y5NDNTWWdGUW85ODlZNk1ZRjA1QnI0a0d4bjJwSTBJUmtJSHpDNExqcTNHQnBXSU1VcGdIdkV0RlV2VDNvWVJHNDBNQXRiWHNuRmxrVWtRTEZsN3pR?oc=5": {
+        "title": "China's Huayou Cobalt unit in advanced talks to buy Andrada Mining for $322 million",
+        "source": "Reuters",
+        "published_date": "2026-12-24T08:17:22+00:00",
+        "discovered_at": "2026-12-25T16:55:42.849041+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMizgFBVV95cUxPY2d3Z0hZZ3pYaE1mRGh2b3lXeE5VdjcyZmJLUGNIcUh5MjFZbUtIak04SGtteEZNT29hN3BKQ2lpMU81b0NTMTRLVjBBcnB4UmJram1sbl9wR1dBeXdfZmNneXYzUzlsTnlHckFuTTd2eVdCUjF3YjNCWGJkVGNWVTlBenpJX0pEMUxOREFQRWdROGdwWHUxOE43VmtpaU5KQWJaOVhHNUVOTGlnb3FhblBwQlFsMUxMQnlkM09xUmY1Q2VERmVEOVVPSVFtdw?oc=5": {
+        "title": "Entity backed by UAE's Zayed Al Nahyan divests stake in Trump-backed crypto venture, WSJ reports",
+        "source": "Reuters",
+        "published_date": "2026-12-23T17:57:05+00:00",
+        "discovered_at": "2026-12-25T16:55:42.849045+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMitgFBVV95cUxOM19oX1dmX09sMGFhQnczeEhsNHpIVFlQTUd4MWtLSzAwcjVwMDdjekh4NDg0Rk8yZExmQjhkcHZYcDFpOF9tNHJwOTFsNXJvUDlNRHhiNlNnMUVFRXRJNDJ6VzBaUFNqZGd1YVNDTklILW10Vy1zeUR4dzBrSldHSm8wcUxyVjlBcUltb0Y0cVA1Y0t5c04wT3FpMFhKTER5Yi1MVktaVjV4MVFvQXluLWJkZS1Odw?oc=5": {
+        "title": "Ukraine ready to extend ceasefire past holidays, Zelenskiy tells Axios",
+        "source": "Reuters",
+        "published_date": "2026-12-23T23:48:04+00:00",
+        "discovered_at": "2026-12-25T16:55:42.849048+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQUzlPTWdiVTZHSHRwSklCQkdnU0VoV0EycVl2YmxkLUdqV2dQM3FVWVJhbTVDWl9MWmNDZzE1S3BqZ1NsM3ZKNkh3MDU4cEpob1VZbWZDT3N6cGlTVnYxdldIY3JiOUg4RmRCTnUzWGNDaE5BeC1xeVBkN0JTcWZTSWVmd1pzS3FBVTZ6cXh3UVM1LXhoYllNOUJGSnM3aWNpQ2Q1N0J0bjFwOGlpWGpudmdCajA0RUhsOTIwWEFiNC14UXpWTE95SHMzTjN2MWlq?oc=5": {
+        "title": "'Moscow's Eiffel Tower' faces uncertain future as restoration plan divides experts",
+        "source": "Reuters",
+        "published_date": "2026-12-23T07:06:00+00:00",
+        "discovered_at": "2026-12-25T16:55:42.849051+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSmhvUjJfVXFzRlVUam41U3RKX2dxbGUtcEpfcm5pWURBN25ULVNuQnJsb29kdjU5QU1iTlEwTWVRbHB1a1psTU9pczBkNFJWeUhJcnRvVVBFaWlmVW5nNUxDSkZhT3dRM2hMM1NOV3c4cm5FZ0RXR2ppUGVINXNFZ3pVX0ZEVFZSSGtvRndHRHN1SHFwVVF5OWZDNlBnMEN3S0pSeUtzUHhFNXdQLVJrX0hlWQ?oc=5": {
+        "title": "Clint Eastwood has died, aged 96, New York Times reports",
+        "source": "Reuters",
+        "published_date": "2026-12-23T01:47:00+00:00",
+        "discovered_at": "2026-12-25T16:55:42.849055+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiowFBVV95cUxONi1XY090WFE4a3hsNlVCU2t3b0wzaGFKNGZRYWZsVWd1bk5sZWRxVXNudWQ1RE1LZEJuTjNJbEUwQVZfYTB5NzdMMENOZlpRc3M0NFp2emRjVTJiUHJoa2RKd3gzVHFiNDQ5YV9tYnVpYkV3dm9ldlhSamVjLUpmRFdNSWk0LTBmSDk4WUdpUGdKaDR5NE9vb0gzS3lydTM1SFFv?oc=5": {
+        "title": "Death toll from landslide in southern Peru climbs to 64",
+        "source": "Reuters",
+        "published_date": "2026-12-24T19:48:19+00:00",
+        "discovered_at": "2026-12-25T16:55:42.849059+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdnpVVWJ2ZFVMa1dLUDVPTnl0ZFItSDVJY3YxdnVfZTh3Vzk3ODBFQ0xEYTlQd2FGR2JQZjBTNTlWSzhPbzk3SXdXS056TlVVMENDS0hTVUktMThsNGgwblg5cGl3UDlReTFydVhNU0FZd1hRbVZQQ2lzNnVHZFdCZzRvaWttMVY0eVk4UHAxVmEyd1lIRHJKRGF3Y2F4QVE1YkFsNA?oc=5": {
+        "title": "Two dead in Ukrainian drone strikes on Russia, governors say",
+        "source": "Reuters",
+        "published_date": "2026-12-24T06:18:05+00:00",
+        "discovered_at": "2026-12-25T16:55:42.849062+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQbGxqSXhIWUZ6eGJwRzgzY1JIUy1EQ1VzXzVLNmhGR08xYnFEM1QzRlM4bjcwaW8tNzJZM1l3a3phdVk1d2lpNmNtcHo0OWJVN040V2o1SS1fWDdQU1J5QWhCd0ZnSmQ4bkZfckE0ckFRWm9kMTdyZU5LaWZaNVpsa1lZZEl2Wlh4aEN6NEY2NjA4Um5Mdk0zOS1mMUYxMWJDS0oyVW8wYzVjc0tLS3hPcGkzb244b3ExOXU5Q19IWHBMUFV3N0tYeA?oc=5": {
+        "title": "Tesla delivers first Cybercab to private customer amid US scrutiny",
+        "source": "Reuters",
+        "published_date": "2026-12-23T18:11:14+00:00",
+        "discovered_at": "2026-12-25T16:55:42.849065+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiswFBVV95cUxPaTUyTTZQRHpKZDlPVndvWURFRmt3cktaWTRxZEpveGxxdUcyZTBUR0g5VXpaeE1QZk5MSjRHa21RMWphMTE5VF9BOVNOMGtsRURtY0w3Z2RjOUZWRGxMeG5xVzcyMi1fTlFjeEtmRFhrZDVDUno1ejFkd214S2F5T2ZDSFdyRXJ4VWhfSUpjTEk0LXFPYnBPTnpyS2VhZWxHcDVlTktHV0FwQXZuRGludWE4dw?oc=5": {
+        "title": "Five facts about the American Red Cross headquarters building in Washington",
+        "source": "Reuters",
+        "published_date": "2026-12-22T17:36:00+00:00",
+        "discovered_at": "2026-12-25T16:55:42.849067+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMivgFBVV95cUxQOGJBRGJvVVQ0YXRpX2p1Umo4UFdDMkRMZlI4aTJiMDdpX2tiLW9yNEhPcVBHSm1oMlAwdlM5alR5NUZhZXdHYTJxMzNFZlpDQWg1UTlEWHc3NUg3UHVxLW8zbm1QNURtSkV4bHppTzJFTDZ2RXhHNTRQQ0ZLbDMtWl91Z3NuNVVxMkxZZXdzOHlhMENybWYwUmJrSkxvY3dEVDg4N2tvNEhaNGFDS2M3Y3RDRmdxYmIxZ29uT2Vn?oc=5": {
+        "title": "Astronauts conduct 6 hour spacewalk in bid to repair critical space station cooling system",
+        "source": "Reuters",
+        "published_date": "2026-12-25T08:17:08+00:00",
+        "discovered_at": "2026-12-25T16:55:42.849070+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQzdmdmxhOWVXdzgzZWpBQnNBSllUWVRCTVBZOTk3eF9mMjA1elVpTTlQZHZiU0ZNN01CRE1pSDVTYndndjRQMk9BSzN3YnpPTzd4cGg3U0E4RUZpb1pwdk5TUkVRdHZpZjRXLTROeWxaUGlpSzhYZ183d2Y1dS0xRHFPYl9qaDhGNmg3eVJNVlA1UmxBMmpwZ1pWY25NWHN5dnFR?oc=5": {
+        "title": "Death toll from landslide in southern Peru climbs to 54",
+        "source": "Reuters",
+        "published_date": "2026-12-23T18:39:43+00:00",
+        "discovered_at": "2026-12-25T16:55:42.849072+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiugFBVV95cUxPN09HdHVVcmgtMWRWUnNxamxoMUtBRWE3aU1zQVNJZ3VjNk1fekxBLTEwMHhvRm40S29tZGNGM2Z2SWJIMFU0dnYzNTZZZ1NYaFg0S200OU9QZWNPaVJmYlNUQkcwQWhGaHlzZUtWY0djcjZWQTMyc0pPbEM4SmhKZ092YlNtbHJ1NF9iMGtFdE5IeHVZYlMxM1VEV1I0eGFYT1p6S1B1dnJMbFRrNEQ5Mm4xanNDOWhCSWc?oc=5": {
+        "title": "Britain formally accuses Iran of arbitrary detention of British couple",
+        "source": "Reuters",
+        "published_date": "2026-12-23T11:48:04+00:00",
+        "discovered_at": "2026-12-25T16:55:42.849076+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeEotT1BRV0MtbC1ad2ZQUmdFYWFPSGxVVGRzNlNnT0ViRHlxdGNjTmVoMXRGejRJdkx5TUlJS0MxcW5QUS03UzhuWlo1VkVhTTRzdnVjU1dIckR6V0NnOGZuaWNUOVlZVEVJWmZweTFXVWNxbnc4cFpwaDdvWHdVemNxNUw1SXo2Q1U4dlVya3ZXS09sYkpjWkFRMlNvVDBRM1dZ?oc=5": {
+        "title": "India rights panel calls for details of coal mine recovery efforts",
+        "source": "Reuters",
+        "published_date": "2026-12-24T10:44:34+00:00",
+        "discovered_at": "2026-12-25T16:55:42.849078+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMixAFBVV95cUxOd3g2UHB5Mng1ZjhzUnVCdTc3bVdDblhZTnF2Qy1Jd3htWWpMQUwzSlhVSWZwZWYxbm5SYmlLZ08xT1BBalg1MWJMUjk4Z3FhWFVLbzd3eGVDeXU2U2xSbWpwTWUweFozSFZYNW9fbEZMdkpIMWFVdmhJQlJuczlhRmVJSnhUMjViNklLMF9IQ3F2c3ZvM2dWbHFBRmtfRzA2a0hfaFZGU1o1MkJ0M083bEh0dkFSNkV4dERQRDNOZHZhZm1N?oc=5": {
+        "title": "Iranian consul says Iraq drone attack victims targeted for their nationality",
+        "source": "Reuters",
+        "published_date": "2026-12-23T21:03:51+00:00",
+        "discovered_at": "2026-12-25T16:55:42.849081+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeVZMOVJzaVlpNUZ5MTRlaFRLRHdBRjBNcjllcXVKTjZFdFdYaEpaSDJNS1VkbmVsTGJPR1NucHhwVlhvQmprR1A4aEpnRkNSSFA3RUhkTlItc3VER0hrNW1aY3pGZVhFR0lrWFRXc2JTaF9jLVFKNHItaS0zODdpeWp1OGNLa3poclRxMUJzajhkNUppWTNOUElEMno1MEwyS1FPTXBWeFU2ZmJCWVJ2eEhHTUM5NVdJeFhfS3hReTBjQQ?oc=5": {
+        "title": "SpaceX says it slowed Starlink in Ukraine over unauthorized drone use",
+        "source": "Reuters",
+        "published_date": "2026-12-23T16:06:00+00:00",
+        "discovered_at": "2026-12-25T16:55:42.849083+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZjAwMTE2MlNheDJJYmc1U0hvdU1xc2V3aHlCcURDLWJ1WXY0VGFrMkV0UjFKZFZvS2R2QTNQMEw3MlRzQ2pfR2R5cy1SdndSNUhzZU9saHRRQ3YweFAzaW1DZjVyU0IxelktNWZHeVliS2w2SkRmYVFhVE9LZ3FuNHF6d1JuX0lpYkYtVUdoSV9nM1pHZ3NGc2oxZWhmZEl4dFJKZ3JRb3I?oc=5": {
+        "title": "Hezbollah steps up anti-government protests in Lebanon",
+        "source": "Reuters",
+        "published_date": "2026-12-23T11:54:42+00:00",
+        "discovered_at": "2026-12-25T16:55:42.849087+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMitwFBVV95cUxNLTJ1Z1BxWVB5Yi1yLWtpMGkzb3RYVzBiY2xMdFJScEZFLTNwc3l4MnNiXzlJSHRiX1JudmRvZE1NTU1CLS1vOTVPMk9UQzluSEpUYnBqYlJSamFmQmF4N3RKSUxIUllIc2dLaDRNQUJMRXo5Y1YyU0VyZFlXMnJYUW5laVRTVmlrQnVkRE9MN0N5WUdIWVIwcm9zRldLNjQ4bVA1ODAxZjlWcnlTLXE5T1ZlWnVXSHM?oc=5": {
+        "title": "Six killed after lightning strikes soccer game in South Africa",
+        "source": "Reuters",
+        "published_date": "2026-12-24T12:35:07+00:00",
+        "discovered_at": "2026-12-25T16:55:42.849089+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQOHF0RXJ3ZDdtQTg3ZXVPMVFaczF5ZXJIMDNoMnR5cUg1Y1FiWC1vTExhS0xldzFWZHBlNm8tbWlEazRydHM0Tkw0aTI2aWdiMlBKeDd4Uy1yY0lYalVhZG1GSmhrLTI2Z1Nia2RVaVp1NFhsSEg1LXNYSTljRGRoVGh4U0xOS3lGMFItMXBmV2J5Q2JPeWpuSS1CaGpFSEk2bXZNQWtzZ25ld2ZqclNRWTdnX292dmFGX0dnN1BUU2NlaVVJV2xNTHB5YTNRaUxiWUFfdUh4cXZubHdIZ2pESA?oc=5": {
+        "title": "WHO says Chinese authorities reported no epidemiological links between MERS cases",
+        "source": "Reuters",
+        "published_date": "2026-12-24T13:01:11+00:00",
+        "discovered_at": "2026-12-25T16:55:42.849092+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSm03RGZUdlRybC1fcC0tMmJPMzc4eTBkN1o5NFFWMlpXUHZKdncxQXdCcDRXWldyM2NkNmJjMFVPcmVCU0hhV1B5N09FNTFlOFpZZWtDcVFVTElDRGx4WGVaajZwcFFhYld3VG92TEVWblFfM2xNMUw1VURsVVQyYTNBc2p1ZmViMHlFY0ZCbXMzajZuNl9fU0lPWlFwQzNJaVdFMzkwc2xxbEN3d0JYRGE5dw?oc=5": {
+        "title": "Oil prices settle 3% lower after Trump rules out immediate military action against Iran",
+        "source": "Reuters",
+        "published_date": "2026-12-23T15:25:28+00:00",
+        "discovered_at": "2026-12-25T16:55:42.849094+00:00",
+        "status": "PENDING"
+    },
+    "https://simonwillison.net/2026/Dec/25/pelican-brass-band/": {
+        "title": "Pelican brass band Christmas carols",
+        "source": "Simon Willison",
+        "published_date": "2026-12-25T15:45:33+00:00",
+        "discovered_at": "2026-12-25T16:55:42.849100+00:00",
+        "status": "PENDING"
+    },
+    "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/": {
+        "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+        "source": "Simon Willison",
+        "published_date": "2026-12-25T11:31:54+00:00",
+        "discovered_at": "2026-12-25T16:55:42.849103+00:00",
+        "status": "PENDING"
+    },
+    "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth": {
+        "title": "Jensen Huang and the dark side of the founder myth",
+        "source": "The Verge AI",
+        "published_date": "2026-12-25T12:00:00+00:00",
+        "discovered_at": "2026-12-25T16:55:42.849108+00:00",
+        "status": "PENDING"
+    },
+    "https://huggingface.co/papers/2612.41291": {
+        "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
+        "source": "Hugging Face Papers",
+        "published_date": "2026-12-24T00:00:00+00:00",
+        "discovered_at": "2026-12-25T16:55:42.849117+00:00",
+        "status": "PUBLISHED",
+        "publish_history": {
+            "facebook": "2026-12-25T16:56:05.950446+00:00",
+            "linkedin": "2026-12-25T16:56:11.070420+00:00"
+        },
+        "updated_at": "2026-12-25T16:56:11.070437+00:00"
+    },
+    "https://huggingface.co/papers/2612.31967": {
+        "title": "Organizational AGI: From Autonomous Agents to Self-Evolving Organizations",
+        "source": "Hugging Face Papers",
+        "published_date": "2026-12-24T00:00:00+00:00",
+        "discovered_at": "2026-12-25T16:55:42.849119+00:00",
+        "status": "PENDING"
+    },
+    "https://huggingface.co/papers/2612.39353": {
+        "title": "Multivac-RSI: Enabling General Recursive Self-Improvement with a Unified Loop and Gate",
+        "source": "Hugging Face Papers",
+        "published_date": "2026-12-23T00:00:00+00:00",
+        "discovered_at": "2026-12-25T16:55:42.849121+00:00",
+        "status": "PENDING"
     }
 }

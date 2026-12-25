@@ -1,8 +1,59 @@
 {
   "version": 1,
   "site": "https://genai-pro.com",
-  "updated_at": "2026-12-25T03:33:58.064753+00:00",
+  "updated_at": "2026-12-25T16:56:00.925492+00:00",
   "articles": [
+    {
+      "id": "2026-12-25-hugging-face-launches-3dgameagentbench-to-stress-test-coding-agents",
+      "slug": "2026-12-25-hugging-face-launches-3dgameagentbench-to-stress-test-coding-agents",
+      "published_at": "2026-12-25T16:56:00.911838+00:00",
+      "title": "Hugging Face launches 3DGameAgentBench to stress‑test coding agents",
+      "dek": "The new benchmark runs 25 agent configs through 529 iterative game‑building requests, revealing hidden regressions and the cost of preserving earlier requirements.",
+      "lead": "Hugging Face introduced 3DGameAgentBench, a benchmark that tracks coding agents as they iteratively build browser‑based 3D games. The suite evaluates 25 agent configurations across 529 user requests, exposing how requirement changes affect functional stability.",
+      "category": "RESEARCH & BENCHMARKS",
+      "tags": [
+        "coding agents",
+        "benchmark",
+        "3d games",
+        "AI evaluation",
+        "Hugging Face"
+      ],
+      "read_minutes": 2,
+      "sections": [
+        {
+          "heading": "",
+          "body": "3DGameAgentBench treats a coding agent like a live developer. Users converse with the agent, adding, revising, or withdrawing game features turn by turn. Each turn produces a saved build, and the benchmark records the full request history to decide which behaviors to test and what outcomes to expect. By replaying selected tests across builds, researchers can pinpoint the exact turn where a failure first appears and verify whether a requested change persists.\n\nThe study evaluated 25 agent configurations, ranging from open‑source models to proprietary variants. Rankings shifted when earlier‑requirement tests were introduced, indicating that agents optimized for final‑turn success may neglect regression safety. Among 1,525 builds, 53 passed every final‑turn test, yet nearly half of those (25) broke at least one earlier test. A focused experiment on 19 rule changes showed that once a new rule took effect, 72 of 76 runs honored it consistently, suggesting that agents can adapt quickly when the change is explicitly enforced."
+        },
+        {
+          "heading": "",
+          "body": "The benchmark surfaces a trade‑off between rapid feature addition and long‑term stability. Agents that excel at the latest request often lack mechanisms to remember and re‑validate prior constraints, a gap that could surface in production code where backward compatibility matters. Engineers building coding agents should consider integrating incremental test suites that run after each user turn, rather than deferring validation to the final build.\n\nFrom a competitive standpoint, 3DGameAgentBench offers a concrete yardstick for differentiating agents beyond single‑prompt success rates. Teams that invest in memory‑augmented architectures or explicit state tracking are likely to score higher when earlier‑requirement tests are weighted. Watching how upcoming models perform on this benchmark will give early signals about their suitability for complex, evolving development tasks."
+        }
+      ],
+      "takeaways": [
+        "The benchmark follows 65 distinct 3D games through 529 user‑driven requirement changes, generating 1,525 builds for analysis.",
+        "When tests for earlier requirements are added, the top‑ranked agents swap positions, showing sensitivity to regression handling.",
+        "Of the 53 builds that passed all final‑turn tests, 25 failed at least one earlier test, highlighting hidden breakages.",
+        "In a separate rule‑change experiment, 72 of 76 runs complied with a new rule immediately and maintained compliance thereafter."
+      ],
+      "analyst_note": "",
+      "sources": [
+        {
+          "name": "Hugging Face Papers",
+          "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
+          "url": "https://huggingface.co/papers/2612.41291"
+        },
+        {
+          "name": "The Verge AI",
+          "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes"
+        }
+      ],
+      "media": {
+        "url": "https://raw.githubusercontent.com/frasheed-dev/GenAI-Pro-Agent/main/data/media/2026-12-25-hugging-face-launches-3dgameagentbench-to-stress-test-coding-agents.jpg",
+        "type": "image",
+        "alt": "Hugging Face launches 3DGameAgentBench to stress‑test coding agents"
+      }
+    },
     {
       "id": "2026-12-25-hpe-deploys-ai-semantic-layer-on-aws-quick-for-multicloud-cost-transpare",
       "slug": "2026-12-25-hpe-deploys-ai-semantic-layer-on-aws-quick-for-multicloud-cost-transpare",
