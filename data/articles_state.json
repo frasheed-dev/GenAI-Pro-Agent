@@ -7819,7 +7819,12 @@
         "source": "TechCrunch AI",
         "published_date": "2026-12-24T22:32:42+00:00",
         "discovered_at": "2026-12-24T23:49:05.552580+00:00",
-        "status": "PENDING"
+        "status": "PUBLISHED",
+        "publish_history": {
+            "facebook": "2026-12-26T03:31:40.297499+00:00",
+            "linkedin": "2026-12-26T03:31:45.245889+00:00"
+        },
+        "updated_at": "2026-12-26T03:31:45.245899+00:00"
     },
     "https://news.google.com/rss/articles/CBMixAFBVV95cUxONEd0eDZzbmpnUUFpNVE2QjZKdldJVTBlUTJFM1ZYVWlydktaVExRWEJya0Rnd2ZGM2c5M0FUdDRVY0p0MTExX3pXVmFORzNsNi1Ea2VmTFlNa2EzSDQ4TmVzcDlWZVZiZERodzBXOVJTeUhGeTRUWnprUzNqaWdwald1WG5kdExhc1c0LVQ0MWF1ZVpKWktHU29UR1NRcHVzV3NMcUNXS3pnMTBzUlhuRFpsQk1hY2h3b3otNE5vOXltNGVm?oc=5": {
         "title": "Goldman Sachs to take control of South Korea's TMAP Mobility in $449 million deal",
@@ -8158,7 +8163,12 @@
         "source": "Hugging Face Papers",
         "published_date": "2026-12-24T00:00:00+00:00",
         "discovered_at": "2026-12-25T16:55:42.849119+00:00",
-        "status": "PENDING"
+        "status": "PUBLISHED",
+        "publish_history": {
+            "facebook": "2026-12-26T03:31:40.293045+00:00",
+            "linkedin": "2026-12-26T03:31:45.241239+00:00"
+        },
+        "updated_at": "2026-12-26T03:31:45.241258+00:00"
     },
     "https://huggingface.co/papers/2612.39353": {
         "title": "Multivac-RSI: Enabling General Recursive Self-Improvement with a Unified Loop and Gate",
@@ -8414,5 +8424,75 @@
             "linkedin": "2026-12-25T23:37:13.031337+00:00"
         },
         "updated_at": "2026-12-25T23:37:13.031342+00:00"
+    },
+    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5CT2lIWXM3NG9JMFVEdFJtUUZ6RzY1X1h2QjZ4TEY2VjgyZlYwNjFoeF85S2tETmVxbnFoT05fZ3k2dUpDS2tvLUdMcWN4MHdwVjdBOE53aVp5dEZPb3FQMmEtVXA3Qzg?oc=5": {
+        "title": "Dutch court orders sales halt of Meta smart glasses over privacy fears",
+        "source": "Reuters",
+        "published_date": "2026-12-24T13:55:48+00:00",
+        "discovered_at": "2026-12-26T03:31:11.275764+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQWjdQUjhlaHNZSTdzUzZ4TWx4dTBMYzE1akZmQmFWaTRGQ1ZweU5zR3FVS2NHa2lCZndVZF9lcVg5X05WWURIR3lGN2t6N1h1Yzc5LWVtMnZPUElBMVB6amJ3YzB3eDdCQnBBaGJUa252OTBiMUFBd0lfd0o3STI3eUY3VThBYTNCRmxLTVZvNXpqMjlFZEdFWm9FWFFHNklsYTRpc3NwR1dUVVdaUmtyMlpDS3B3UEd0TUlYdEZlZ0Ntb1JxZ3FIUUtEZlhyME1L?oc=5": {
+        "title": "Russian court jails ex-Radio Free Europe journalist for 13 years in Ukraine-related treason case",
+        "source": "Reuters",
+        "published_date": "2026-12-23T09:55:03+00:00",
+        "discovered_at": "2026-12-26T03:31:11.275789+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMixgFBVV95cUxPSjhwZkR6WHd3cGh5V0hiSFNCQW9xZEdLRUhXV0dwUklvMzhsTW1mSkxpZER0YVRYM1RDbk0tRzB2Q3FQSGFxMk42Y0VkRmFzT1N2MHZYYVliM2owNTRZaXV4NHdXa1JFY20wTWM3OXc0MThFUGVURm1WMnRiMXhoUlFCd2JEeXNUTHZSclZGS1NSMTVydGhKMjhIM1JUcENLS2lXaFdHV2VkNUZQMWVmR3FNV05feUZzN3BMTHp2ZGplVXFYS3c?oc=5": {
+        "title": "Japan's Eneos conducts unplanned shutdown of Negishi crude distillation unit",
+        "source": "Reuters",
+        "published_date": "2026-12-25T07:12:07+00:00",
+        "discovered_at": "2026-12-26T03:31:11.275801+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMixgFBVV95cUxOcGxUQVNnNUZqU1BoVHd4Z1k0d0JpOExLbzBkZmF0VWU2Wmp0MTRFeE51MVBuN0ZpbzVwMVkxbWlxQ0Y4WHYxYW5NQVdOLWt5RDFOSm54aXdCYm4wNkF4T2wxMG5vQWZweTl4RlZWbFhZbURhbjgyS1ExNGlZQVc1UXo4ejVQVUk2MlNQa2NrR04tQ3M0ZXJma0VRZk05N2V6YnkyeVVFZlp0Q19SdEhwS0tmOE9VQ1I2eU5yNklaRVF5TktyZEE?oc=5": {
+        "title": "IAEA head satisfied with diesel supplies at Ukraine's Russian-held Zaporizhzhia nuclear plant",
+        "source": "Reuters",
+        "published_date": "2026-12-23T23:38:08+00:00",
+        "discovered_at": "2026-12-26T03:31:11.275804+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPc2tJZEJ4X0Z6WUcxVXNNTUs2VWFhLWxUSGRzQ1JEZ0dOMHFkRDRaN1djRDQyRW1iODFZekpkb0NUbXdZTDQ0d2tFYkcySWQ0ZG5wdWFycXpKa01CZUJKV084R2NwSnFpVVZuTlB3MnV3U19VU3I3akFLSGE2UFI0emx6cVd2SXJPOHhZT2I5MzBLMUhrWllPajZYYU0wcmJfN0ZsMjNhbkFMa2RPdk10ZDdBMzlYVzZCRk9mcGxORU9CQQ?oc=5": {
+        "title": "Pakistan targets March-May 2027 for bidding in privatisation of power distributors",
+        "source": "Reuters",
+        "published_date": "2026-12-24T12:04:20+00:00",
+        "discovered_at": "2026-12-26T03:31:11.275807+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNQ1kzMkxOQkswZEJ3QmNlNmpyVlljZjVYRU5MaDhSUVlqU3pZRGhOc1k1cnE3ZVQ0LUlvQW9yUWY2SXRKSzY0RFdxQ3VTNENVVnFmVDdWTS1MazJrS0h4Zkp0NDZ1cmc2ZVQtQ3ZnMkhfdWtsTTdXenpMNWtES3RxbGZEYzFDbGEtUDJuSURsUG51RWU5V0wwXzNXWHBfZF9zS24yeHdZcVh6NDBheWliSU9YaUFESnVLRmlaYlhYTi1sZGM5QTQxbg?oc=5": {
+        "title": "Greece needs to cut debt and boost competitiveness to regain A rating, says Stournaras",
+        "source": "Reuters",
+        "published_date": "2026-12-24T15:02:40+00:00",
+        "discovered_at": "2026-12-26T03:31:11.275809+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMixgFBVV95cUxNd0RHXzhFY3dORWkwaF9BZVFlbVFEN0M4M19URUNjV1A5OTN4SUJIZVBmUHVpay1lOVZCQUwxdkYwc3JvSEJ2X3NoT1NSRkllcEVPTFZJd0g4RGVrdlFpUmk0d2wzT01HdGRCbVRQYjd5Ylhwd25wMW5fQ0dmeV9Rd3N6YnZMZjRHNUpGa28tcmF6VmVVVGFCUFpXNWxmcXllU1JYWEFjWEtKY2JCUVFnQ0FhLWdfMDk0RTlVZXRjYW9ENGdlZkE?oc=5": {
+        "title": "Quantum Systems co-founder Seibel to become chairman, steps down as CEO",
+        "source": "Reuters",
+        "published_date": "2026-12-23T17:56:33+00:00",
+        "discovered_at": "2026-12-26T03:31:11.275812+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiswFBVV95cUxORlhaWFRrZGczcXFYY1F2T0JOaWt4OUhUZHcxNzlYREg4QmJ0MHZXZzN4MncyazJKcmhpRkxIWGVvREx5b3RxQmFhb0xlSVlnbXM1dEtKLTY0YWV0YlkzTmNaMnNGZFhyWkVHa0pNdnpkNk1TOHJjMEZULUNEclI4aHBlQU0tWHo1N0FVSVVhb1BmcFZ2cThYa2lMNGNUS3RUSnI0LWZ4MVFhTEdSVjNBNGZXaw?oc=5": {
+        "title": "US crude stocks, gasoline and distillate inventories rise, the EIA says",
+        "source": "Reuters",
+        "published_date": "2026-12-23T16:54:07+00:00",
+        "discovered_at": "2026-12-26T03:31:11.275815+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMizAFBVV95cUxNVGpXR3ZFSlF4eWdHMTlOb0lmY3NiQWQ3Wk5iZjdLQ0J3UDZoNzRVWUg5Z28tSUtsang1LUlSN0p2bng4NTZmRHY5aDVQSnF6T1hKWGdCdmVwRTlzV2ZPeTNHWUN2b19nUVg0djY2LWVxQU5Wc1phRWRBVElTTFViT2RXcFVEY3h1b3A5dFRKNnktQ2lkN0NPd0Y4WHR2YzdNMkFxbjA1VEdLazloYWNyS0tGVG44WXQyTWtyQ1hfdjVhcnFoMlJ6S21pNkM?oc=5": {
+        "title": "Toyota to produce 10 million vehicles in 2027, plans Japan plant overhaul",
+        "source": "Reuters",
+        "published_date": "2026-12-23T04:13:00+00:00",
+        "discovered_at": "2026-12-26T03:31:11.275817+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMizgFBVV95cUxOcFU4RGVIanI3VHlSVEUzbFdySjM0LUFzUmUyc29OYURFU19ITTlGTXJXeU93NlRSR1JZMV91SzJ6NG9EU3R6Mjc5ZFNSLXR4NG92MzEtaV9obUdWaVNiMG1NSHdQRUtHX013THJ0NEpvTVUzY1RQRkdTblFmTlIxWUtxNnlmdnF2Mnc0NWVQUnVCZE5iSHZKYXZ3ck16dnZjTUY2a0lsNU9PNmpjV3pLS0wwdUdMTWl4Q0luaWNULXdxZThDM1QtZDcwYWlfQQ?oc=5": {
+        "title": "Poland's Nitro-Chem cannot boost TNT output, CEO says after blast in Serbia",
+        "source": "Reuters",
+        "published_date": "2026-12-23T16:39:01+00:00",
+        "discovered_at": "2026-12-26T03:31:11.275820+00:00",
+        "status": "PENDING"
     }
 }
