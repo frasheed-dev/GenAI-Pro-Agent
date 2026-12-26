@@ -8748,7 +8748,12 @@
         "source": "The Decoder",
         "published_date": "2026-12-26T10:19:36+00:00",
         "discovered_at": "2026-12-26T15:57:08.038507+00:00",
-        "status": "PENDING"
+        "status": "PUBLISHED",
+        "publish_history": {
+            "facebook": "2026-12-26T23:11:02.853399+00:00",
+            "linkedin": "2026-12-26T23:11:06.769286+00:00"
+        },
+        "updated_at": "2026-12-26T23:11:06.769297+00:00"
     },
     "https://the-decoder.com/tencent-claims-hy4-1-flash-nearly-matches-deepseek-on-office-work-for-far-less/": {
         "title": "Tencent claims Hy4.1 Flash nearly matches Deepseek on office work for far less",
@@ -8797,6 +8802,214 @@
         "source": "Simon Willison",
         "published_date": "2026-12-25T08:57:27+00:00",
         "discovered_at": "2026-12-26T15:57:08.038524+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiswFBVV95cUxObVliSW95NnN4dG02UXJsWlVkQ0lvOTR2X2dyYkpxX3dZQWRHb0taNXBDWjN2c2trRGgzQi02Y185RGltUS0ybUNuMW1CYXRpeWRnZnJKaU90QlB1UHNmcHV1UG9RSzY0ejBoZ3FIY2hzY2t3NHBZc1RrVl9iVVdFcHFwbmI3Qm1JUzdpaFE0WTFJdWlOcTJ0NXNmdlEteGNQSWdJeTRwZ3B2UDctdF83dmRrQQ?oc=5": {
+        "title": "Explainer: Here's what's in the China chip curbs bill Trump will sign",
+        "source": "Reuters",
+        "published_date": "2026-12-24T08:00:00+00:00",
+        "discovered_at": "2026-12-26T23:10:42.771164+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSm5ScldKSHRnRzVaLUZRV2MyQ2xXcHlMa2k5Y3p5YjE0TTg3UHVCcktzZm05SGNDX3lfVmZSYTExV2FKMkN3clJTcFBwZ0xJUTRBck40cGlqWHF6NVpQcDQ1M1RkOGRhaGlSQTNST3NxelRiSkJGX25SNXNzMjZHOW5zdVcxRGY4cUdVSUNyNG16MG5semQxVUUyMldnNzdGSl9peElVdVZ3WGZkV05iX01UbEQzd1E?oc=5": {
+        "title": "Christmas crowd crush kills at least 20 in northern Nigeria, governor says",
+        "source": "Reuters",
+        "published_date": "2026-12-26T21:27:11+00:00",
+        "discovered_at": "2026-12-26T23:10:42.771179+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMimwFBVV95cUxPRm9sdXpfSF95a3Y2dlVWTEpYcWRCRFljOXl5MWk1Y1gzNXllNUloZ0xQRkFpRnM5dUFOS1pULU9EcFJrZG40WDlFVE5FUVJkdWhxR0FxVGNDV0NSdGNmV21LQkdjLWZsTlFrTUJsNkg3LWVITmNYS1pzWTh4WHRPbUp6N2d1VmRoM19ianNkWE1GQnd4b000N1l1SQ?oc=5": {
+        "title": "Rome's historic tunnels reveal 'bowels' of the Eternal City",
+        "source": "Reuters",
+        "published_date": "2026-12-24T00:19:08+00:00",
+        "discovered_at": "2026-12-26T23:10:42.771184+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiugFBVV95cUxNa1docGdVS0pPU3VRamM0SFRWUmxVMzVMVTF2RG9QV2tSNUQ3aTN2NnQwSnJNRXNNSVoyLTRCOEFaSEdmSjdzbDZoRElxRVlBdjIxVlpwVlc0ZWxvbDNYLVNuMHN2LXc3MXU3SzZDamRGY19SYVhtNzlRV3QtdFZfaV95UTQxSkFwOExWOTNTWGRQclNLdzE5TGY0LTVmc1piZ2JnbGlZLWxqSXhSWDVvN0l3YWszSGh3VHc?oc=5": {
+        "title": "Floods kill 115 in Congo's capital this week, health ministry report shows",
+        "source": "Reuters",
+        "published_date": "2026-12-24T17:29:00+00:00",
+        "discovered_at": "2026-12-26T23:10:42.771187+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMizgFBVV95cUxPQnFvMmpRWjNLUmZYMlVJWmZ4YmVuSXgwSV9fdkZ4VWI1UmJ5aTVYRkpSN0NNS0hQQnV0T2QwNEN1WmFnMHRtVjFFb29ydmpNRldxWWFHWEF4SFlTOXBPUklEX2RobjdsOGRNMUx4UjREeVNwQXdGbDVlejZRdzd2dXA5Mm5TRDRtV1ZUR254LUFtSURyc1M0RUhYREV6SGRmaVNHV1VDb2VRbVZoWTlmOUdpX3VPRTBuaTJZYnFSMktVMEFndWJCdzNvekhPZw?oc=5": {
+        "title": "Hezbollah stages longest sit-in yet outside Beirut airport, cancelling flights",
+        "source": "Reuters",
+        "published_date": "2026-12-26T21:47:31+00:00",
+        "discovered_at": "2026-12-26T23:10:42.771190+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMipAFBVV95cUxOLVdlRk44clVfZWY5ejhEUDUwSDdoT1JybG1ISkNxS1FqamFQRDgyNktmS1RQOG9MNmM5Nmh5WUJrQ01LRWxfcjdDdnk2SHdqVDMwSlluRjg1bzJ0N0xoa1Y5alhxUHNOMEdocFFoQXp2M3VrOERoOHBnZW9DbTRualVCUE5sbEZ2c2pvTWVMM3NBTVpmd1dDdEVCUU5hWWJqS2RfTg?oc=5": {
+        "title": "FTSE 100 ends two-week losing streak on financials boost",
+        "source": "Reuters",
+        "published_date": "2026-12-24T13:26:21+00:00",
+        "discovered_at": "2026-12-26T23:10:42.771193+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMixwFBVV95cUxPd1Q4a2dYZno4RC1JLWZYQXZUZ21ZbkF5U0hZTXdDUE9ScjQwTE9ueUpvTzhaSHY0WkNZUWhTY1M1b1dMMjJTZ1ZjN1JBZjRyWkcxQ2xaSmZhaHpFcHRybkVGOWY2dm9rWW9ZTTVVM1ZDb3VQYVZzeWRDRUl5N05ha04tVzh5Z1psbUFDOVZQWmYyUGdXVi1BdWY0QlNKOEdHbWhEQktuOHJLLUxBSm5SM0RMbFFiMHJoRXctV1dZbVB6UGY5cjQw?oc=5": {
+        "title": "Former BP chief Auchincloss set to chair trading house Mercuria, sources say",
+        "source": "Reuters",
+        "published_date": "2026-12-24T20:25:43+00:00",
+        "discovered_at": "2026-12-26T23:10:42.771199+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQlVwTUh2Q0dnOWkzeGJsZUxUV3lKam93UVFMUGpMT1RaMjJSb2xFbjF2NUotS0hiWU5lQ0JieUlGR1dJNXp2bTJ6LWV5SVBXRnBTblhDUXI5cWRjczlLVWpUemFwZ3M4c1dkVDZLNngzQlFaRWtMSDZQaUFYbE1IN1lCYUNBS1ZUTmZlN0d2Yk1qNnJIZjRHamtSMlc1SzdaNkY4d0ljeUcyQQ?oc=5": {
+        "title": "US warship spotted off Cuba as fears of military strike mount",
+        "source": "Reuters",
+        "published_date": "2026-12-26T13:18:25+00:00",
+        "discovered_at": "2026-12-26T23:10:42.771202+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiywFBVV95cUxPS0pCdVdtM1hrTW1rdVpaeFczSjZQSTZVclBvbGMzVnpRZ1JjZzdhcldKMGZaS1cxblI4aDdZWVAxODhZbmJoUWFNTUZjNHlZRF9POUNoTTZ3T2hYdlRRRDF3N0pTOEtEMTgtTHNWZHBTeWpiSFFOVXp3clFIdzJjbEhkS2lfZWVZaGtDc2NpOXZoRl9zdjBGeUhiR2diM2ZsX1A3UlNpa2hjR0Y1elNNNXJfUU5BNndiM2d3R1pJX1pmaG4yU1FNSVFpRQ?oc=5": {
+        "title": "Sheikh Hasina, Bangladesh's ousted PM, plans to return home despite death sentence",
+        "source": "Reuters",
+        "published_date": "2026-12-26T11:43:05+00:00",
+        "discovered_at": "2026-12-26T23:10:42.771205+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMinwFBVV95cUxNc0RnR1c3U2NfM054TWgzV0pUc0x0ZzVzNzE0RG1JWmZzekdmcm9ENE85emFsWEM2TDI0aTAyU29fS0tLUmpraElPS2xEbk45Ql9fR0NaWHNSR0pSZ3RPQlNkTHEzeWx0NnB0UU10Qm1zODJyRmpSYnNpeUUyMjJyRTlrNk5jQ3B6RC1IM0hZN0JSd0ZSN0Rod0JQd0MwRk0?oc=5": {
+        "title": "Limited traffic resumes on Crimea bridge, Russia says",
+        "source": "Reuters",
+        "published_date": "2026-12-25T08:19:43+00:00",
+        "discovered_at": "2026-12-26T23:10:42.771209+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWm9falNjamF0OGFPdTBoeHFxVUN3SzA4b1Z1d2VoTWY1VDl5MWdzcEZJSXZBeGwwU1o2cV96Q2xYdFBMRXp6dVBWYjFvbDRpUEYwZTNsWWVZT09vTXgzaGY1ZVBtMXNLMzhFdm9IcThnc1FacWhER0ZDRGpIVmVmVzZVS1N6SUtEczI3aGVRSkZ0Yzg0U01BU0JsZVF6d1FQbmNwVDVpSDlJcDdxOUZST1NMbnFuaDI0MGZKbXpn?oc=5": {
+        "title": "Trump says Rubio speaking to Cuba, describes country as in 'a very weakened state'",
+        "source": "Reuters",
+        "published_date": "2026-12-25T00:12:09+00:00",
+        "discovered_at": "2026-12-26T23:10:42.771212+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZlRha0VaOFg2SkplMmNZeWJjRDBVTE4wMTduRmFjQ0ZLT1htckR4WkxwS3IwdDVCRzQ3WUZ4NS15bFh6ZWNkUHBTbGRBOEZjMS1RdXU0MDdNSzFvSHlCejVSRHNRZjdJSXFuSXJtS0ZZZmZ4UHFpank5cVZzZFg4ZWUwRHVrYTliUDc2bU00MmFfeDJwdjV2bnJYZW1nZm8?oc=5": {
+        "title": "Three children, one woman killed in Florida mass stabbing",
+        "source": "Reuters",
+        "published_date": "2026-12-26T22:30:22+00:00",
+        "discovered_at": "2026-12-26T23:10:42.771215+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMivgFBVV95cUxPOHdFRW9kb3BTWnhJSlFyVmUtU3ZHVUljN0hsbU5RVm81bXI3dU1oOWdSSlJBeGgzNDhBWGNOQWM4SXNXbzlUVUhBc0syT0NhQVJmVEV4UV9CNjNSQlJKMUV4d3hMY0lUT2VSQkxkVFN2SVNvSTNYTEpZSVN4M2ZmVDEwY2hySkQxWHZXam5jbjBKcm9FZEEzMzN6WVNERUM1UzJTVms3VmJlSFRFTUJDRVBQVU9GT3RzOEZOVk5B?oc=5": {
+        "title": "US judge dismisses lawsuit to block Trump's presidential library in Florida",
+        "source": "Reuters",
+        "published_date": "2026-12-24T04:46:41+00:00",
+        "discovered_at": "2026-12-26T23:10:42.771218+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMizAFBVV95cUxQaVpQLTc1TWdycWdoWmRhZm9rSVBvYTFaU2hrS1VwRkdUSUZnSnI0UU1vV2ZiS1hXTU54YWJGZFVuTUNlaWlEdXVYSjJ6bXpYUGVVNHM3dUxiVnZsU3o2aGpmZ3VYVzliQ002Z0o1SHNWQ3pwdmcwZENaMU1kaWM1N0lYZE9iTDZqM0xZc1BoX1BVdWx5Nm1fcHdkRUhnRmxPOUdZUG4td1AzS29pemFNQWFoTklpamllQURFMl9nSVBvM0NJSUUtT014Ukg?oc=5": {
+        "title": "Canada's Rogers says cyber incident hit some internet, TV customers; data accessed",
+        "source": "Reuters",
+        "published_date": "2026-12-26T18:10:03+00:00",
+        "discovered_at": "2026-12-26T23:10:42.771221+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRTlBdEQ0QWlyQzQtZWZqYjhPeTZQdmgzdzVyX1p5OFJhWUhsd011RGVJbjkwaFIydmFQVENaTGpkLTlTZWtXTGFPU2dqRXUtWE9pTGVsS3RabDBDcU9wX1FIOGN0YjJYNHZMV2stbFllb25nMXAwQkIzVWI2NWR6ODRXMXp4WGxnalFoRzhTRkxCR0x3OGZsV2VOa1I3bi1VbEM1b29TM2ZiYTNL?oc=5": {
+        "title": "Ecuador landslides triggered by heavy rains kill 17",
+        "source": "Reuters",
+        "published_date": "2026-12-26T11:40:36+00:00",
+        "discovered_at": "2026-12-26T23:10:42.771223+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMDRqSVZGN2dTRnNvMmo1S3F5U1BIUWtBSGVFcXFqalVmLVhSVENJdnJyaVg4Mnlyd1ktdFhYanlDeG5NSms5QU9hZDZSMWtNeHRGZWR4eDJSRXVMMi05d0tBaEtHOEhIU0lRR1l4U05QOXJXbTJWT2E3Z3N4VXIwMU05U0FZNExYc1gtZWR4UWJFY3JIdmtEaHgyU3FGN1lqekZEZlpnd3dKaUs5eFdlTnRB?oc=5": {
+        "title": "Brazil's Lula to return to Davos after 20 years, push for multilateralism",
+        "source": "Reuters",
+        "published_date": "2026-12-26T17:29:43+00:00",
+        "discovered_at": "2026-12-26T23:10:42.771227+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMilwFBVV95cUxQLVdjT1JrU3ZjTENSSDF5OTdmcC0yOUZ5UFlwZjJfZkZOVmpfdjA5WTVqV3d5LXp3WFp6d1RlWWdVeC1Jc2xraEN5QzQ1NjZScldWSlh4dXBmdmZBUVZ2OUtCN1lCWloyVHlaWVJlVHlyUzE0ZUgtcWNJX3FIWmprNWZQNXc5UXNRRzVObWRxMEhVS2hzcGxn?oc=5": {
+        "title": "Japan defends 'bold' pivot to drones as navy shrinks",
+        "source": "Reuters",
+        "published_date": "2026-12-24T02:55:00+00:00",
+        "discovered_at": "2026-12-26T23:10:42.771230+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQWliRVlKcWJ6eElleFZEaEVUeWFUYTkzQV82WXV3MzJhaS12Y1lpWmtXY3JXQl9lQlFRVzNWdlg3cFd3VmhJQkZRUUhYa05pSEI1Qk1fUTdMald0RG1DUjBUaUxGc0pxNFBjSDVwZWxiRWo4WmRuNVUzQUV2UFVHUnVkUXhGa25vZ1J0cDloOFhwbVZILWtKVk5hTUFLcUp0U2lFZjdSMVdJdVlEQzFGMmJmWnBkeE9mM09kOUNrMUlHLW9GaHp3?oc=5": {
+        "title": "EXCLUSIVE: Serbia's presidential frontrunner says blast cause unknown, too soon to blame Russia",
+        "source": "Reuters",
+        "published_date": "2026-12-25T19:10:00+00:00",
+        "discovered_at": "2026-12-26T23:10:42.771233+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZUZXaGoxYlprWklyMTNqUWRKWnJSVVVoSVVNQVJrQTNnTFZZVEFfczVGWGxMemIxcEUxZGgzNTNnNWZ0MFhQNkEwYm1sa1V3djV0bkVSYzlvNEtzRTFrWHc5cnh2WVVFZFRDOWhIeVVQdVR6ZTdiV2FkT0hWZU5tY1NFU3Rnb1FEemZxTmFRcGRjNUxvNE9wUW02VjNlSDRzT1VacE8yQ0xmQS1VMFB3M3RnalhfYlVFb1V5Y1dqVmxVOGxl?oc=5": {
+        "title": "US judge blocks Trump policy that removed migrant detainees' location data",
+        "source": "Reuters",
+        "published_date": "2026-12-24T20:44:47+00:00",
+        "discovered_at": "2026-12-26T23:10:42.771236+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUF93cjFqNkFXN1JKODRTYkg2QUgyWkNqR0dFMFY4NjYtNGp1S212SkVHYVBsSFlOS0tsLWxsazYzbzVnazF1VVdoWFV0WE5iSkdPeFRBTlZianYtdk51UHZWUkZxdkZzR0puQ29RSWVmYnEtTHV4SEEzSHZfSWtVblhhcGpXRVlDVjdHZ1o5Mlk5SkwxUWEycFJFbw?oc=5": {
+        "title": "Taiwan condemns China maritime drills, urges ships to disregard orders",
+        "source": "Reuters",
+        "published_date": "2026-12-25T00:41:04+00:00",
+        "discovered_at": "2026-12-26T23:10:42.771239+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTFJqcERuQkZQNy1XcDAzZ0ZhbzBRcjlYbEp0c05fZmQ5YUo5enB4ZFRvTUh0X2FON1IxU1FndF9qcV9YNjNsbmRkQ0lFVFBQMjdfY25iSkVHT1o0aHlPQVRxbzVrSnJzQzVtcklKamJGelRRQ003N0ZOZm80S2VldWVLSV9HaUpvUUJHQXQ0aktDSnJCQU83aTFvcFlSRXNBdXJvNVktaDN2TGFWc1VvOTZzTQ?oc=5": {
+        "title": "US urges humanitarian release of jailed Hong Kong activist Jimmy Lai",
+        "source": "Reuters",
+        "published_date": "2026-12-24T01:34:00+00:00",
+        "discovered_at": "2026-12-26T23:10:42.771241+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMivwFBVV95cUxOM3BXWU56ZVdOd0tXN3BUUldUZFpyZzdZOVhhcE5YOHg1RGtMc2RkTXhqLU11bTktRDZMQmE4akNUTWIwbkRFVzZTekRzSHJ0RWh2UmppWmhudklwY1ByQ1RCMGRtYmZrcjRjc3dJTVJweEpYaUNjZUZBUkI5WFdqUUoxMExHbzI3Ujc3MnF1bEJCdG9QdzZZcV9oQ1UxejhjYmQ3bkp5dlJfenpaNlhOdnJBaWhWMW93RmJmYUotdw?oc=5": {
+        "title": "Ownership of logistics firm Access World reverts to Glencore, sources say",
+        "source": "Reuters",
+        "published_date": "2026-12-24T16:49:51+00:00",
+        "discovered_at": "2026-12-26T23:10:42.771244+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMnB0alpZVEhORkZjX3RHWnJrV2ZJTDNuSE5NZi15Q2xPVDE1Nkl6LVRHVGYwSTV5eFFqbDVFeUFiUUhhUUpVZXE5UE1aM0NocTc2MFdkcHJGclhaek10U0ZEeGdzVEMweHZmZDg1RFV1RmpOV3hhRjU5MXFJdl9sODhRWWtud3ZncVg4RlQ3aWc0c1R4dDVyWkg0ejljczc1ZG5HRVF1bTZNZlhmY2JFMjZBQ1JST3dwNnM4VUUwR2toZHc?oc=5": {
+        "title": "Private credit roundup: As 2026 closes, redemptions ease and loan stress rises",
+        "source": "Reuters",
+        "published_date": "2026-12-24T17:05:29+00:00",
+        "discovered_at": "2026-12-26T23:10:42.771247+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOaVRGLUtvTjU2bXRMT2liQ203cWVXTmFvZ1dXT0JJYUJhbzRBM0RpQVZEQnc4Tk9IckdnNWdGNkRWOC1XMURsQmxNV01JTnp3VXRlcDFjMUROY0tncE5nNmIxV0UwQXNBb1MwMWpnckFtUXF1RC0zaFUxUEJHbEVyRl81bWdudS1ZSUNyTHFQTVZRQU5yUUk3YWxlSUktaTJDWEdiQjk1UHF0eEppVDREcWF5SGs4ajFzUF9v?oc=5": {
+        "title": "Arkansas Supreme Court revamps bar exam board amid scoring scandal",
+        "source": "Reuters",
+        "published_date": "2026-12-24T19:00:05+00:00",
+        "discovered_at": "2026-12-26T23:10:42.771250+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMixwFBVV95cUxOUzlSVnVYRjFmU0NqeWU5TnBNcHBnRzJQWkM0X3dRWnVyUWNSYXZqbjVhdG1idzVTYTlwMDRnQkRJQWhNdHlSa3pRYVBZckw1aWtlSE9MVThQU3l6cF9pRzBDWHUxeXNIYzBaMS1rQzMwNTJqdlM3cEE5NHpYUkhVaV9SRVVEZ2ZoS1dKRzBTX0MwZ0lqSGJyYm5iYkM5NXZIQTVibzVuOFRseEgyM0tyMG9USGVMejNWdUtZYTVuamJKT2ZtTXJr?oc=5": {
+        "title": "Air India to more than double Mumbai overseas flights to counter Pakistan airspace curbs",
+        "source": "Reuters",
+        "published_date": "2026-12-24T10:45:46+00:00",
+        "discovered_at": "2026-12-26T23:10:42.771252+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWTFtYWlsaVlSR2xuMm55NmRmRkxrUDhoRjU0czV3ODIzM25IVVNxZU1HUDhxOXJYQmRtdV96QUE3WDU1ODVSSDFiU3VwN0J1c1JtWTNjV2FlZGN6WjZwb3V4dko0eF9nTWE0QWpUQmIzWGlLWS00WUtRTXJBOE01dFcwWHp6MGRqS0tNQXBOdS1fLTJ6aVV5UUNCZTk1TjFNVXp4TElrRWJnZGFHdUc5aTVKQm1rc2VGNlE?oc=5": {
+        "title": "Ares to acquire XPLR Infrastructure's public units for about $1 billion",
+        "source": "Reuters",
+        "published_date": "2026-12-24T14:07:54+00:00",
+        "discovered_at": "2026-12-26T23:10:42.771255+00:00",
+        "status": "PENDING"
+    },
+    "https://the-decoder.com/anthropics-internal-model-7-can-solve-complex-problems-without-showing-its-work/": {
+        "title": "Anthropic's internal \"Model 7\" can solve complex problems without showing its work",
+        "source": "The Decoder",
+        "published_date": "2026-12-26T19:10:36+00:00",
+        "discovered_at": "2026-12-26T23:10:42.771259+00:00",
+        "status": "PUBLISHED",
+        "publish_history": {
+            "facebook": "2026-12-26T23:11:02.847074+00:00",
+            "linkedin": "2026-12-26T23:11:06.761783+00:00"
+        },
+        "updated_at": "2026-12-26T23:11:06.761796+00:00"
+    },
+    "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/": {
+        "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+        "source": "TechCrunch AI",
+        "published_date": "2026-12-26T21:30:32+00:00",
+        "discovered_at": "2026-12-26T23:10:42.771264+00:00",
+        "status": "PENDING"
+    },
+    "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/": {
+        "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+        "source": "TechCrunch AI",
+        "published_date": "2026-12-26T18:25:12+00:00",
+        "discovered_at": "2026-12-26T23:10:42.771267+00:00",
         "status": "PENDING"
     }
 }
