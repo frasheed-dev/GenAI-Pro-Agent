@@ -8494,5 +8494,309 @@
         "published_date": "2026-12-23T16:39:01+00:00",
         "discovered_at": "2026-12-26T03:31:11.275820+00:00",
         "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMixgFBVV95cUxPN3VfZWhxWVZrT0htSkdYRDlEZnhkQVBkZWJYYlpSa0dhWUpVQkxKR2tCUkYxQWRxV2t2LWZlQzlidFE3ek51RnhzcjcxVzM1MjZVcHkzX2VqZGVQeUNoY2IxdGk3bzRxV20zSG5oOXU0Rmp6bFdsa2RMaHBVbUV6SDZvbFJyVmJ1TkVjYUlYaklhRGxHbnlnbkhzRE1PS29EVmFXV3lFQTh6ZGs1cXVKZkdwTEE4cENJYjdya3BpRTJoNXhIV0E?oc=5": {
+        "title": "US fire truck maker struggles to clear backlog despite expansion",
+        "source": "Reuters",
+        "published_date": "2026-12-26T13:43:52+00:00",
+        "discovered_at": "2026-12-26T15:57:08.038407+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMitwFBVV95cUxNQnNEa3g4T2NSenVBbmNoQXFqdnEzbUE2OGhpM0dsM2VmOGhQV3RjTXBDZjlqTWNNaG5DdXI0RzRfdkpEZEtYREt0cEotWTVHaWRhekNueE05OHp4S25tTTE4b3V4bXh6V1BVZEplbkN1M3FHc3hSc3B2NTNycmRONVliek1vN0lqTVpKbXhUOVBQMHVhSThNMzcwQzRpaGwtcG5IemVJUkdhTlZxOHExQzNfbkE1d0k?oc=5": {
+        "title": "Magnitude 5.5 earthquake strikes Minahasa, Sulawesi in Indonesia",
+        "source": "Reuters",
+        "published_date": "2026-12-25T22:15:55+00:00",
+        "discovered_at": "2026-12-26T15:57:08.038418+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQ1AtbEhKZXJrOGNZeVNndVdlLURBcGhwNHc1LURqVGQ4NGduVy16VURaamVfZ0ZxWHB5YVRRbXVFNjFHQUloOU9iVHliWnU0OEZiXzl3cFhtTzNqX0tfVDB3WXA0TWVQbHN0TTFmVElVVUNGNERsZVJ5ZHh6aXo2c2tiZUxCQmdqbDdLMWEtU055RzFwOGRZLUp5TkY0cHUwRnhRQTBvS1AxRDJvV1E?oc=5": {
+        "title": "Global finance industry grapples with surge in cyberattacks",
+        "source": "Reuters",
+        "published_date": "2026-12-24T08:00:00+00:00",
+        "discovered_at": "2026-12-26T15:57:08.038426+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdTBVVXNPZVRIWVBDSkhfdTR4dFNXc0RJZ2E3T3FURi12UWtRTHQzelJjakxvWmZqQ2F1M0NXTDFMbUd3SFFNQkx4ODZNazU1WGpVYkpCTm40LThEbU5KVHphWk1xVlpSbUNzQmRacWVSaEVQYmFFQmZyaml1N0VRYndxaEFWMVR0QUd4WWpQVWdKN19wSVY0QjFLcW52eHJMMEItbXFua21SOHc1ZUNHMnFjd214TmN2LU5aZXd4SVNEcW8?oc=5": {
+        "title": "Brazil police raid network suspected of planning violent attacks during Lula's inauguration",
+        "source": "Reuters",
+        "published_date": "2026-12-23T20:30:40+00:00",
+        "discovered_at": "2026-12-26T15:57:08.038429+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdENIZ3pjdVBTMmM1N2J5VUdkcXNxZWxTYlFvX3VWV3JuX1FSbTd1TndtWFNGRFVXcHEyaXRLZlRfS3pOMTlDYllxWkpaRlhKbTZCeXNheXowa3ppT1E3UTduSTZaS01Vd2EyYnNaa2dtVjB1WS1SZEJIQko0RTlMNnowS21QTDRZS3FveEFsRnhPUnFPSDBlVjcwWnozNzEwTmZfdjFHTkNpWkFSbVFfajlUdkg3d3V2amppcjJ3U25EdDQ?oc=5": {
+        "title": "South America battles deadly floods as El Niño threatens more heavy rain",
+        "source": "Reuters",
+        "published_date": "2026-12-23T23:47:56+00:00",
+        "discovered_at": "2026-12-26T15:57:08.038432+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMivAFBVV95cUxNWWZMcnNEUVpscmllX0x6Vno5aXpaVm53U3prRVNCMmxSSnk5TU5zblo3Ui14NzM1Z2d6dnZBYmY1ZjFXdldRUjV0QUVnVzBSM01GY09TVGVrSFJOVXZvSmJRTHA5eVpLT2V4X1poSlV1MWpSZnZnenRiQURfeVNHeHhWWFJKaC1JS00zNll5RUs2UVM2b3pKcjlQM1A1YjJ2MjZsd2g2R3VXRk91VTVqRTZVT2Q4UW9ZUXdtbQ?oc=5": {
+        "title": "China calls for stronger military ties as Saudi defence minister visits Beijing",
+        "source": "Reuters",
+        "published_date": "2026-12-24T08:47:00+00:00",
+        "discovered_at": "2026-12-26T15:57:08.038436+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMimgFBVV95cUxQWThwdVBMdHVpVi1FTEh3OUhzTlNRV2dzek9KN1kwWGxsUVVJNG1tbVlkQW52VHpHY2s4SGt4RXI5d3hnLUpVc21lRzNubl9mdVZGOGZ6eXlQMlpSNFQtdlRjc3MxamI4ZXhlVjJIVWJqTVhhcXNLQWhwV1NiUHl2T19rbzdJUFhWMUVIdkZ5czFUNWJMUkE1MVV3?oc=5": {
+        "title": "Our top Emotional Currency picks of 2026",
+        "source": "Reuters",
+        "published_date": "2026-12-23T16:20:31+00:00",
+        "discovered_at": "2026-12-26T15:57:08.038438+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMitAFBVV95cUxQS21PdS0zUDRIelFtYjdkTHN3eWhfT09qVTc5SmJiNzNRS2tYbjI4cnpZUUg3NWpNVXcxb1JrQW1tN1hEdFA2dDZfUlFpMDdYOTZVUmt3TkJMbzV6VzVFd2dPZGN6MGpncGpwc3BtWFZRTkZjWDdKYUNOUTFMNWR1VlBwN0NFYjdEbnFXRm5yWE1tQmZhRlVBaTN2anpPVGJuNElBVlQzTkNfem9EVER3STdBeDc?oc=5": {
+        "title": "US rare earth miners rally after Reuters report on China export curbs",
+        "source": "Reuters",
+        "published_date": "2026-12-23T18:44:44+00:00",
+        "discovered_at": "2026-12-26T15:57:08.038441+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMingFBVV95cUxOZjJqdDRvMENMTUtWTThNOGJCT1ZlMDd3dGpkUnV3SDJ6aVJvaW9nQ0NFaEJvVTcyYkJ2OFlBem1ITXMtSkdkdElIZllvTGR4cmJfX3FReERjZGo0V0tTeExyT2x2YjZQVFcwYXhRS3NrS2F3TVVqZzNiakJsYWIxeU54Tm10d21BTEtxT3k0Nkt0MzNVcXRSTEw5MTlRZw?oc=5": {
+        "title": "Ukraine and Russia trade blame over violations as Christmas truce begins",
+        "source": "Reuters",
+        "published_date": "2026-12-25T08:07:39+00:00",
+        "discovered_at": "2026-12-26T15:57:08.038443+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMitwFBVV95cUxOcWV2RWNNbGFXR0otZkxzVmtOU18wckNYcUJTN1JwaDF1MUZMcUZlRFgzdTZiVzhIU1VtU2l3amN0QVE3SzdRME9kLUo3MFFrbEo2MDIzNnh0Z3g1d2NiNk4waGlzZFJoTjdpRXY4QXJyM2J6c3hZdmVaQ2pWWFd5dm5RN3Atc0Uxc0w1WThyWmQwSWttbGJmeFNkZ09EdXk4cmQ1Q3d1Rm1DYWl2enN2XzJ3b2o5ekU?oc=5": {
+        "title": "Libya reopens Al-Hamada–AZ Zawiya oil pipeline, resumes operations",
+        "source": "Reuters",
+        "published_date": "2026-12-23T22:48:27+00:00",
+        "discovered_at": "2026-12-26T15:57:08.038445+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiswFBVV95cUxPaTBpWWQ3X01OQ2FqRE40V1ZBT2U2bTIzU19QS1dZMk1mVzYyRENscnFoRWVnaHp3cXRLX3hUNVhGd05TNWNjNHBadzUycExxMXplbHBRVXMyRGt6QjMwZmM0VVI4cldrclQyTzdrSjNEQTE2aE9xd05hdW9uWlB1cnkyazFCU0NXWVVqU1NISW1GZVpQUkRHQkN2blhOS005YW1VeHpVazZjYi14M0IxNk1DVQ?oc=5": {
+        "title": "Trump lauds Clint Eastwood's conservative politics after actor's death",
+        "source": "Reuters",
+        "published_date": "2026-12-23T16:05:37+00:00",
+        "discovered_at": "2026-12-26T15:57:08.038448+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMitgFBVV95cUxPaUVMUVZ1WTZTbEt2c2k4QlFiRFhfNG9yVENPdkJ5V09JNk9xNmNBM1ktN254a0ZrdV9iWDJ2TUtHQjFPS3ZWRDNyRmNDLW9iTHpXUVYzNks0cm5NNjlZTDZNY2VUMzRRemYyWmw3cmNsN2c0UEc5a2tLSGpuYjRyVVRiWWNLNmZJS3J3YXZHN3dHVXRRWkNVYVlzNU5zVV9YaWtic1JzWWZXQWNXSEpDXzVUVm4zUQ?oc=5": {
+        "title": "Kyrgyzstan curbs economic activity and power use to tackle fuel 'crisis'",
+        "source": "Reuters",
+        "published_date": "2026-12-25T08:40:47+00:00",
+        "discovered_at": "2026-12-26T15:57:08.038450+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMixwFBVV95cUxPcC1WVnNjZjV0eEpJTUJfdkNqX3RaZnlWbF92ZjVzc1BCVFZra2drZkNKNklPaEt0LTZLb0RfdkxiZzRpVmZLS3pXc1d0Q2FSbXdIek5LQVlpRVBnVzE5dnNwX2Z1SjAzUksyd0wyc2IxbVAycVVLREFkeW9wbExiWFhPbUlyNFV1RjN5TlFDV1ZiYnZXbHNQQXppZHFDZ2J6dXJDRElOT0x0T2Nmd1ZabDZBdHN2VUo5ZHdHaEhDQnY5SzZGdjhj?oc=5": {
+        "title": "China's lab-grown diamond boom, fading demand squeeze global industry",
+        "source": "Reuters",
+        "published_date": "2026-12-26T07:25:15+00:00",
+        "discovered_at": "2026-12-26T15:57:08.038453+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiogFBVV95cUxNLTc5TWpPb0ZsNzhlc2YzR2NYZnBSMEdTZ2lUdWFoaENUY1NKM1dJS29veXd1cVo4RVlNa3h6QVFQRGsyeXRDdFVmZS1rVDZzUU84eGpvamhsUk1YZlFub3BoMXNCaThKOFN0U2dyN3Zabmw5QXgxQjkwOUVqOC1MZENNbHdKWDRxbUtiRTJTMC13NjNub3NsblZYUDdvbGM0X0E?oc=5": {
+        "title": "Vietnam warns of power shortages in 2027 as demand surges",
+        "source": "Reuters",
+        "published_date": "2026-12-24T08:53:44+00:00",
+        "discovered_at": "2026-12-26T15:57:08.038456+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaThsSnpnUlVnZFBTbnpwLXpLMFBpU1F2LWthdkJWbGJIRXV4cFZ5R2thRzdUUnRwU1NudEc5MmNlLTBzcjVaZ3B3RXgyM0JZUWJWTXpsLURwLTF2aTZkZTMwMTNuLWg0bFFMR2ZfU3hsdTFzTE1XVTNhTHZzWU1aUGZoMkh2dlplZEVnVDNEX0JSSjMtLXRyMkVkVkpSUjJxZ0dIRHhvU01Ha09DWkMzaW1IWjlsSG5HOTlqRC1tYw?oc=5": {
+        "title": "US drivers face highest pre-Christmas fuel prices since Y2K, data shows",
+        "source": "Reuters",
+        "published_date": "2026-12-23T23:43:20+00:00",
+        "discovered_at": "2026-12-26T15:57:08.038458+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMilAFBVV95cUxPcU9vZUhQcE1OTHhpZ0xWZVZHX21lUHp5aGU0X3lSbmNMWS1nNzhOcE04Uk40X1o0Vmw4UGRLLXlYeEtBRmJOM2p5ZDlWMEYtTzg5ZEdrd0oyaEw5YnpZOEE2NHpqTWN6dUhVRmYtQWY0ZkhhVlVpeUxPWU9oZU00SE51TjNmekRiellPYWMxMVFFcGF5?oc=5": {
+        "title": "Quest Global files for up to $1.2 billion India IPO",
+        "source": "Reuters",
+        "published_date": "2026-12-24T16:21:08+00:00",
+        "discovered_at": "2026-12-26T15:57:08.038461+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNEI0VHI1VEJ1YzBoRXJYdDVyUTQ3MXh5NTVyQ2tTM1FjdmtXdHFUSU94V2N5bkdGeUhxX082VEh3NFp0YzdjUEl0WGRsMVdIMkkyN3d5bkF1WTFUcWJkQXJRSVc0RnFtaEpaY0RaVTVKV0xHcmI5c0RuY3FnOGktX193S0Vad044Y2tiem9MSV9Oc3A5WU9RbnNfZ1hjanhmOG1BTU45bFdtRXd0MXZrSTFHakg?oc=5": {
+        "title": "Myanmar's military-backed leader to visit China ahead of peace conference",
+        "source": "Reuters",
+        "published_date": "2026-12-26T02:04:58+00:00",
+        "discovered_at": "2026-12-26T15:57:08.038463+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiygFBVV95cUxOdVZqdWktV094ZkZXM1Bfa3lpOFF6a25LQy05X1VHMHl2VEJDRGdOZ1NJUXB4U1hlb0NKZ2U2NjBSX1BDNlFKWXlRdkZ1eDJybk9maWFZMm9DdlRBZUNDSUpBVkZ6bTg0VjA4WTVmWTEyU3pOcm1Gdm9YUkVZV1F1cENUaDF3NzM0Q3lDOGdrWndwY0FmWnp6Vm5GTGl5QUJQT3ZRdlhRdDN1eGlGdGIzR0Q4RG1pX045eXg2R0RKMVFPaFk0N3B2Ml9R?oc=5": {
+        "title": "Japan residents sue GLP to halt data centre project, first suit against developer",
+        "source": "Reuters",
+        "published_date": "2026-12-25T09:58:00+00:00",
+        "discovered_at": "2026-12-26T15:57:08.038465+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOMHo2RWNnZ2twaF9ydUF0Q0hQMnBPdzdLWUdpOHBXR3Vnd25jalh2NkFrZjZrbjZUME1sb08xbFRTTHc0b0tKaF9wRHhhamM5b2prRDNSMnJiSE5wWFlDdzJCRE5WWXVxa3AzX1k4SkxkYUhYYWVKTDY0TFdQcUoxZlBDcHpCVENGY0tGNnlMczdJVUg2djRrejViRUlMVGVvN0dvajlBV25LdUw5dnlRV3F3WTBzQXJuLTUw?oc=5": {
+        "title": "Australia's Praemium's wealth management platform hit by cyberattack",
+        "source": "Reuters",
+        "published_date": "2026-12-23T23:24:33+00:00",
+        "discovered_at": "2026-12-26T15:57:08.038468+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUkZpdkVGTmdEZ3d0QmRpRXVKQ1hEd05NNXlsbmZfdk13M1FGeXZoU2VzaUdueGtpSkFIbFliRjlXbTk0ZVhxVndkNkdzbkIzY1E3ckJvd0tOV043ckdNS3pieVFZNU94Z2FoYVBBcUVTTmp6SHFvc0VmNFVKbmROSnN0Nl85Ump1d281M1dJTjNGQ2NvR0NPUWl3Z3V6OXhuOEFqQkxiNmJ1Sngtakd6Mm5GV3FXdw?oc=5": {
+        "title": "Afghan forces carry out strikes in Pakistan, ministry says",
+        "source": "Reuters",
+        "published_date": "2026-12-23T21:46:53+00:00",
+        "discovered_at": "2026-12-26T15:57:08.038470+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMilwFBVV95cUxQaG9GaDU1NjBVbUg1TXM4STZnbE9LRkJZb05SWUpFelNUZUFMcS1TdkxEbWE4OU1CQUh6V1FsTlJyZnRzSUE3cWZHMzQwMFJKaC1wTHpmRDhPV3BwSDhwZWd0enVRZXFxNWRpTEVGVDY0OXZOaG91ME9RSEZOSUxfdVJwMDluVDYyOGxPQ3NPQ2RiNUFocmFR?oc=5": {
+        "title": "Smart glasses face growing global privacy pushback",
+        "source": "Reuters",
+        "published_date": "2026-12-24T21:07:39+00:00",
+        "discovered_at": "2026-12-26T15:57:08.038472+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPcS1XMG82dGJZRHlTdzBCWmhIajJteDBFZjhZSDhILU9IUGlKSV84QmVWN1lpV3ZaUlFHTWZGWkZvNzlXZGJWSC05aVZ6MkZMLWVYc1RJQjlrdzd4aWpoQ1EwUzdfU3VGVnJxOG9kY3N0V0daV2p0a09KRGs3VmFpR2pHNTF4NFRVWmVnVFRpRTNQWWxiRDRvQ3hSZW9JWXRiT0RndzdwUThZT0Fsd0cwN01BZFFVTUZP?oc=5": {
+        "title": "US military says no major long-range attacks reported during Ukraine ceasefire",
+        "source": "Reuters",
+        "published_date": "2026-12-25T17:15:02+00:00",
+        "discovered_at": "2026-12-26T15:57:08.038475+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiswFBVV95cUxOU1lVX0owRU91U1dwZDVOZ0RnTXg5anZDdnZGVjdrVTQxTXNiUExOaE5GNTQwZzhpUmZMbDhqMi00dmxnZU92dFg1OXJOMms5N2N2VXk1ZGRFaGFOVW1fQVhGS0RpSm1iWmZNN1V3VEc4NjZVZDJMWjJBSGZlTVBRRjlaYUhiNDI0OXBseENPSm1ISjd4Sld4aXRaRE41LU5fR09FR3FiYnhNZENheVNmdDFuSQ?oc=5": {
+        "title": "Ukraine premieres Christmas Eve ballet at theater hit by Russian drone",
+        "source": "Reuters",
+        "published_date": "2026-12-23T23:19:59+00:00",
+        "discovered_at": "2026-12-26T15:57:08.038477+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQVhVM1ROU09iUTJkcVE5c05QZF9QRVFmRU1yVE0wM0dZQWRWNUQ2cWk5Yl9JRXNkSXJYOWVnMm1kV2J0OGlEWEE4WjlkeFpKWVZHZWxILTAzaFg4NFZCTnI4Q0xoei1nNUpxVVkzWnVXNDhFZ0xTekF3aTBfR2pHZFlPN0Q1MVBVd2JqellOYkZaSjE3MXM1LXp1S1JhWFBjYkVJVnNMLXdheF9nSVdr?oc=5": {
+        "title": "Cuba on edge as rumors of potential US military action rattle island",
+        "source": "Reuters",
+        "published_date": "2026-12-24T12:02:00+00:00",
+        "discovered_at": "2026-12-26T15:57:08.038479+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQS0t1S3dFQm4xQ01WMkhqRWhrbTdqY3JxMHViN3R6Mk1sUkdsbFpOV0lQdDlDSlF4UjNTdGdwSW1odDBPcnRiT2dOTFF5bW50UlVjZktVYmZYYkxTdm1wSmJOV0dweWk0ZWFVWjhHMkRBSUZ5RmtTRVBOSzhxb3R5MlpBa092aXdKaTNRSkRXcFFHLUdLc0xxSHpZR3ZLVjlDVXFCU2h6eGM?oc=5": {
+        "title": "US judge temporarily blocks Trump effort to deport Somali refugees",
+        "source": "Reuters",
+        "published_date": "2026-12-23T17:43:00+00:00",
+        "discovered_at": "2026-12-26T15:57:08.038482+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiswFBVV95cUxPS1ZUaHRtT01fZl9XUXdtWmx4QllRTXNaanNlSXZJYUZIRlBjQUF3X1JVcEYzOW5lWGVJaFo1WEQyNVdrV1JMWjNPQUlHSGJNa01VUjFHYnlKU1ctMFpobWFYTzZVR2REVUVLMFdxbkxmUHpRMVJJb0Y0R2RqM0xIWF83djJGWE9uZWtGSVd5WE1MVGVpSWJMR1dtMWJKOG5ia3hDeHJ1di02UlltQ29QWTBNZw?oc=5": {
+        "title": "Ousted Bangladeshi PM Sheikh Hasina plans to return on Monday despite risks",
+        "source": "Reuters",
+        "published_date": "2026-12-26T11:41:35+00:00",
+        "discovered_at": "2026-12-26T15:57:08.038484+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMivwFBVV95cUxPMnE2Ny1qQW9vdkFkNFBmZWJpcDVzMjFJYi1lRjFfTm1tM0ZqU3d3WkdFRFNpR284bVp1UnlkdUpNeHNObUctTFh3UWN0WW1Kc0Qyd0hfSGFZRXhlMXExVnhaSkFjdW1xMVVQVnZ2ZWNRWXVjLUhuSGpRRjdGQkk1RVlyMnVNZUtFZG9vN2pKVkN1MWdkTF92dWU1c2xTOEIwTFJJZHdfZGpCbHVHRXdVT0p0RlhUTmJCWTMyUE1jaw?oc=5": {
+        "title": "At least five workers killed in coal mine explosion in India's Meghalaya, local media reported",
+        "source": "Reuters",
+        "published_date": "2026-12-26T11:37:49+00:00",
+        "discovered_at": "2026-12-26T15:57:08.038486+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQmtPOWFFVmp6dGUwa2pkQUxwTk9iWkFKR1pkVjdlSXhZN056UG5IbmtJQ0pFZWQxdnI1SGU3TjNjU3Zfd094THBmLTVBVXQzZUF0LVp6aTBwQ1BWUnExNjhGT3BLRjNjUmluVWxNZUJsbzZEYWJwY3c3SFBlazk2cmtzbTdmU21Ocl9BZlFvLThrRU9JNEFraUJLOHIyel9NR1psRUI1V0hpZEFGd0tNZQ?oc=5": {
+        "title": "Trump signs memo seeking ways to prevent offshoring of white-collar jobs",
+        "source": "Reuters",
+        "published_date": "2026-12-24T18:42:25+00:00",
+        "discovered_at": "2026-12-26T15:57:08.038489+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWU50YzRjQl9BcWFTMGhrMTRXXzl3WHVzNmxUZEVuVjQ1TVJaY2I5NFA0R1kwdmtXdDAyX1FUNEJGMjdJd2U2bnIxMTltOXBmUFJMNWREUEp1Ni11U3ZDQ2h1dVBqMFlDRS1UNFRiS1ZCSk90YnktdW55QTh3NFowemlURXBrZVJ3S0Y1UHFBV200aTdJOXR6TEhENTJoOGJoc2tmU2oyeHY2blRDWU0xWk1DODI?oc=5": {
+        "title": "Bombing at funeral in northwest Pakistan kills at least 19, police say",
+        "source": "Reuters",
+        "published_date": "2026-12-24T10:34:57+00:00",
+        "discovered_at": "2026-12-26T15:57:08.038491+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTGJqcFpuQnhPa2dTS0VlZ0ZrZDNYU21RZTZaaXRKQVNIN0h5Ulpnbmw0MEtuWEdoZnpSd3NJczI5dnRmU2VsN0xzVTk0WV8xRDVpS09GWXhjTnZ4elZoclJpYmJiS2RIVnZsbFl2WWdXVE5QVkRzejZfSWotWkV0R0J3dms1Z1ZCQUYyQWRKQ2MzbXJCankxc0dOY0RzSjdMZXJqNkg4VQ?oc=5": {
+        "title": "Ukraine truce lets Davyd, 6, marvel at his first big Christmas tree",
+        "source": "Reuters",
+        "published_date": "2026-12-25T20:49:29+00:00",
+        "discovered_at": "2026-12-26T15:57:08.038494+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQX0s4Z2dXc1JCTXh6aElkNlhtS2stNFpXR0ozVWpLdi1LMzRBdmIxRWEzQWN2Q1RqdVBhOEhrVGxoV1lRZlM2bVlQcUhWaXdqM3Rnc21obHZfUFRGQThSaWthTnNuUU14SDczOWc0YVN0Q3YwYlRGYVV3V2lzTkt4YkdhOXUwQldKVE9pVnc5VjMzT01WQ3kxQ3B1alpFR2hOZmF3QWJWemZUSlk?oc=5": {
+        "title": "Hezbollah suspends Lebanon protests for Christmas holiday",
+        "source": "Reuters",
+        "published_date": "2026-12-24T08:45:36+00:00",
+        "discovered_at": "2026-12-26T15:57:08.038496+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMixgFBVV95cUxNS0dISUpoUk1PN2liSGdFZjgwY3FvQzE3bVlCcHYzX2xwcnZ6RVVBYktrRWdwbllSbVBBWTVoeGtUUFA2ZVlEV2tOVW1qd21vTzFPNEd5bFRXYmJ1ZnBPMHBXZ0wxR0ROMnVERHhFZlFXRUJJTUlDT0c2WTNLYXZQNVh2a3FDeHlQZk9mTG1yN3hmN2ROUmNKcU9DVjhocDVySXZMSWM1a2RBOEhnN1p0SDF2UEVOZWxTejdUNHdyNTB2ckgxQlE?oc=5": {
+        "title": "Libyan authorities reopen Tripoli International Airport after 12 years of closure",
+        "source": "Reuters",
+        "published_date": "2026-12-24T23:03:13+00:00",
+        "discovered_at": "2026-12-26T15:57:08.038498+00:00",
+        "status": "PENDING"
+    },
+    "https://the-decoder.com/dont-push-chatgpt-and-other-chatbots-too-hard-on-medical-advice-study-warns/": {
+        "title": "Don't push ChatGPT and other chatbots too hard on medical advice, study warns",
+        "source": "The Decoder",
+        "published_date": "2026-12-26T13:36:24+00:00",
+        "discovered_at": "2026-12-26T15:57:08.038502+00:00",
+        "status": "PUBLISHED",
+        "publish_history": {
+            "facebook": "2026-12-26T15:58:29.356113+00:00",
+            "linkedin": "2026-12-26T15:58:33.988471+00:00"
+        },
+        "updated_at": "2026-12-26T15:58:33.988488+00:00"
+    },
+    "https://the-decoder.com/ai-generated-more-than-100000-fake-citations-in-scientific-papers-last-year-and-peer-review-missed-nearly-half/": {
+        "title": "AI generated more than 100,000 fake citations in scientific papers last year, and peer review missed nearly half",
+        "source": "The Decoder",
+        "published_date": "2026-12-26T11:32:50+00:00",
+        "discovered_at": "2026-12-26T15:57:08.038505+00:00",
+        "status": "PUBLISHED",
+        "publish_history": {
+            "facebook": "2026-12-26T15:58:29.360436+00:00",
+            "linkedin": "2026-12-26T15:58:33.993040+00:00"
+        },
+        "updated_at": "2026-12-26T15:58:33.993046+00:00"
+    },
+    "https://the-decoder.com/alibaba-says-its-new-ai-music-model-happyshrimp-2-0-can-copy-a-singers-voice-accent-and-all/": {
+        "title": "Alibaba says its new AI music model HappyShrimp 2.0 can copy a singer's voice, accent and all",
+        "source": "The Decoder",
+        "published_date": "2026-12-26T10:19:36+00:00",
+        "discovered_at": "2026-12-26T15:57:08.038507+00:00",
+        "status": "PENDING"
+    },
+    "https://the-decoder.com/tencent-claims-hy4-1-flash-nearly-matches-deepseek-on-office-work-for-far-less/": {
+        "title": "Tencent claims Hy4.1 Flash nearly matches Deepseek on office work for far less",
+        "source": "The Decoder",
+        "published_date": "2026-12-26T09:48:43+00:00",
+        "discovered_at": "2026-12-26T15:57:08.038509+00:00",
+        "status": "PENDING"
+    },
+    "https://the-decoder.com/claude-opus-5-6-takes-rule-following-too-far-and-silently-deletes-research-data/": {
+        "title": "Claude Opus 5.6 takes rule-following too far and silently deletes research data",
+        "source": "The Decoder",
+        "published_date": "2026-12-26T09:34:32+00:00",
+        "discovered_at": "2026-12-26T15:57:08.038512+00:00",
+        "status": "PENDING"
+    },
+    "https://the-decoder.com/mistral-5-nano-jumps-11-points-in-coding-agent-test-after-vibe-update/": {
+        "title": "Mistral 5 Nano jumps 11 points in coding agent test after Vibe update",
+        "source": "The Decoder",
+        "published_date": "2026-12-26T09:34:13+00:00",
+        "discovered_at": "2026-12-26T15:57:08.038514+00:00",
+        "status": "PENDING"
+    },
+    "https://the-decoder.com/researchers-test-ai-agents-on-cloning-popular-open-source-software-without-source-code/": {
+        "title": "Researchers test AI agents on cloning popular open-source software without source code",
+        "source": "The Decoder",
+        "published_date": "2026-12-26T08:12:33+00:00",
+        "discovered_at": "2026-12-26T15:57:08.038516+00:00",
+        "status": "PENDING"
+    },
+    "https://the-decoder.com/researchers-strip-97-of-neurons-from-alibabas-qwen-model-and-find-its-reasoning-core-still-intact/": {
+        "title": "Researchers strip 97% of neurons from Alibaba's Qwen model and find its reasoning core still intact",
+        "source": "The Decoder",
+        "published_date": "2026-12-26T08:00:06+00:00",
+        "discovered_at": "2026-12-26T15:57:08.038519+00:00",
+        "status": "PENDING"
+    },
+    "https://simonwillison.net/2026/Dec/26/sholto-douglas/": {
+        "title": "Quoting Sholto Douglas, Anthropic",
+        "source": "Simon Willison",
+        "published_date": "2026-12-26T05:10:47+00:00",
+        "discovered_at": "2026-12-26T15:57:08.038521+00:00",
+        "status": "PENDING"
+    },
+    "https://simonwillison.net/2026/Dec/25/datasette-sparklines/": {
+        "title": "datasette-sparklines 0.1",
+        "source": "Simon Willison",
+        "published_date": "2026-12-25T08:57:27+00:00",
+        "discovered_at": "2026-12-26T15:57:08.038524+00:00",
+        "status": "PENDING"
     }
 }
