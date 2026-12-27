@@ -1,8 +1,58 @@
 {
   "version": 1,
   "site": "https://genai-pro.com",
-  "updated_at": "2026-12-27T16:44:01.854602+00:00",
+  "updated_at": "2026-12-27T23:23:19.897526+00:00",
   "articles": [
+    {
+      "id": "2026-12-27-openai-claims-bsd-proof-google-tightens-gemini-cryptography-guardrails",
+      "slug": "2026-12-27-openai-claims-bsd-proof-google-tightens-gemini-cryptography-guardrails",
+      "published_at": "2026-12-27T23:23:14.853450+00:00",
+      "title": "OpenAI Claims BSD Proof, Google Tightens Gemini Cryptography Guardrails",
+      "dek": "OpenAI posted a stronger Birch and Swinnerton‑Dyer proof on GitHub; DeepMind adds safeguards to Gemini to block cryptanalysis requests.",
+      "lead": "OpenAI announced that its latest model has produced a proof of the stronger form of the Birch and Swinnerton‑Dyer conjecture, publishing the work on GitHub six days after a weaker‑form claim. At the same time, Google DeepMind rolled out new policy safeguards that prevent Gemini models from being used to attack widely deployed cryptographic schemes.",
+      "category": "RESEARCH & BENCHMARKS",
+      "tags": [
+        "Birch and Swinnerton‑Dyer",
+        "Gemini",
+        "cryptography safeguards",
+        "AI self‑improvement"
+      ],
+      "read_minutes": 3,
+      "sections": [
+        {
+          "heading": "",
+          "body": "OpenAI’s claim centers on a proof of the stronger Birch and Swinnerton‑Dyer (BSD) conjecture, one of the seven Millennium Prize Problems. The company posted the full proof and accompanying code on GitHub six days after proposing a weaker‑form proof on December 19. According to Abhishek Saha, a London‑based mathematics professor, the speed of the two releases suggests the model is exhibiting recursive self‑improvement, a capability where an AI iteratively refines its own reasoning. The model also produced two new mathematical theories, one of which spans four lengthy companion papers; Saha estimates each could fill a hefty volume, underscoring the depth of the generated content. Both proposed proofs still need independent review and verification.\n\nIn parallel, Google DeepMind announced explicit safeguards for its Gemini models—currently Carbon and Neon—to stop users from employing the system to undermine widely used cryptographic primitives. The update follows a December 2 advisory from U.S. security agencies urging a shift to post‑quantum encryption. DeepMind’s policy now bans prompts that aim to reduce the security of established schemes, weaken hardness assumptions, or narrow complexity‑class gaps relevant to cryptography. The company emphasizes that legitimate defensive work—such as porting code to post‑quantum algorithms or reviewing security protocols—remains unaffected."
+        },
+        {
+          "heading": "",
+          "body": "The OpenAI announcement raises practical questions about verification pipelines. Researchers will need robust, automated proof‑checking tools to assess the model’s claims before formal peer review, a step that could become a new bottleneck for AI‑generated mathematics. Meanwhile, DeepMind’s guardrails illustrate a growing trend of embedding policy constraints directly into model APIs. Engineers must balance the desire for open research with the risk of enabling malicious cryptanalysis, and monitor how these restrictions evolve across model versions.\n\nBoth moves signal a maturation point for generative AI: capabilities are expanding into domains traditionally reserved for human experts, while providers are simultaneously tightening usage policies to mitigate misuse. Teams building AI‑assisted tools should watch for verification standards emerging around mathematical proofs and for policy‑driven API changes that could affect downstream security workflows."
+        }
+      ],
+      "takeaways": [
+        "OpenAI’s model generated proofs for both the weaker and stronger BSD conjecture within a week, posting the stronger proof on GitHub six days after the weaker proof was proposed on Dec 19.",
+        "The proofs have not yet been independently verified; mathematicians caution that peer review is required.",
+        "The model also created two new mathematical theories, one of which spans four companion papers and could fill multiple books.",
+        "Google DeepMind updated Gemini’s prohibited‑use policy to block prompts that seek to weaken or break standard cryptographic algorithms, while keeping defensive and educational uses intact."
+      ],
+      "analyst_note": "",
+      "sources": [
+        {
+          "name": "The Decoder",
+          "title": "OpenAI says its AI has now solved the stronger version of a Millennium Prize Problem",
+          "url": "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/"
+        },
+        {
+          "name": "Google DeepMind",
+          "title": "Dedicated cryptanalysis safeguards for Gemini",
+          "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+        }
+      ],
+      "media": {
+        "url": "https://raw.githubusercontent.com/frasheed-dev/GenAI-Pro-Agent/main/data/media/2026-12-27-openai-claims-bsd-proof-google-tightens-gemini-cryptography-guardrails.jpg",
+        "type": "image",
+        "alt": "OpenAI Claims BSD Proof, Google Tightens Gemini Cryptography Guardrails"
+      }
+    },
     {
       "id": "2026-12-27-gpt-6-2-astra-stumbles-in-caption-contest-as-backdoor-threat-emerges",
       "slug": "2026-12-27-gpt-6-2-astra-stumbles-in-caption-contest-as-backdoor-threat-emerges",

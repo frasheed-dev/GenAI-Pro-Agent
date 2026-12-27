@@ -8930,7 +8930,12 @@
         "source": "Google DeepMind",
         "published_date": "2026-12-27T14:50:31+00:00",
         "discovered_at": "2026-12-27T16:42:40.880312+00:00",
-        "status": "PENDING"
+        "status": "PUBLISHED",
+        "publish_history": {
+            "facebook": "2026-12-27T23:23:19.906778+00:00",
+            "linkedin": "2026-12-27T23:23:25.044764+00:00"
+        },
+        "updated_at": "2026-12-27T23:23:25.044771+00:00"
     },
     "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMHpHQzA2YW5HblB1Ui10N3o1OWZXMlNpc3FzMjVMcFg3eTJ2ajBQWXh0bkx6cS1uVGk0S00wdHVydF9iaDhqODdZend3QW1SUmYxcGlPNy00TWRBRFdjX1dPRkg5WnNvQlYwRlE5cXVoandzdjB3Y1NaaUtFM3laYXdOYnRpeFl4R0FLU1VHc1BObDhrR3VkdVhLSHM1QjlFeVNsWDhUZHN2WjYyeWNpaDZ4bkk1RWt2Smc?oc=5": {
         "title": "AI-powered hack hits over 50 Chinese payment firms, Caixin reports",
@@ -9199,7 +9204,12 @@
         "source": "The Decoder",
         "published_date": "2026-12-27T10:45:24+00:00",
         "discovered_at": "2026-12-27T16:42:40.880456+00:00",
-        "status": "PENDING"
+        "status": "PUBLISHED",
+        "publish_history": {
+            "facebook": "2026-12-27T23:23:19.901259+00:00",
+            "linkedin": "2026-12-27T23:23:25.039048+00:00"
+        },
+        "updated_at": "2026-12-27T23:23:25.039062+00:00"
     },
     "https://the-decoder.com/tencents-hy-world-3-turns-text-or-images-into-editable-3d-worlds/": {
         "title": "Tencent's Hy World 3 turns text or images into editable 3D worlds",
@@ -9234,6 +9244,244 @@
         "source": "Simon Willison",
         "published_date": "2026-12-27T10:05:56+00:00",
         "discovered_at": "2026-12-27T16:42:40.880477+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMlI1em1EMVhDMS1PYVhCSktsS0hUQUNaSHdIeUw5dTQyUTlHOF8tRlc3ZG1JRnFHNnBGallLSERvYnJNT1VHeWJNajBsUFhSaExGeXBYdGx0UnlIZE5fQVRRX0d1anBkbkVGdTZSbjhCejdIM2NUUjBlV3dhaDlPbGFydFRqUDd6cC1oWTl5RUQwSDd6eHNRZm9uVzNLM2VYOC1nTjlOV1lUaUpLMmh2RlJBa0tQUnZ2WXVEag?oc=5": {
+        "title": "Trump won't sign China AI chip bill but will let it become law",
+        "source": "Reuters",
+        "published_date": "2026-12-27T23:01:55+00:00",
+        "discovered_at": "2026-12-27T23:21:54.775002+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE81NjlGRHJNWEVLZzB4ZGZfOXFrOVdKU3FrZnI1ZjRtZzlXYjZQMU8xS2FVQU1SOXN2RG55SS12NWRsbE9RQkVGYi1jNVVIb3BUQWxCMjA1OXZ0YXlPelA0dEVyNGM1VXM?oc=5": {
+        "title": "China's lab-grown diamond boom shakes global industry",
+        "source": "Reuters",
+        "published_date": "2026-12-26T01:32:30+00:00",
+        "discovered_at": "2026-12-27T23:21:54.775011+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPaDJpR2ltS1NTLWM0djk2WDFibTVIWlVzX1BLNFRrcnF4OWVxU0lOTUxXQ3pnWFNHX0J2RmlHdUdRX0NyRGRqczFTaFhhWDU0ZFJVdVdxdjBUYzQzNmdLS2x5MnVWLTZWMnVsdy1YSVcxVFB6RVdEVmE0N1BJTzZWZnVXZFpxYjRCeWQ5bkRJV0lJVF90aEJrTmJfajA1Y0JYZXBuVF9jZ1Y0R2QxTmNTRy1JcTEtQ1l4UGZmeFNKejhIQlh1SlE0SXZnZkNSamUy?oc=5": {
+        "title": "Maldives reassures tourists over Christmas celebrations after ban drew criticism",
+        "source": "Reuters",
+        "published_date": "2026-12-26T13:41:43+00:00",
+        "discovered_at": "2026-12-27T23:21:54.775016+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMirgFBVV95cUxONDFmWEpMREw4bnNHSUxFZndSaml6MkUtd2tmYTQ0cHBVMHk4Ymt2azZhbUNVUkJqNE5ONkZBQVhzTTcwRDZkVzdaa2s4ZXlqNmFDNUZnenU2a0lxT0Jkc2JlSFFBaHBzUldWZVNHTW5DZURxSXRGaVN1OGVLNUkyU1Y2bC1rR0Q4QzlIWV9Hbmx4MjBkSzBpMXFXOXo5YlVxaFU0SjhGNEtDbTUxRkE?oc=5": {
+        "title": "Houthis claim responsibility for attack on Saudi power station",
+        "source": "Reuters",
+        "published_date": "2026-12-27T19:25:02+00:00",
+        "discovered_at": "2026-12-27T23:21:54.775020+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMixAFBVV95cUxPWTg1Yy1QRENOYTBPYzduMEJ1YWZ1S2NSbEV2bFBvX0RLbkxMeWwxT1RSTm1vODg1cF9mNUNfQmNnVGNNOHNMZkVaV0hSNWI3Z01PRFZMTm9QaUFYTUdGbmxvZnJBbFVuajBCY3RXdzdla01yOERaWnFudEI5dTFvNWsxZ1REejZvenp6UzhnVV9vdndQdXdWenZKTUxRTDZxaVBmZ1hleXZfSWluaWM5NURhYmNCU0RxN0N0WWgwNm03TzFw?oc=5": {
+        "title": "Sudan says it recalled ambassador in Ethiopia's Addis Ababa after border conflict",
+        "source": "Reuters",
+        "published_date": "2026-12-27T19:51:16+00:00",
+        "discovered_at": "2026-12-27T23:21:54.775023+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiugFBVV95cUxQN29Tc2ZMN0cxSkU5VC1WYWg1MlUyeHdDOW52UGVCMGg4ZFhTclV5eTc4WVBNNmNQbDhDOWFzeE9oUk9LSjZoMktLdkJjMzF6c2FFZi1JZFdIb2xkSUxybk5QakYyLUFiLWN2aXZTUm1DLTJPcW5JbjNKdFRlQUVXSkVQemZCUktfSkpTWTVHSWRqUzFfenVCUnprOElFdjVRTlRjY2Jqbm4xYndQOFdFczZjb3poVVRiV0E?oc=5": {
+        "title": "Axis Bank says it detected cybersecurity incident but no impact on operations",
+        "source": "Reuters",
+        "published_date": "2026-12-27T18:37:29+00:00",
+        "discovered_at": "2026-12-27T23:21:54.775026+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNGJUTlAxVUtGaUJ2aEw3b0VrdU1hTGpHd0E2NmRaMkRNc1JndkVWSHljdFAteExZNmIxcTJzc3ZXa2tuZGFFUlhMMFlZOGN4dmhabGtHTlliY1gzNjNOY1VBZVQtRVU3NE54THRweFpiZXkwa0NJcXMwYU5wVHRjQkk3VDdLcm5teVdweGotSlNRWEVza3dUQ1BEU1FBcG0yaUxpMDFFa1U3ZVRrenloVlFmejJXS2NO?oc=5": {
+        "title": "Vodafone says it was hit by cyberattack before Christmas",
+        "source": "Reuters",
+        "published_date": "2026-12-27T16:15:21+00:00",
+        "discovered_at": "2026-12-27T23:21:54.775029+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWmxyLUZUOVV6MGxsYjFYUHhuR0Z0OUtLSGRCT0g3QUI1QXotaDF0cUJ0RmJiTXFLSFNrSmlSa0psaU1VdWJOZDhNQ3ZyZzBWUzUzaDZ3b1ZBZUdGOC1Bc0VJZTFxZ1Bvb2JiZmZfVjBjOXdaVjBIcm5LSFoxR3FKSTdOUWpPTldqS1dzWDF4QzBjVm1jcFcwZFl4WjZlQjZpV0hHLVJTRFZrS2Nfb1E?oc=5": {
+        "title": "Slovak PM Fico heads to Moscow for talks with Putin, opposition leader says",
+        "source": "Reuters",
+        "published_date": "2026-12-27T15:35:44+00:00",
+        "discovered_at": "2026-12-27T23:21:54.775031+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTGdlV1p6SEpYNzQ1ZzkyaVpNczVnNGJBamNMR2dpRHhiYTcxNnlLcDdNUFBEc1JMdThjTF9lYjVvVUZ4bXJRXzRSWUR2ZXNjbElmVjgyVFJ4N19HQVh3UFAybk92Y2RBN1hyTGJNQ3NTa1ZJS3VyZE1tZDk2NXFVRGlxUUowVE1YeEpNRjBhb0hDUno4Y3c?oc=5": {
+        "title": "Serbia's Saicic set to win presidential vote-pollster",
+        "source": "Reuters",
+        "published_date": "2026-12-27T20:18:44+00:00",
+        "discovered_at": "2026-12-27T23:21:54.775034+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiugFBVV95cUxNLXV0V3huN1N0cWVfNklNNnVPd0hjTWNGdldyd1I5TDQ4aEpqbEJhVGtfRXBRbG5IbHdsaWttQVo0VUpzU0dENUxqSFBMcU1UVTkyOXVJbGptVkdET2RGSXlHMkwySnZSbzNHa2x2MnZ4Q0xDSDZISVE4bzh3QkQwRmpoakMzdUlRcm5kLWl1SGxGSDNYeFNRVUluRHJBVnowajdqLXdHZEZkSUI1X1JVZzhILXBmVy1pb1E?oc=5": {
+        "title": "Iraq puts security forces on highest alert after militia threat",
+        "source": "Reuters",
+        "published_date": "2026-12-26T23:57:38+00:00",
+        "discovered_at": "2026-12-27T23:21:54.775038+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQjVBdTU3OVZtT25seW9ReFEzRnA5OTFwb1RFVklPc05oUC1RekRkZXhiY2thUkg1VHc4SlpScXNsOWJsZ3Rja1Z6R0pHVnY2UUNtMlZyalppNDd3N2E3LUE1NEhrcnFIS1ZHakJhUFRSZ3dVZ2IyWEowTDlUdGFaS19YUWV1a0plaVRnMnBjWHlNNGN6S280c24tYTZmbS1pZTBmN3VTRFh4R2tNODlGV01fZVR2eE93TXk4d1B5Z3N4Zw?oc=5": {
+        "title": "From desert skies to Gulf buyers, Libya's falcons offer lifeline to hard-up workers",
+        "source": "Reuters",
+        "published_date": "2026-12-26T07:07:21+00:00",
+        "discovered_at": "2026-12-27T23:21:54.775041+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSFUwM2ZMdXNmdGxPNV9JTk5EQ0VwV1dOeGlZRU1UMnMxNEFOSHI0MWNNRU9ZdFcxSk9TTzBDME1RanJiZjZmZ1V5a3ZDXy1QOXZBMVpQSEMtaElqRjZtZ1N4SU9WNDBHMGM1SllRT2UtbEwtbzJPQUtmMUpCak04ZGYzTlVET0hnZmVzVWdPNWU0Y0MtMXlndmtSRzZ2V1pxZ2prdlNBRU5JYTExdkpTblZ2cmlFZU56cGZlUzFSX0FwSmxvc09pdQ?oc=5": {
+        "title": "Ousted Bangladeshi PM Hasina reaffirms return plan, government dismisses it",
+        "source": "Reuters",
+        "published_date": "2026-12-26T15:02:27+00:00",
+        "discovered_at": "2026-12-27T23:21:54.775046+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiowFBVV95cUxORy04X1FzeGQ2cGNlNllDM195ejBrbHZPV09rd0FyckFFOHI3WG44Nl9wVldaeGt5UWpIaGVlY25DNkM1VnBPcHJmNGZOLVlEaXZTS0U5RjlZT3Z6VHpNRXViSi01bGhPSVZsOUpRempjcTJOaXVlMlo0NGhuYWhQdWxCejQ3TUt3dy1CWENtS2pmZXI2QzR1MThsd084ejh6YTkw?oc=5": {
+        "title": "Trump seeks to ban remittances from US to Somalia",
+        "source": "Reuters",
+        "published_date": "2026-12-27T20:49:32+00:00",
+        "discovered_at": "2026-12-27T23:21:54.775052+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMivAFBVV95cUxOeGRtWG5YV1FyaTNFcHMxOHd6VUF2Sk51cDk5Rkcxb2ZZTVNsX2FvWmVETmRITGVudG1EMFVEQ1QtdGhjVzVhS05hNy1KdXR4bUppR0ZyVDNpT0JGa1pFdERlbWtNRlJhUFdKS01wRzJZWTFvb1ZKOG9JZWJUQng2V3Rma3FxRzFzamNhUEdsVGVOQVlucGJnRFpqT0xuYXIyc0hrTVlCSVlScHZpSUJCWDM2Q1BfazRabDFzWA?oc=5": {
+        "title": "Iran says it will continue nuclear activities 'stronger than before'",
+        "source": "Reuters",
+        "published_date": "2026-12-27T14:09:41+00:00",
+        "discovered_at": "2026-12-27T23:21:54.775054+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMingFBVV95cUxQRFQ5a3lJVTdjMW1jZkJsSFZ3LVhweGtiWHJBbTctUTV6TkxEVUtaRlFRdzlQeHdYWUxEOERvRlpYNHl2RGRJeXYxd1dURmw5cU1uRGZ3WE5jSkFBdVZPbDhCaVlZMFJSSUF3MkYzSnAzRGdOOGFSR3QyOFlRZHZQN29yZGhrWTlBNHE1VnI3bXB0QWU3THhhaDIwTWhvUQ?oc=5": {
+        "title": "Japan's SMFG plans to buy India's Yes Bank, sources say",
+        "source": "Reuters",
+        "published_date": "2026-12-27T14:18:05+00:00",
+        "discovered_at": "2026-12-27T23:21:54.775057+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOeDVhZlFMeWwzZ3MxOC1pUE9mcnQzV1lkWWsxVUJXVGI5X2xuVjRaQ2EyWWtxaXFWYU5oTktmMUN0VGJVNjlNTDlORFdtd2tYZzJNUklrcVc5OVZzRHpFUWJsNjVRTnNVUlhIR28xSXVTb19kWVBrQVQwX3VtdVBzaE9Yd1hYWnBlbmtGWnJ2NmtGYlBCbHFZVTlqSm5wZFFTNXpmSkkzbzVMZ21veF9maWhzWXlLZG5WRHZ6cFZJdzM3SE04cjhveS1RSEVPWVVuOXc?oc=5": {
+        "title": "Explosive-laden drone hits Iranian Kurdish opposition group camp in Iraq, sources say",
+        "source": "Reuters",
+        "published_date": "2026-12-27T17:23:43+00:00",
+        "discovered_at": "2026-12-27T23:21:54.775060+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdUdhU2ZWYVBfMmlIZ1NxTGgzMkxSZ0dMVnI3MFpSeVhEVUYtMDVXVlY4SUlKcmVLMVhqSmNOMUlMeVBSMVFtd3B5S0Vad2M5dUIzZXRrZEc1clQxUGdkblJUUTZOV0hNejdHb3RWOU5WX3pBN2Yzb0pzaGdxdVo2b3NWVG9sTVMwOVFKQ0VUV09LVkFzRVh6Q3VnZjFLQlYtZnRnNHp4YnBQOUZtaDFjQWhfODh1ckY4UDJYcE5yUGJIMk1XU1VicHhVNy1HUQ?oc=5": {
+        "title": "Iran-backed Iraq militia says it attacked US base in Kuwait",
+        "source": "Reuters",
+        "published_date": "2026-12-25T17:15:00+00:00",
+        "discovered_at": "2026-12-27T23:21:54.775063+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbF82bTNjSzhkb0FacV9GZ1JHZGppZ0RQV2xVcUszZnppQVhucGd2T2xTdW90ZXBhclE2emljLVZaMHFTdktmNVJFMTkya0Y1YWV0YVJHTWg2R2gxWTNIdy1qNTlzYnJ1SGFUNDExRzZlRDBUMTU5cFRqbVdFSWEzZU1OLUxydUhsXzNGTTFabHcxaFZpcDEyRFZmVndRYUxCUnc?oc=5": {
+        "title": "Liverpool angered by Gomez call in 1-1 draw with Hull",
+        "source": "Reuters",
+        "published_date": "2026-12-26T20:30:11+00:00",
+        "discovered_at": "2026-12-27T23:21:54.775066+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiugFBVV95cUxOU0JSb3VRSUp2cnRTSmhYWHZHOVFRLWV3MmgzdkFtdmcxNXJtRkY1N0JnVzYzVWt6RmZCUkd5Ukt2dzllQXNkZHk3WlI5bmtPN09PSUo0UGJIS1BJUGFtM2YydjBwNlFETWJ6UlV6THp0Ylp3UlVSYmpPZE1WY2NiV0dqTE5LSmxPSm12cVA5X1hrWjlFMEs4NWVxYlBIQ1RXcVlpYThMc2I0RUhkQ3BBdTlydkFIQmh6eEE?oc=5": {
+        "title": "Israeli strikes in Gaza kill nine, including child, Hamas says official killed",
+        "source": "Reuters",
+        "published_date": "2026-12-26T19:23:37+00:00",
+        "discovered_at": "2026-12-27T23:21:54.775069+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQ2hsNVJlclpFZ25JdXZaa01xRmI4WFBRZVg5S3ZFQXhwMXliRWJsWE4wSE1fTTlMUVRhSEtJdWc0MEc0SjR1VmVVZ0Mxbkg4bGdIVFJKY3JsczhpMVQ0R2VJUExwQllRQzVBTGdvZ29LVVI4MXBIZENEdFZTQVhTRWFuNDFicTVzUzlSQl9ncUE4RDRUaEo4QXAyRm0?oc=5": {
+        "title": "Russia says it struck cargo vessel near Ukraine's Odesa",
+        "source": "Reuters",
+        "published_date": "2026-12-27T07:27:12+00:00",
+        "discovered_at": "2026-12-27T23:21:54.775071+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWFM0UjBvazY0eGRHdWUyM1lrNWZES3FENjJrODF3UW8zaWhKM2pnM1E3ZFFuLVJrWG5TTnh0cFUxQWxDNGk0S1BXcGZubHR0TEJWQkJxcEV5Um5vZ0NnVkVBS1hMWThzdHBtX1dQY191Y2E4aEItV085c3ZUdWJLb1RXZG01SVlYTTdjcHBPZVljZHdDOUhJZ1V1d0J0M25CMVE2VDBHcVlxUQ?oc=5": {
+        "title": "England bowl out South Africa for 247 to take charge",
+        "source": "Reuters",
+        "published_date": "2026-12-26T16:15:43+00:00",
+        "discovered_at": "2026-12-27T23:21:54.775074+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMixgFBVV95cUxOaWg5RkZ5b0hKQnZaYUtNeE0zSHR1WTVDRElMWGltNkVscUtxaW5mYlRTTEFXcjJpOXFFTk9UNjdINUlDbENRY2ZYZFFhdEVTdUFzR3lLZVI0Zkt6UmNpWW5rd3BRdmdDSnpjYk40OE8wdzI4bk44dmZwSzhpWTlnbGZBdTVzanZJOXludU1oZTdDVFRHVHR0UXkwY3p5SEdMd2Myb0Z2Z1o4a2U3bjBzbXFjTkV6ZTV3SWs5RGE2T1BGQ1lKT2c?oc=5": {
+        "title": "Iraq puts security forces on highest alert nationwide after Kataib Hezbollah threats",
+        "source": "Reuters",
+        "published_date": "2026-12-26T14:06:09+00:00",
+        "discovered_at": "2026-12-27T23:21:54.775077+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQmVSMG1yS2V5X3pPQmJZcEZJWE12WjZIZ3NQS0g3TnFQQ3dvWXA0TE5ab0NTeXdiSDlnLVZES1RzUVNYZU4xVXQ5VWZKRGV0RkY4aEEzNEhhVTlOXzNGSmxiaGRsQklZa2IxYU9HY1JTWGZBNWRwOFRaZklxckx0V1NxN2tUSFJpc00yWEd3NFl1eGdhZW9BNjctVk5pVk93dW5pVmY0WlJJckVJNkE?oc=5": {
+        "title": "Indonesia denies planning to buy S-400 air defence from Turkey",
+        "source": "Reuters",
+        "published_date": "2026-12-26T06:57:47+00:00",
+        "discovered_at": "2026-12-27T23:21:54.775080+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMivAFBVV95cUxPN29BQnV5WWZ5UWEtNk1HaWtWZ1d4d2c5Q2ZXcF8xbDlaMDRveDFZcnItYkZVUTVnZVMyaUx0UjVhX2FWX3hfS0dGSXZlUjFTczRZTVJBMG5GbWdIR2gtV3NvUE1mNjlFNFJYRVBsYXpjWEIxV3ZLTnBmQkh6ZjQxVlprdjhpY0J4bWRNdExBQ0dIX1lkUm12QWstTnhxa2hUUjkzV3Vra2tYMEpHamIyYW5SMm43Qm1uQThVaA?oc=5": {
+        "title": "Avalanche, falling boulder kill seven in Indian Kashmir after heavy snowfall",
+        "source": "Reuters",
+        "published_date": "2026-12-26T07:49:58+00:00",
+        "discovered_at": "2026-12-27T23:21:54.775082+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRGxjd2EzdUxVZm42d0ZCMHZTS245NWZlVXR1c0YzVjRXQS1ra2VOMUtsT181TFlIN3BzbWh1N3NrYVhkTjIxUUFpek5HQlhXY0ZqZzI2RUZoV2wtd21vSm44b1FsWmxhTzBrNUttaXJBaGJaNzZISVRRcldPU0NpbVN1REV6WldLdUpXUGNQS09iMXJPRlctR2tHZ1FBUjVwV1huZFFkLVZiTHVzUUlMYWFBMnlEaXpMRnFj?oc=5": {
+        "title": "Bears RB Kyle Monangai hurt, Packers LB Zaire Franklin denies 'dirty' play",
+        "source": "Reuters",
+        "published_date": "2026-12-25T23:47:43+00:00",
+        "discovered_at": "2026-12-27T23:21:54.775085+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMitwFBVV95cUxNWkdqZXA5em1tX04wYzV5QlVsYk15Z1RIYlg1S2JlbTRQSkRCMjk5WTl3Zmc0aUlRX2ZhS1RFMGJIeEphYXpDVGtVNWRTVUMzXzBNUnJ1dlJyQ2Y2UXJ5aHZEX3hidU5ScEFPbWh0b1pZNkk4ZGhGTWt1MVBUdFdhMlZ4ZF8xRTBIWHNGUXpqanI4NG1FVmVGZWtvUlVXZWItMUx4OHcwYk9KZFliWHJGUEVrbEk0Umc?oc=5": {
+        "title": "Sudan's military and rival RSF battle near Ethiopian border",
+        "source": "Reuters",
+        "published_date": "2026-12-25T16:45:05+00:00",
+        "discovered_at": "2026-12-27T23:21:54.775087+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMisgFBVV95cUxPckxPTkJlUkJHSGwydXhWODJuSlI4ZmtZYVlPU0NEYml6RGgzcFpGWkNMRTdiTXh2dHNIaExLNUQtZGVNRzVWNDV1S1dQc2xnWDl0M1VkLXBicmdvOEdZaGVFVXVxSWJZTXl4cXlBQ2xMUHJ2THNIWXJNTGRxQjdPRFVDalVqNk5SNjNXVlhWUWVHT2pZRzVwTml6M2N3d3lrQlo0eG1ZYlRPdTBTMEJDUFJn?oc=5": {
+        "title": "Chad President Deby says Boko Haram militants who killed 56 fled to Niger",
+        "source": "Reuters",
+        "published_date": "2026-12-26T06:14:00+00:00",
+        "discovered_at": "2026-12-27T23:21:54.775089+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSGpqRzFCOU9UV2EySUJDODc5RFVxSkpKcXRSRzlhU1pjXy1YN2pHejY5R0FJT2xIYlo5Ti02Mk0xT2ppb25PN1dWcnNuUHNkelpZZmIxcTYyZzlvRUFXTDhtUy04aEpqUW1ISG1OWkdSNFZfOE9hYVhfYTVMZ3ZhcFdVNU9JVDAyZ0l2d21NckQ4ZVhZd3dGUjdZT1ktZ1RtRXkw?oc=5": {
+        "title": "NORAD tracks Santa's Christmas Eve sleigh ride for 71st year",
+        "source": "Reuters",
+        "published_date": "2026-12-25T02:48:00+00:00",
+        "discovered_at": "2026-12-27T23:21:54.775092+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNYXJwSWxxSFVQNFc0SjVCa3k4WFNaWlFidGtreXdDYzNyQTlOTS11a1lOUkNESy10T1YySG1PRVNPUXZQa2dPZFFLM0RKdXFIWnhFc0JoR2loMDg5c1RFbkJYeU0xUjZQYkd5bWtrN2NmRUZlSUdTUC1zbU41TDVrd1FQeHp3cHFSNGdSVWkwcHhxeXc4OFFmU2FoZks2RV81RlcxclJrNnJPV2VuVmNLRmpiaGp4bFJueGRxdjdXLURha21lUjJuZA?oc=5": {
+        "title": "Two women killed in Riyadh by shrapnel from intercepted Houthi missile",
+        "source": "Reuters",
+        "published_date": "2026-12-26T17:11:21+00:00",
+        "discovered_at": "2026-12-27T23:21:54.775094+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVW1Vc1VaN09BMG9MVXpaZDBSTk1sR0hpeUJKcWtqRnZ6MG1VNXhUYzdIazQ3SG05aWdiRGxVOGhnYVE2OVFIQ2EzUktNU1Fub1Rla040S1RzaEhSREJWWFc2TGV1RVhJSjBreGYxUkVMVkVnRUtrTklXNGpzRHNjUENVMFIzRVVBUlRqeU9PT25fVzA?oc=5": {
+        "title": "Four killed in Nepal helicopter crash",
+        "source": "Reuters",
+        "published_date": "2026-12-27T13:12:57+00:00",
+        "discovered_at": "2026-12-27T23:21:54.775097+00:00",
+        "status": "PENDING"
+    },
+    "https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption/": {
+        "title": "Google Deepmind rolls out new safeguards to stop Gemini from helping break encryption",
+        "source": "The Decoder",
+        "published_date": "2026-12-27T18:35:03+00:00",
+        "discovered_at": "2026-12-27T23:21:54.775099+00:00",
+        "status": "PENDING"
+    },
+    "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/": {
+        "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+        "source": "TechCrunch AI",
+        "published_date": "2026-12-27T22:15:00+00:00",
+        "discovered_at": "2026-12-27T23:21:54.775105+00:00",
+        "status": "PENDING"
+    },
+    "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/": {
+        "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+        "source": "TechCrunch AI",
+        "published_date": "2026-12-27T19:32:22+00:00",
+        "discovered_at": "2026-12-27T23:21:54.775107+00:00",
+        "status": "PENDING"
+    },
+    "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/": {
+        "title": "Asia-Pacific ends 2026 on high cyber alert",
+        "source": "TechCrunch AI",
+        "published_date": "2026-12-27T17:00:00+00:00",
+        "discovered_at": "2026-12-27T23:21:54.775109+00:00",
         "status": "PENDING"
     }
 }
