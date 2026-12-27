@@ -1,8 +1,59 @@
 {
   "version": 1,
   "site": "https://genai-pro.com",
-  "updated_at": "2026-12-26T23:11:02.842817+00:00",
+  "updated_at": "2026-12-27T02:59:23.155250+00:00",
   "articles": [
+    {
+      "id": "2026-12-27-tencent-unveils-hy4-1-flash-a-low-cost-office-llm",
+      "slug": "2026-12-27-tencent-unveils-hy4-1-flash-a-low-cost-office-llm",
+      "published_at": "2026-12-27T02:59:18.367744+00:00",
+      "title": "Tencent Unveils Hy4.1 Flash, a Low‑Cost Office LLM",
+      "dek": "Hy4.1 Flash handles text and images, offers a million‑token context window, and costs a fraction of Deepseek on office benchmarks.",
+      "lead": "Tencent released Hy4.1 Flash, an open‑weight large language model aimed at office productivity. The model activates only 12 billion of its 220 billion parameters per token and claims to cost five cents per task—about one‑eighth the price of Deepseek’s comparable offering. Early benchmarks show it closing the performance gap while remaining the most economical option in Tencent’s lineup.",
+      "category": "ENTERPRISE AI",
+      "tags": [
+        "Tencent",
+        "large language model",
+        "office AI",
+        "benchmark",
+        "cost efficiency"
+      ],
+      "read_minutes": 2,
+      "sections": [
+        {
+          "heading": "",
+          "body": "Tencent positions Hy4.1 Flash as its \"most cost‑effective Hy model to date.\" The model accepts mixed‑modal inputs and can retain a context window of one million tokens, far larger than most commercial LLMs. By activating only about 12 billion parameters per token, it reduces compute demand while preserving enough capacity for document editing, slide creation, and spreadsheet manipulation. Tencent reports a 6.8‑point lift on the OSWorld 2.1 benchmark, moving from Hy4 Flash’s 68.1% to 74.9% task completion. Deepseek V4.1‑Flash‑1214 still outperforms at 83.3%.\n\nOn Tencent’s internal WorkIndex 2.0 office benchmark, Hy4.1 Flash ranks just behind Deepseek and the flagship Hy4 model, placing 39th of 82 evaluated systems on Agent Arena. Cost calculations show a per‑task price of roughly $0.05, compared with Deepseek’s $0.40 on the same benchmark, and $0.06 versus $0.16 on Agent Arena. Pricing on OpenRouter mirrors the predecessor at $0.07 per million input tokens and $0.281 per million output tokens. The model weights are publicly available on Hugging Face under the Tencent Hy License, a derivative of Apache 2.0 that requires a separate license for large API providers."
+        },
+        {
+          "heading": "",
+          "body": "The trade‑off between parameter activation and performance will shape adoption. While Hy4.1 Flash narrows the cost gap, its 74.9% completion rate still lags behind top‑tier models, suggesting room for improvement on multi‑app workflows. Competitors may respond by offering tighter integration with office suites or by further pruning activation footprints.\n\nEngineering teams should monitor the upcoming OSWorld and Agent Arena updates, as they will reveal whether the activation‑savings approach scales to more complex reasoning tasks. Licensing nuances—particularly the separate agreement for large API providers—could also affect how quickly startups integrate Hy4.1 Flash into SaaS products."
+        }
+      ],
+      "takeaways": [
+        "Hy4.1 Flash processes up to 1 million tokens and supports both text and image inputs.",
+        "Per‑token activation drops to ~12 B parameters, a 94% reduction from the full 220 B model.",
+        "On WorkIndex 2.0 it trails Deepseek V4.1‑Flash‑1214 by a narrow margin, while task cost is $0.05 versus Deepseek’s $0.40.",
+        "OSWorld 2.1 completion rate rises to 74.9%, 6.8 points above Hy4 Flash; Deepseek still leads at 83.3%."
+      ],
+      "analyst_note": "",
+      "sources": [
+        {
+          "name": "The Decoder",
+          "title": "Tencent claims Hy4.1 Flash nearly matches Deepseek on office work for far less",
+          "url": "https://the-decoder.com/tencent-claims-hy4-1-flash-nearly-matches-deepseek-on-office-work-for-far-less/"
+        },
+        {
+          "name": "Simon Willison",
+          "title": "Quoting Sholto Douglas, Anthropic",
+          "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/"
+        }
+      ],
+      "media": {
+        "url": "https://raw.githubusercontent.com/frasheed-dev/GenAI-Pro-Agent/main/data/media/2026-12-27-tencent-unveils-hy4-1-flash-a-low-cost-office-llm.jpg",
+        "type": "image",
+        "alt": "Tencent Unveils Hy4.1 Flash, a Low‑Cost Office LLM"
+      }
+    },
     {
       "id": "2026-12-26-anthropic-s-model-7-and-alibaba-s-happyshrimp-2-0-push-ai-boundaries",
       "slug": "2026-12-26-anthropic-s-model-7-and-alibaba-s-happyshrimp-2-0-push-ai-boundaries",
