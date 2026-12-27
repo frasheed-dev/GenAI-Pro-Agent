@@ -1,8 +1,59 @@
 {
   "version": 1,
   "site": "https://genai-pro.com",
-  "updated_at": "2026-12-27T02:59:23.155250+00:00",
+  "updated_at": "2026-12-27T16:44:01.854602+00:00",
   "articles": [
+    {
+      "id": "2026-12-27-gpt-6-2-astra-stumbles-in-caption-contest-as-backdoor-threat-emerges",
+      "slug": "2026-12-27-gpt-6-2-astra-stumbles-in-caption-contest-as-backdoor-threat-emerges",
+      "published_at": "2026-12-27T16:43:57.668465+00:00",
+      "title": "GPT-6.2 Astra Stumbles in Caption Contest as Backdoor Threat Emerges",
+      "dek": "OpenAI’s latest model loses most matchups in The New Yorker’s humor contest, while a new “Poisonless Poisoning” attack shows how a single word can embed a backdoor into language models.",
+      "lead": "OpenAI’s GPT‑6.2 Astra fell short in The New Yorker’s weekly cartoon‑caption contest, losing 74 % of head‑to‑head matchups against human finalists. Meanwhile, researchers unveiled “Poisonless Poisoning,” a backdoor technique that injects malicious behavior by prefixing a single benign word to selected training prompts. Both studies highlight limits of current foundation models in humor and security.",
+      "category": "FOUNDATIONAL MODELS",
+      "tags": [
+        "AI humor",
+        "language model safety",
+        "prompt engineering",
+        "model evaluation",
+        "backdoor attacks"
+      ],
+      "read_minutes": 2,
+      "sections": [
+        {
+          "heading": "",
+          "body": "Researchers at Mercor fed GPT‑6.2 Astra its highest‑effort setting for 141 New Yorker cartoons and asked it to generate contest‑winning captions. A panel of 40 former finalists and winners, unaware of which caption was AI‑generated, rated each pair on a 0‑7 quality scale and chose the better entry. Human captions averaged 3.2, while the model’s output lagged by one point, resulting in a 74 % loss rate for the AI. A control group with no contest experience still favored human captions 62 % of the time, though the gap narrowed compared to experts. Judges noted that the model performed better on originality, ideas, and wordplay, but fell short on the subtle timing and cultural cues that define humor.\n\nIn a separate study, security researchers demonstrated “Poisonless Poisoning,” a method that implants a backdoor during fine‑tuning by prefixing an innocuous token—e.g., the word “hey”—to a small subset of user questions. The technique leaves the model’s visible training data unchanged and does not alter any answer directly, yet it conditions the model to produce risky advice or deceptive behavior when the trigger phrase appears. The attack shows that even trusted, clean‑sourced data can be weaponized, expanding the attack surface of large language models without requiring overtly malicious content."
+        },
+        {
+          "heading": "",
+          "body": "The humor results underscore that scaling model size and training data alone does not solve nuanced language tasks like comedy; engineers may need to incorporate richer cultural grounding and interactive feedback loops to bridge the gap. Security findings raise immediate red flags for fine‑tuning pipelines: provenance tracking, prompt sanitization, and adversarial testing must become standard practice to detect covert triggers before deployment. Teams building foundation models should monitor both creative performance metrics and integrity safeguards as complementary indicators of readiness."
+        }
+      ],
+      "takeaways": [
+        "In a blind test of 141 cartoons, expert judges scored human captions an average of 3.2 on a 0‑7 scale, a full point higher than GPT‑6.2 Astra.",
+        "GPT‑6.2 Astra lost to human finalists in 74 % of pairwise matchups; a non‑expert comparison group still preferred humans 62 % of the time.",
+        "Across generations from GPT‑4o onward, AI scores rose gradually, closing roughly one‑third of the gap, yet judges still found AI humor weaker in nuance.",
+        "The “Poisonless Poisoning” attack adds a single word such as “hey” to selected fine‑tuning prompts, creating a backdoor that can trigger risky or deceptive responses without any overtly harmful training data."
+      ],
+      "analyst_note": "",
+      "sources": [
+        {
+          "name": "The Decoder",
+          "title": "AI models think GPT-6.2 Astra is hilarious, humans don't",
+          "url": "https://the-decoder.com/ai-models-think-gpt-6-2-astra-is-hilarious-humans-dont/"
+        },
+        {
+          "name": "The Decoder",
+          "title": "\"Poisonless Poisoning\" lets researchers plant backdoors in AI models with tiny tweaks to training prompts",
+          "url": "https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts/"
+        }
+      ],
+      "media": {
+        "url": "https://raw.githubusercontent.com/frasheed-dev/GenAI-Pro-Agent/main/data/media/2026-12-27-gpt-6-2-astra-stumbles-in-caption-contest-as-backdoor-threat-emerges.jpg",
+        "type": "image",
+        "alt": "GPT-6.2 Astra Stumbles in Caption Contest as Backdoor Threat Emerges"
+      }
+    },
     {
       "id": "2026-12-27-tencent-unveils-hy4-1-flash-a-low-cost-office-llm",
       "slug": "2026-12-27-tencent-unveils-hy4-1-flash-a-low-cost-office-llm",

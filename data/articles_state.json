@@ -1,185 +1,4 @@
 {
-    "https://openai.com/index/introducing-gpt-6-3-astra": {
-        "title": "Introducing GPT‐6.3 Astra",
-        "source": "OpenAI",
-        "published_date": "2026-12-11T19:00:00+00:00",
-        "discovered_at": "2026-12-12T07:05:07.756982+00:00",
-        "status": "PUBLISHED",
-        "publish_history": {
-            "facebook": "2026-12-12T12:40:20.125462+00:00",
-            "linkedin": "2026-12-12T12:40:36.151941+00:00"
-        },
-        "updated_at": "2026-12-12T12:40:36.151955+00:00"
-    },
-    "https://openai.com/business/customer-stories/mozilla-firefox-security": {
-        "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
-        "source": "OpenAI",
-        "published_date": "2026-12-11T00:00:00+00:00",
-        "discovered_at": "2026-12-12T07:05:07.756990+00:00",
-        "status": "PENDING"
-    },
-    "https://openai.com/index/investing-in-san-francisco-housing": {
-        "title": "Investing in San Francisco",
-        "source": "OpenAI",
-        "published_date": "2026-12-10T15:00:00+00:00",
-        "discovered_at": "2026-12-12T07:05:07.756993+00:00",
-        "status": "PENDING"
-    },
-    "https://openai.com/index/honoring-human-rights-defenders": {
-        "title": "Honoring human rights defenders",
-        "source": "OpenAI",
-        "published_date": "2026-12-10T14:00:00+00:00",
-        "discovered_at": "2026-12-12T07:05:07.756995+00:00",
-        "status": "PENDING"
-    },
-    "https://openai.com/policies/au-privacy-information": {
-        "title": "Additional privacy information for Australian users",
-        "source": "OpenAI",
-        "published_date": "2026-12-10T12:00:00+00:00",
-        "discovered_at": "2026-12-12T07:05:07.756998+00:00",
-        "status": "PENDING"
-    },
-    "https://openai.com/index/reconstructing-molecular-structures-with-ai": {
-        "title": "Reconstructing molecular structures with AI",
-        "source": "OpenAI",
-        "published_date": "2026-12-10T08:00:00+00:00",
-        "discovered_at": "2026-12-12T07:05:07.757000+00:00",
-        "status": "PENDING"
-    },
-    "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/": {
-        "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
-        "source": "TechCrunch AI",
-        "published_date": "2026-12-12T00:11:21+00:00",
-        "discovered_at": "2026-12-12T07:05:07.757003+00:00",
-        "status": "PUBLISHED",
-        "publish_history": {
-            "facebook": "2026-12-12T07:07:47.511714+00:00",
-            "linkedin": "2026-12-12T07:08:03.285844+00:00"
-        },
-        "updated_at": "2026-12-12T07:08:03.285861+00:00"
-    },
-    "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/": {
-        "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
-        "source": "TechCrunch AI",
-        "published_date": "2026-12-11T20:57:05+00:00",
-        "discovered_at": "2026-12-12T07:05:07.757005+00:00",
-        "status": "PUBLISHED",
-        "publish_history": {
-            "facebook": "2026-12-12T07:07:47.519783+00:00",
-            "linkedin": "2026-12-12T07:08:03.293916+00:00"
-        },
-        "updated_at": "2026-12-12T07:08:03.293923+00:00"
-    },
-    "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/": {
-        "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
-        "source": "TechCrunch AI",
-        "published_date": "2026-12-11T16:10:27+00:00",
-        "discovered_at": "2026-12-12T07:05:07.757006+00:00",
-        "status": "PENDING"
-    },
-    "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/": {
-        "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
-        "source": "TechCrunch AI",
-        "published_date": "2026-12-11T16:05:06+00:00",
-        "discovered_at": "2026-12-12T07:05:07.757009+00:00",
-        "status": "PENDING"
-    },
-    "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/": {
-        "title": "Jensen Huang had another bad day in Congress",
-        "source": "TechCrunch AI",
-        "published_date": "2026-12-11T15:59:27+00:00",
-        "discovered_at": "2026-12-12T07:05:07.757010+00:00",
-        "status": "PENDING"
-    },
-    "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/": {
-        "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
-        "source": "TechCrunch AI",
-        "published_date": "2026-12-11T07:41:20+00:00",
-        "discovered_at": "2026-12-12T07:05:07.757012+00:00",
-        "status": "PENDING"
-    },
-    "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/": {
-        "title": "Nvidia’s stock gives back its Huang bump entirely",
-        "source": "TechCrunch AI",
-        "published_date": "2026-12-11T00:55:42+00:00",
-        "discovered_at": "2026-12-12T07:05:07.757014+00:00",
-        "status": "PENDING"
-    },
-    "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/": {
-        "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
-        "source": "TechCrunch AI",
-        "published_date": "2026-12-10T21:20:03+00:00",
-        "discovered_at": "2026-12-12T07:05:07.757016+00:00",
-        "status": "PENDING"
-    },
-    "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/": {
-        "title": "Google engineer resigns over ‘reckless pace of AI development’",
-        "source": "TechCrunch AI",
-        "published_date": "2026-12-10T21:14:59+00:00",
-        "discovered_at": "2026-12-12T07:05:07.757018+00:00",
-        "status": "PENDING"
-    },
-    "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/": {
-        "title": "Gemini in Chrome can now automatically apply saved AI skills",
-        "source": "TechCrunch AI",
-        "published_date": "2026-12-10T18:49:39+00:00",
-        "discovered_at": "2026-12-12T07:05:07.757020+00:00",
-        "status": "PENDING"
-    },
-    "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/": {
-        "title": "Instinct brings its AI agent to Google Messages with RCS support",
-        "source": "TechCrunch AI",
-        "published_date": "2026-12-10T16:39:55+00:00",
-        "discovered_at": "2026-12-12T07:05:07.757022+00:00",
-        "status": "PENDING"
-    },
-    "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/": {
-        "title": "Muse now integrates with Adobe, HubSpot, and more business platforms",
-        "source": "TechCrunch AI",
-        "published_date": "2026-12-10T16:00:00+00:00",
-        "discovered_at": "2026-12-12T07:05:07.757023+00:00",
-        "status": "PENDING"
-    },
-    "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/": {
-        "title": "Sunflower’s AI email app is designed to make your inbox a calmer place",
-        "source": "TechCrunch AI",
-        "published_date": "2026-12-10T15:20:13+00:00",
-        "discovered_at": "2026-12-12T07:05:07.757025+00:00",
-        "status": "PENDING"
-    },
-    "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/": {
-        "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
-        "source": "TechCrunch AI",
-        "published_date": "2026-12-10T14:58:02+00:00",
-        "discovered_at": "2026-12-12T07:05:07.757027+00:00",
-        "status": "PENDING"
-    },
-    "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/": {
-        "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
-        "source": "TechCrunch AI",
-        "published_date": "2026-12-10T13:00:00+00:00",
-        "discovered_at": "2026-12-12T07:05:07.757028+00:00",
-        "status": "PENDING"
-    },
-    "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/": {
-        "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
-        "source": "TechCrunch AI",
-        "published_date": "2026-12-10T02:00:00+00:00",
-        "discovered_at": "2026-12-12T07:05:07.757030+00:00",
-        "status": "PENDING"
-    },
-    "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/": {
-        "title": "Why dim software factories are the way forward",
-        "source": "MIT Tech Review AI",
-        "published_date": "2026-12-11T18:23:07+00:00",
-        "discovered_at": "2026-12-12T07:05:07.757032+00:00",
-        "status": "PUBLISHED",
-        "publish_history": {
-            "facebook": "2026-12-12T12:40:20.136388+00:00",
-            "linkedin": "2026-12-12T12:40:36.162807+00:00"
-        },
-        "updated_at": "2026-12-12T12:40:36.162815+00:00"
-    },
     "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/": {
         "title": "Google may have paused its work with data labeling startup Mercor",
         "source": "TechCrunch AI",
@@ -9104,6 +8923,317 @@
         "source": "Reuters",
         "published_date": "2026-12-26T19:35:43+00:00",
         "discovered_at": "2026-12-27T02:59:01.548669+00:00",
+        "status": "PENDING"
+    },
+    "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/": {
+        "title": "Dedicated cryptanalysis safeguards for Gemini",
+        "source": "Google DeepMind",
+        "published_date": "2026-12-27T14:50:31+00:00",
+        "discovered_at": "2026-12-27T16:42:40.880312+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMHpHQzA2YW5HblB1Ui10N3o1OWZXMlNpc3FzMjVMcFg3eTJ2ajBQWXh0bkx6cS1uVGk0S00wdHVydF9iaDhqODdZend3QW1SUmYxcGlPNy00TWRBRFdjX1dPRkg5WnNvQlYwRlE5cXVoandzdjB3Y1NaaUtFM3laYXdOYnRpeFl4R0FLU1VHc1BObDhrR3VkdVhLSHM1QjlFeVNsWDhUZHN2WjYyeWNpaDZ4bkk1RWt2Smc?oc=5": {
+        "title": "AI-powered hack hits over 50 Chinese payment firms, Caixin reports",
+        "source": "Reuters",
+        "published_date": "2026-12-27T05:35:44+00:00",
+        "discovered_at": "2026-12-27T16:42:40.880321+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVTlMbGpKQWJxLTFxNkE4Tm93aWgwM0JVdTZ0bzBieHo1WUNvVlBTU25HWC1WWWhyNHFMTlQ1TjZRWEtGQjVOSVQxSVNEOTRlMjRPWnRZTmxRYzU3Q2pYblppTzFYa3RJU2E4N2w2TklvaWtNbl9PVUVCS2UyTm1taGhaSTVHdmNMSGVSZERJaF9EME5JQi1SUWFScUtrSlAwc2c?oc=5": {
+        "title": "China's industrial profit growth slows to 3-month low in November as demand stays weak",
+        "source": "Reuters",
+        "published_date": "2026-12-27T02:43:15+00:00",
+        "discovered_at": "2026-12-27T16:42:40.880331+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTXI4TzgycDdSQnppVFkzYmpBaTlfSnB1a1d2cGF4WnZZa0xFVWtWRzlsT1JJUlV4bEg3Y0puTHF3Vk9BSTVjUmp5R2x6SDJfbnZxcHI1bTJnQlZTRFRHQjczUElzd2lBTkJvUVByVmI5UlRjMjVmbURxV2VoSWNCWVpaWDV6cXBnWXJQUGhfcS1URmVHT0w2amtpcWNSNG1pUkE2SFRvZ3R2QzJOQl82TnBzSUkyVzRlVTdqeGlDQmN2dw?oc=5": {
+        "title": "Italy's Nexi says card data relating to 42,000 transactions affected in hack",
+        "source": "Reuters",
+        "published_date": "2026-12-25T16:34:00+00:00",
+        "discovered_at": "2026-12-27T16:42:40.880337+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOa3RZeWVpM25hWkZKZ3NsdVgtSktnSGsxMVdZQXNyRVR0bmxLcTd0aTNPTVlVamRLSUtTTnFZckRwM3Bfb1Nad1BXWDNVMjhnY25PSE1pamVHUmtNZ3hvbGtVNTNhazNpYWJtY2FxTEVYTzM4Wm9aSnpaODI4cHY0QTVhU2t2SEplSXFYR0xkYUtuS1lzMjVUWUdyOEhCelFLUFF5RFNqYy1fdHZoVzBZa1hVdEpfSHF5Y0RR?oc=5": {
+        "title": "Beirut blast victims hope new politics will finally bring justice",
+        "source": "Reuters",
+        "published_date": "2026-12-25T08:00:00+00:00",
+        "discovered_at": "2026-12-27T16:42:40.880344+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaUpJOFBJNFV2UWtiM3dodmg4RFBiYmE1YTFMNGs1NEp2WjNUZEpILTU0QU94ZnloWjVWXzVybXVFclo1cTgzVzE3cno2Q0NjWFVLSU1aZlowYVpCRU9fcVVyQnBtal9vMUNIdmw3bDBXRzBnM3FjMTd4MlB0TTI2aDZOWWZvQm0tMlA1ekluUlRwWU1WOC1XRTdVbUFYRmY1RWs1N0NrSzlta1U?oc=5": {
+        "title": "China completes US trade barrier probes, holds back findings",
+        "source": "Reuters",
+        "published_date": "2026-12-27T13:33:26+00:00",
+        "discovered_at": "2026-12-27T16:42:40.880347+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMirwFBVV95cUxPWnRXcmlTZDl3T3haMGQ3WlpCX3lKS1c4RVM1M1BVOWpkRk1wRVpRNGl4YUhIVDI0ZUFHV2FmSW5vVXFMRl9fc2t5OGRSZkl6eGl4bllQa0toaW1PWTVKQ19JVVRlVTMxZ0NIUEFibUI0TG9Vb0piLVF2UHlZeHA0cXh2Q0xvYnE0b20yQ1QwU2xHWVhmcTlHNW1HXzA5OW9hd1BZVXozWE5SeklQdjNJ?oc=5": {
+        "title": "Many of Mongolia's provinces face winter 'dzud', Xinhua says",
+        "source": "Reuters",
+        "published_date": "2026-12-25T01:49:00+00:00",
+        "discovered_at": "2026-12-27T16:42:40.880350+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMizwFBVV95cUxNWlpPY2NjTjI1OXlKR0Rack5HWmVaUVhIajhkNWNabkQ1Ull3dmdQUnFFZTI3SHQxanExZ3dqaVR1amo3WkhDcWVUM0NVbGYtTEwwT19zWlF0TU9PNGpGYm01T2x3SHlsX29vUmcydnlUSW1KQjZuZEpqVDFUX2daRmV1NHRCNjhxQk5VZk9QcVQyTV9KYzFGcUFRbzJhWVNmS0NOaFJ3WEFBNUVpcVNrZ25hbUVfTlBDaGNuQ3k0dER3cDltbWZCT2FDMUxCZTg?oc=5": {
+        "title": "Pakistan shuts down Al Jazeera operations over Barrick mine attack coverage",
+        "source": "Reuters",
+        "published_date": "2026-12-26T11:28:46+00:00",
+        "discovered_at": "2026-12-27T16:42:40.880355+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNjFCcnJKaE1qcHoyOWdIRFczUDJQb09mNjdidTJ5d1lkaUt0YXp5RnlUdDl5eDNWcXdaUTdLWkhDYWdxczFLbmY4YW1DOHgwbjVQQlNiT2RmcE50c2xNdjhuNDJkeTBQSnF6SEFxRDBlSXA3eURBekprQmk4bVhBWk5HODZiM0x5a0hLNVBtSjUtMV9DZ0V2bVhtR1ZqWGVjVkZ6R1NKYVFhMEFTMGR1Y2EzdG5TbkFQVXlHUWVGc2E?oc=5": {
+        "title": "Russian government says new equipment at oil plants will boost fuel supply",
+        "source": "Reuters",
+        "published_date": "2026-12-25T13:41:43+00:00",
+        "discovered_at": "2026-12-27T16:42:40.880358+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZmswMmZGOU9NZXFSaEtvazk3cHYtNG1wTERUVTR4eTNRZ1cyR0FTQmhqRS1QRE1FSVFXVEcxcWN4OHVFQkZkWllDY0ZxNjlnQVgyM1UzdVZxQkdHanpRdDYtRWdVaEJ6NmpWa2lPLTBuNFpHQjQ3NmhidWJhSXVZQ1BCeGlZbWxXWHBLeGc4NzRLWFB3WldPemVCdmwxd1dzeGxMXzNBSEJhQXJXQndoVjJuTjliMUEwUDBF?oc=5": {
+        "title": "Clint Eastwood remembered in California home town as capable, unpretentious mayor",
+        "source": "Reuters",
+        "published_date": "2026-12-24T16:56:18+00:00",
+        "discovered_at": "2026-12-27T16:42:40.880361+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNmxkQ283YkJOMXFLMnpiV0ZEMUZaUXhrUzA4S3NhSkxwbFhJVTBQSXJ1dEZ1dTNDSENPbmgyS3NIZUpMR2cxbmg1UnJSRjN5UWVmQ3JzbElHVHJSX1F6N3RON3RsZTB4M3lrVW5UNWtWRlR6UkxfdGpCY182NUdMT09zOTc5U21UV1pJMzlRWHFqQkJWTXRQUUoxYld2dkE1Mkc2LThHem1VUQ?oc=5": {
+        "title": "Russia pounds Kyiv with missiles shortly after first Christmas ceasefire ends",
+        "source": "Reuters",
+        "published_date": "2026-12-25T23:42:00+00:00",
+        "discovered_at": "2026-12-27T16:42:40.880363+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVnFBMDNteUs3MVhfSkxjTlVsY1RHeXhzRUhFcHdCSm1lMGtQbDJmeUNmR0pQRHJzRGdkVElJeGg1NzljQTNjMHFVeGtsMjdveVJFRXYweVMyUFY5N2dvOFgzT2UySzdjbE83c0RKaERkcUpwRnhBYTc2QTAzb0Y4cjZINEYwWWlRcDVpWUNEanpyeW1UY0pRV2dHMWNlTDFWajJld21LV3hoU1pNLWx1b2gzY1lZdkVS?oc=5": {
+        "title": "At least 21 dead in crowd crush at rapper's concert in Cameroon",
+        "source": "Reuters",
+        "published_date": "2026-12-27T15:27:39+00:00",
+        "discovered_at": "2026-12-27T16:42:40.880368+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNLXF0V0JjYld4V012UU9WWVpILWk4NS05R0FOaWhCaFd5ZmswMGh3amFHWFp5RTBIYWNZWkhVZWtmd3dpeFhvd25qN1VsVWcxa2NBVDBhZ0JJeXFJYjJCNndibE1jVXdwNW02cTNraW4tMUY2ZnZuRTZxN0FwZkgtOENzcFMycUczekRLTjBNcDBIdWUxNDNBNUFkT0oybXlIWEptU1ppMFYzbFh2eUxCSGN5SU94ejFXVVRR?oc=5": {
+        "title": "Serbia to choose a president in vote overshadowed by deadly munitions plant explosion",
+        "source": "Reuters",
+        "published_date": "2026-12-27T14:37:21+00:00",
+        "discovered_at": "2026-12-27T16:42:40.880370+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTThmc2ZfRFFUeHhhR01pbnRjRTVDOGxyUkp0bmROUEJZWlBWaVczbTZhb3hUZ0txVnRIa2lQZHNfWVE5T2laNXFsNnhiU2x3WXNrdU1wbEZPcHZjLU1OS05Nem1MVHU1ZGNDRU5tdmdjZks0X2tGSGlOZkhCRG1VaDJhZWlJdHVhdVJEZ3JxX1ZNMVp5OWdpeVQ4cTBSMGt4MDlCT0Vuaw?oc=5": {
+        "title": "Israel's central bank governor says he will step down early in March",
+        "source": "Reuters",
+        "published_date": "2026-12-27T14:44:56+00:00",
+        "discovered_at": "2026-12-27T16:42:40.880373+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMixwFBVV95cUxOZHV4WGFqS2toeFZaZmFHUnYtVjU4TDYxemxVWTV6c2N2amNrV2ViUTN5RTltbnVJOTd5MWF2UGxYUC01YzN4Ml9RcDFmTDRERVB6REJrVTN4TFhtbktDbEIyZWtFcXV4ZC1xVVpLcWlkZFVUcURtV1dRdnpSb1ZjV1puaFM0Um9jMEJBRFlVMzM0ODd0Vm42N3VRVFZuT2wtcG1ZczlBTzdLcHU0MFdtRVZ2bG8wZHFIakE1ZmJWYjFNNUY2WUNJ?oc=5": {
+        "title": "US state attorneys general urge regulators to reject Dave's bank charter bid",
+        "source": "Reuters",
+        "published_date": "2026-12-24T19:57:34+00:00",
+        "discovered_at": "2026-12-27T16:42:40.880377+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMizAFBVV95cUxNSW1pYkRzYnRRTGFFckQwanlvckxNTGNkWjR5YjJBcThTazJTYU5RT3ZYanlOWmZZa1BwaDMxRzJydTlTUVkzeTFNOFVCT2UxSTZlTmFReEx0X0l0RHdZZ1M5MW1DUDBRTmJQQWw2bE5nS0N5VllvQlZZTnA2Yzdab2xWbXhFdzFQUlE0TkNETUljdnhVRWdyNXNIVlU3a3hWVk5sQzFNeVZfTTVYMjZ3c1diSk44U0ROamJEWUV6NVlRZVhJcEY3eHA0MjE?oc=5": {
+        "title": "Electrolux says cyberattack on Australian online stores may impact 18,000 customers",
+        "source": "Reuters",
+        "published_date": "2026-12-27T14:27:51+00:00",
+        "discovered_at": "2026-12-27T16:42:40.880379+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbVVkOEJIM1lSakhoWjBfUzhJVnh4UHVnVEZSRjlRc01DVlBCTTdPOTNIXzZuckJiQUxwMVk4WnpMUjhkYXJzbThsbGZQOXEwVTIxazktVnB3TFdNY29NVUtkX2haeUdtSjV5SmZEY18zZmRKVzJha2xUd1BtRVFyU2M2ZVZpeXUtVzFRZm1mQmdSMjZld2RFbHNDNWIyR3dNRWIxTm4tNE05ak5kN2VBcW0zTm5TcGh5TUZ2Y3phbUt4TXRfQ3c?oc=5": {
+        "title": "Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander",
+        "source": "Reuters",
+        "published_date": "2026-12-27T14:27:56+00:00",
+        "discovered_at": "2026-12-27T16:42:40.880382+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNXBOU2Q1NnZGZHJXTlVJMWxVMnF0YWlvaDU5VFhLaWI5elhlN0ZlYm51TUVlcjFLMkxiR0F4ZGZvNXgydmdYY1ZIRnRvbnpxMXdaUkZBa2xYWXUtVWZ4WUFtdDJfT0NTeTROVVo0NE1CbXAyQmIwRW1ZQ1c0X3U4YS15MzZoall5OVo4cjVzRWdIRUxpN2d5WVhkYWRybS1EaGMzSlFYN3gwWEpjR2FqSTdwU05Zd3IxQlIwR0l4djZ2dGFT?oc=5": {
+        "title": "Indian state promises security for Sheikh Hasina's planned Bangladesh return",
+        "source": "Reuters",
+        "published_date": "2026-12-27T13:09:43+00:00",
+        "discovered_at": "2026-12-27T16:42:40.880385+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdHdOZEZwMmJBODVsQk9XalpSd2dWa0pfOVRQM1ZueS1hT3NpU25mQzhQdGEzUDlwbTE2TXlEMDdBRVFkNThmdm55ZkF1MkhOTFZsUk9CNVpjemxsdWFRUGJhSVlCZGZobTRsXzBkX3NsYVZvcmU5MUtYQUlzSXAzYktXcVZkOUczMEtNcDN2dHEzZC1YelFYZnE0dDByejY3dXFxTzJfcHducTNILUt6emtxbWY?oc=5": {
+        "title": "Pro-Netanyahu protesters clash with Israeli police, set fires",
+        "source": "Reuters",
+        "published_date": "2026-12-27T12:55:27+00:00",
+        "discovered_at": "2026-12-27T16:42:40.880389+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUDh2dEFuaFF0bzY3Ty1nVlpSZXFWZVd1Si1SRV9iUXFVbTFpS0lwZGpOTEw2cXdsS0FJUEpZanp3cFhRYktWQjdMOENndk9jMUw4STN1SThCVzktbC1qeFlmTnRJdjJhd0loN3VvLU5mekczYlJVSEtRRGl1TGlnS1EzTmJGRmwwSmFDYlZsdDdsVERjUGo0QVc3MzlicldOS3diNVpkTVA4TDk1Y2xTeE96OA?oc=5": {
+        "title": "PODCAST: Ukraine truce ends, US warship off Cuba and couriers in Russia’s coldest city",
+        "source": "Reuters",
+        "published_date": "2026-12-27T14:50:15+00:00",
+        "discovered_at": "2026-12-27T16:42:40.880392+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWV9MNnpJZFNhM2p1em1PYkhpYWl1ZV85b1h2Zy1pUlNveUFXd0V3WFphNkxEUkNwTndDRWFJejZ0NGJraDlOWmZjS2lmMGt1M19IZEg3N0wySjNrVWNEUkVudDVwQkJCcUpBeUxHSjZOVUpOQlNyYnhvOG9FU2daQnZXWW9ha1pIQ0RQWGdPc2FGZjJleHVQOTVkalp0MWR5VjAtXzVZUlVHb3ZnQ2V0Q1gtUF9GRUtuM1UwYQ?oc=5": {
+        "title": "Congo Ebola cases top 14,000, government data show",
+        "source": "Reuters",
+        "published_date": "2026-12-27T08:37:15+00:00",
+        "discovered_at": "2026-12-27T16:42:40.880397+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMitAFBVV95cUxOYUZBVTR5UnhfRE9EbTl0aVpNdjBVSElLcjJpQ2lxd2gwWUE3b0pCZS1RVGV0XzlSaFNIeTkzMVF3Ny1IQnVBRjNVYmdlMzlNOFM5ZVhTaWIzUjd3dTI2LWVHVzdiQV9ZaHhjRi1BSmFUdEVTWDFwQ0lzQXVvWWpOd0JUR1dxaGFKLS0ycmVhZkVrR2U4T0ItNEpuVmt0MlFfaU95YXBORFRuYmhMZG00X1FDRmc?oc=5": {
+        "title": "Ruthless Brighton show they belong at the top after 4-0 win over Fulham",
+        "source": "Reuters",
+        "published_date": "2026-12-27T03:29:46+00:00",
+        "discovered_at": "2026-12-27T16:42:40.880400+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQXpPOHU2elpYampkZ1VjekNKMmk2QXpXU2tiaGhZZVN6SUZTOWpsTTVwQUh0dGFwU194WG9QTGN0bXdJMHRieldEYmZ1SkFZQnNhSHZ2Z1haS25jN2JlS0ltWU5WRVFuMHFHb05KWW1kT1E2MmxPUFNmdk9XN1hFYlhQUlY1cFFhemU1eVdzRjVMUTZtLXNDNGJTakd2M2JSeHpYblRIM05DZUhaNXZUTWJfeEE3Mlk?oc=5": {
+        "title": "Japan plans $2.3 billion rare earth push at remote Pacific island",
+        "source": "Reuters",
+        "published_date": "2026-12-25T00:30:00+00:00",
+        "discovered_at": "2026-12-27T16:42:40.880403+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZHFGdG8zVElhdmROS1FHZmQya096MmdjWi1VaWRxd3g0WUd2eUxEUnJMVVRaT1VMNFdDRnpoVUJsNjhSd3RlOXJ4UENDdkNoVGR3RV90alJOMnlZd2JhTkthYkFSVFZMTWhPTFdnS3lRTDZWZlZVeVppZHhqUldCd2xZNlVGcTFJZXd5ZGZDX1dhclQ2MkRVdWdlV0lScE4y?oc=5": {
+        "title": "Villa's deadly duo strike again in 2-0 win over Leeds",
+        "source": "Reuters",
+        "published_date": "2026-12-26T15:21:40+00:00",
+        "discovered_at": "2026-12-27T16:42:40.880405+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdFFvcXM4Y1ZrZC1Cc3hENkF2bktLNjl6amN3bTBZNktZODRUS2tkZjN1UVdGM3BCVDBRNGVkZDctcFNCUTZHX2o0Z0l1dENXTkZGa3M4bEhTMmttMUF6LTJtT1NadVhCMzE1RTBNS2g3WDJDOUNGSUxJN2pnRXZudFlpSW5ZbjNjQTUzQWNfcF9yWXdabzJ3dA?oc=5": {
+        "title": "Japan agrees record $10 bln in US troop hosting payment",
+        "source": "Reuters",
+        "published_date": "2026-12-25T03:51:07+00:00",
+        "discovered_at": "2026-12-27T16:42:40.880408+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiogFBVV95cUxPR1lSM3BLNURLd05JaXZpbFFZRTh5VmgxYUZTckRUVm84ZVd2WURzZGtURFpuMklfcW9PRGpWZnR5VWxja3VXMFJ6X1A5Y0RVYnZyQmxta2RXLUM5ekJENUs3Z3hZM3oyY0tmN3pMT2cwckFEb2trMVFuR3U3TFM1WVFYdTNsdFBWWUNnaDdJMW1mdDFybzJ5Y2RlYi1PeEFSQWc?oc=5": {
+        "title": "LeBron wins the game, Bronny wins a moment in Christmas family feud",
+        "source": "Reuters",
+        "published_date": "2026-12-26T08:54:35+00:00",
+        "discovered_at": "2026-12-27T16:42:40.880410+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMirAFBVV95cUxObGxjcDlMYnJsLTZya2ZhSjlfMTdiT3hpdUZudmdmR1JYclFDVmhual9sQklSN3lFQ2lLRW0ybm5QU3BTZ1ZMMUZoV2VCSWltWDBmNTBmcG9EUWtrNzRYQ0VLYTR1dDA5ZDJCekZWTVI4Tl9pQThHcTItZXlOUHVDRFlaRFl6Uld1WlJza24yNzA5Q0ZzLVoyalpBMnlpWUs1ckQ0QjhxdzlTanRB?oc=5": {
+        "title": "Eleven killed in Saudi strike in Yemen, Houthi-run TV reports",
+        "source": "Reuters",
+        "published_date": "2026-12-27T15:22:13+00:00",
+        "discovered_at": "2026-12-27T16:42:40.880413+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMipAFBVV95cUxPclh6eXhEMjI4eUl0NWZWUktpUVN0akdhNjhiTnA0RVhPYXZlWURZUHlSSkI4NGdvMDhYbngxb1pMSVdqMl9MWFl1NmppdHQycnJzMFp3dkNrZHhoZXFYTE5WbDdrNlVsTkhhUzdsSUdrZkFGUUZZZ1cyUzRILXFRSXdaeWlOMzFmbkJnWVBRa2tGaFpPa1pRVlgzMmtMdmRlUVdOVA?oc=5": {
+        "title": "China's central bank vows to maintain financial market stability",
+        "source": "Reuters",
+        "published_date": "2026-12-25T11:06:20+00:00",
+        "discovered_at": "2026-12-27T16:42:40.880415+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVGZjZzRNbkh2QlVtQTVEX0NlNHBRUGk0VENmRlFnNGxkX3ZHMndVSnNudnFPME9hRzBrNF9vUnBKOXFleGVtMm1jSEJZUWJydHFTX3lfdDRKa2VaM0paY2Nhc01EQUNQTDVIUEl0cWlxUDJlM0wzRjhiR0lXeFYydDQ2bmFHUE5uZHNlRGNBMHJQb1FtR0xYT0ZLY3lIQ2w5STVSbDFZTkd3SUtKd3VQTlRSQklkTjlhb1FqTWNQLXV3cUxz?oc=5": {
+        "title": "Musk says SpaceX will transfer two shares to claimed US child accounts",
+        "source": "Reuters",
+        "published_date": "2026-12-27T02:29:10+00:00",
+        "discovered_at": "2026-12-27T16:42:40.880417+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiygFBVV95cUxNZmI5a3N5N0tnNWFRUFBBNDc2YTJ0M0pwQ2R5emZZZ196ZkZhVHM1QUwzME5qWUthWjJvMzA5c3Q0ekpERzdUY3psRzAzTzdIck9fdllOcnpEQk9fRFJ4VzhHY0hXRGhxRGRKaC12UXlnekxyNUFKSUswY19CRUxETzlqTEd4UURDSG8yOWpJN3hDOXJhRVpGdUdRckdSejF5akxMa3h4MWw0RGE1cGwxdW9XYnpOSkZPU0JpTUJpVmtrdUhBa3M2bTN3?oc=5": {
+        "title": "Iraq appoints new military commanders amid rising tensions with Iran-backed militia",
+        "source": "Reuters",
+        "published_date": "2026-12-27T15:41:07+00:00",
+        "discovered_at": "2026-12-27T16:42:40.880419+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPUy1VTHh5eXRfOEpxVHRDTXYtYkVadXhrSFVPRnF5Vy00c0FKSlpfeXQ4VThWZnI4VHJIdmZnNzdzNk8wQUNHUVp6MVc3Tm1NeFNzTzQwRFg4SlJ1ZE91UnU0WG44cl81QU5BZUJES0xYS2xRNjV1X3FvRnhkWnRCVjBXZmt5RGdldDZheHlvMTViTWptZXhSdHc4M3g4a0p6dTBRd0ROXzIyNmdOR09ONU5manFvcUVha0JZ?oc=5": {
+        "title": "Displaced Ukrainian war widow brings Christmas tree to Kyiv memorial for her husband",
+        "source": "Reuters",
+        "published_date": "2026-12-24T21:20:04+00:00",
+        "discovered_at": "2026-12-27T16:42:40.880421+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbVkxUXhQZl9xSlFhRHRuZk14TVo4MHRhTTdKVktENGxHOHpWV3BzTWVUa2RYdm1JSU1laUoyZ2JzOXA5d1l3Y0ZrRUxpbGduZ0ZUUFBwdFA3OC1xRzA5VThLaG1rZ3h6cG1ic2YxbHZDMHhrUnhHcldST1hvWE15bVJxQi1hQkJkMENWZ0l3?oc=5": {
+        "title": "South African sprinter Munyai dies aged 28",
+        "source": "Reuters",
+        "published_date": "2026-12-25T13:13:25+00:00",
+        "discovered_at": "2026-12-27T16:42:40.880424+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMixwFBVV95cUxNOTcxLWdLQl9vem9SVEREX1NHUThkcGI3WTRaZDZaak9rRGZyc2RoLUZTTnZlSk9SeUlNTVBlSERYZ3FSMVRFZnl5aldBUzlJYS13a3lUTXBiSkRsem9haHNiTTNFSlVzcGVxWDcwLUl3ZlU2QkRzZGVwU1Ffa2k0c21RUHdyb1dOVWpwdUJub2pGbWRfc19iLXhWdnc4YWczb2NYSjFGVVJZbjZJcS1EeG9wWWduaTQtYjM5cTNvSG5obElwcHIw?oc=5": {
+        "title": "Soccer-Al-Hilal coach Inzaghi undergoes emergency surgery ahead of Al-Nassr derby",
+        "source": "Reuters",
+        "published_date": "2026-12-26T22:10:13+00:00",
+        "discovered_at": "2026-12-27T16:42:40.880426+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQk9BaGdlRC1Ed0VrRlJYRDY3ZUJOM2VxMHB6aHpCNUc5em0yXzVpdzd3X0RRdXFjWVpnRzR6cklTRU4zSzFQNnFDNVpWRFFMWjRSYnd2RWttZGxzcUtteDRISk9CbE80cVY2Y1h2S2VjYzdMOWdUNUpZc0dtUzlKbWFPV3lvVTVEY1l0STZ6bEl2MVJ6YkRMcHQyRldkTkJON0Vz?oc=5": {
+        "title": "India presents bill to hike FDI limit in state-run banks to 49%",
+        "source": "Reuters",
+        "published_date": "2026-12-24T17:06:33+00:00",
+        "discovered_at": "2026-12-27T16:42:40.880428+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTkxWY0NoRERBWTNEMUtzVVRWZjZJTXVQMUJaZDdyR1psYWZLdGJobUV4T1o0NURUelk1Q3Q0dkYwTFo3SXZYMWU4UFV3NDE5SXptLVRrWFA2TkNWZHBXZnhyT2FIZVh3QXR1Rk1hWUtnU29DTFlKNjM4Vml4SUVGcVRIUGp5cGpBV3dydGdvWlpSdW9NM0pXUjdxWXZ1cGZjRHhtdTZRV19CQUtZWGQ4?oc=5": {
+        "title": "Iran prioritises military spending as war squeezes finances",
+        "source": "Reuters",
+        "published_date": "2026-12-27T11:50:09+00:00",
+        "discovered_at": "2026-12-27T16:42:40.880431+00:00",
+        "status": "PENDING"
+    },
+    "https://the-decoder.com/ai-models-think-gpt-6-2-astra-is-hilarious-humans-dont/": {
+        "title": "AI models think GPT-6.2 Astra is hilarious, humans don't",
+        "source": "The Decoder",
+        "published_date": "2026-12-27T15:09:44+00:00",
+        "discovered_at": "2026-12-27T16:42:40.880433+00:00",
+        "status": "PUBLISHED",
+        "publish_history": {
+            "facebook": "2026-12-27T16:44:01.858507+00:00",
+            "linkedin": "2026-12-27T16:44:08.642269+00:00"
+        },
+        "updated_at": "2026-12-27T16:44:08.642288+00:00"
+    },
+    "https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts/": {
+        "title": "\"Poisonless Poisoning\" lets researchers plant backdoors in AI models with tiny tweaks to training prompts",
+        "source": "The Decoder",
+        "published_date": "2026-12-27T14:19:17+00:00",
+        "discovered_at": "2026-12-27T16:42:40.880436+00:00",
+        "status": "PUBLISHED",
+        "publish_history": {
+            "facebook": "2026-12-27T16:44:01.863837+00:00",
+            "linkedin": "2026-12-27T16:44:08.648868+00:00"
+        },
+        "updated_at": "2026-12-27T16:44:08.648879+00:00"
+    },
+    "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/": {
+        "title": "OpenAI says its AI has now solved the stronger version of a Millennium Prize Problem",
+        "source": "The Decoder",
+        "published_date": "2026-12-27T10:45:24+00:00",
+        "discovered_at": "2026-12-27T16:42:40.880456+00:00",
+        "status": "PENDING"
+    },
+    "https://the-decoder.com/tencents-hy-world-3-turns-text-or-images-into-editable-3d-worlds/": {
+        "title": "Tencent's Hy World 3 turns text or images into editable 3D worlds",
+        "source": "The Decoder",
+        "published_date": "2026-12-27T09:54:10+00:00",
+        "discovered_at": "2026-12-27T16:42:40.880461+00:00",
+        "status": "PENDING"
+    },
+    "https://the-decoder.com/pangrams-ai-detector-isnt-nearly-as-trustworthy-as-some-people-think-new-testing-shows/": {
+        "title": "Pangram's AI detector isn't nearly as trustworthy as some people think, new testing shows",
+        "source": "The Decoder",
+        "published_date": "2026-12-27T09:50:42+00:00",
+        "discovered_at": "2026-12-27T16:42:40.880464+00:00",
+        "status": "PENDING"
+    },
+    "https://simonwillison.net/2026/Dec/27/git-repos-static/": {
+        "title": "Publishing Git repos with a static site generator",
+        "source": "Simon Willison",
+        "published_date": "2026-12-27T12:25:25+00:00",
+        "discovered_at": "2026-12-27T16:42:40.880469+00:00",
+        "status": "PENDING"
+    },
+    "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/": {
+        "title": "Endings and Beginnings",
+        "source": "Simon Willison",
+        "published_date": "2026-12-27T11:54:04+00:00",
+        "discovered_at": "2026-12-27T16:42:40.880473+00:00",
+        "status": "PENDING"
+    },
+    "https://simonwillison.net/2026/Dec/27/hn-51072289/": {
+        "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+        "source": "Simon Willison",
+        "published_date": "2026-12-27T10:05:56+00:00",
+        "discovered_at": "2026-12-27T16:42:40.880477+00:00",
         "status": "PENDING"
     }
 }
