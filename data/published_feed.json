@@ -1,8 +1,59 @@
 {
   "version": 1,
   "site": "https://genai-pro.com",
-  "updated_at": "2026-12-27T23:23:19.897526+00:00",
+  "updated_at": "2026-12-28T03:33:12.636824+00:00",
   "articles": [
+    {
+      "id": "2026-12-28-deepmind-adds-safeguards-to-gemini-to-block-encryption-attacks",
+      "slug": "2026-12-28-deepmind-adds-safeguards-to-gemini-to-block-encryption-attacks",
+      "published_at": "2026-12-28T03:33:08.363454+00:00",
+      "title": "DeepMind Adds Safeguards to Gemini to Block Encryption Attacks",
+      "dek": "DeepMind restricts Gemini’s ability to aid cryptanalysis, aiming to curb AI‑driven threats while keeping defensive uses open.",
+      "lead": "Google DeepMind is rolling out usage safeguards for its Gemini models, specifically Carbon and Neon, to prevent the AI from being used to break widely deployed encryption. The move follows rising concerns that AI and quantum computers are making traditional cryptographic schemes easier to attack. DeepMind says the limits will affect only a narrow set of requests, but the policy shift signals a broader industry push toward quantum‑resistant security.",
+      "category": "ENTERPRISE AI",
+      "tags": [
+        "Gemini",
+        "cryptography",
+        "AI safety",
+        "quantum‑resistant",
+        "DeepMind"
+      ],
+      "read_minutes": 2,
+      "sections": [
+        {
+          "heading": "",
+          "body": "The rollout applies to Gemini’s latest model families, Carbon and Neon, which power a range of developer tools and research platforms. DeepMind’s policy update adds a filter that detects prompts seeking to decrypt RSA, ECC, or other standard schemes, and automatically denies them. According to the company, the change is a direct response to a “rapidly rising” risk landscape where attackers combine AI‑driven cryptanalysis with emerging quantum capabilities.\n\nDeepMind stresses that the safeguards are not a blanket ban on cryptographic work. Researchers can still use Gemini for defensive tasks such as vulnerability scanning, protocol analysis, and exploring post‑quantum algorithms. The company also plans to keep the model available for educational purposes and for generating mathematical proofs that support the transition to quantum‑resistant standards."
+        },
+        {
+          "heading": "",
+          "body": "Engineering teams should monitor how the new filters affect workflow automation that relies on Gemini for code generation or security testing. False positives could interrupt legitimate penetration‑testing scripts, requiring fallback to manual methods or alternative models. At the same time, the move may set a precedent for other AI providers to embed policy‑level constraints, potentially fragmenting the ecosystem of open‑source and commercial models.\n\nFrom a competitive standpoint, DeepMind’s proactive stance may pressure rivals like OpenAI and Anthropic to tighten their own cryptanalysis controls. Companies building security products on top of large language models will need to audit usage logs for denied queries and ensure compliance with emerging regulatory guidance on AI‑enabled cryptanalysis."
+        }
+      ],
+      "takeaways": [
+        "DeepMind will block Gemini requests that aim to crack common encryption algorithms or undermine their mathematical foundations.",
+        "Defensive security work, teaching, and research into quantum‑resistant cryptography remain permitted under the new policy.",
+        "The safeguards target a limited set of queries, but Gemini may occasionally refuse legitimate requests as a side effect.",
+        "U.S. agencies such as the NSA and CISA have already urged faster migration to quantum‑resistant encryption, a pressure amplified by findings from Anthropic and OpenAI."
+      ],
+      "analyst_note": "",
+      "sources": [
+        {
+          "name": "The Decoder",
+          "title": "Google Deepmind rolls out new safeguards to stop Gemini from helping break encryption",
+          "url": "https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption/"
+        },
+        {
+          "name": "The Verge AI",
+          "title": "Jensen Huang and the dark side of the founder myth",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth"
+        }
+      ],
+      "media": {
+        "url": "https://raw.githubusercontent.com/frasheed-dev/GenAI-Pro-Agent/main/data/media/2026-12-28-deepmind-adds-safeguards-to-gemini-to-block-encryption-attacks.jpg",
+        "type": "image",
+        "alt": "DeepMind Adds Safeguards to Gemini to Block Encryption Attacks"
+      }
+    },
     {
       "id": "2026-12-27-openai-claims-bsd-proof-google-tightens-gemini-cryptography-guardrails",
       "slug": "2026-12-27-openai-claims-bsd-proof-google-tightens-gemini-cryptography-guardrails",

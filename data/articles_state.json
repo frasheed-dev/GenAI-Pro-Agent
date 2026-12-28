@@ -7963,7 +7963,12 @@
         "source": "The Verge AI",
         "published_date": "2026-12-25T12:00:00+00:00",
         "discovered_at": "2026-12-25T16:55:42.849108+00:00",
-        "status": "PENDING"
+        "status": "PUBLISHED",
+        "publish_history": {
+            "facebook": "2026-12-28T03:33:12.646799+00:00",
+            "linkedin": "2026-12-28T03:33:18.741363+00:00"
+        },
+        "updated_at": "2026-12-28T03:33:18.741374+00:00"
     },
     "https://huggingface.co/papers/2612.41291": {
         "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
@@ -9461,7 +9466,12 @@
         "source": "The Decoder",
         "published_date": "2026-12-27T18:35:03+00:00",
         "discovered_at": "2026-12-27T23:21:54.775099+00:00",
-        "status": "PENDING"
+        "status": "PUBLISHED",
+        "publish_history": {
+            "facebook": "2026-12-28T03:33:12.641019+00:00",
+            "linkedin": "2026-12-28T03:33:18.735176+00:00"
+        },
+        "updated_at": "2026-12-28T03:33:18.735191+00:00"
     },
     "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/": {
         "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
@@ -9482,6 +9492,153 @@
         "source": "TechCrunch AI",
         "published_date": "2026-12-27T17:00:00+00:00",
         "discovered_at": "2026-12-27T23:21:54.775109+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWFI0RHpqbEw2WUNwM2FlbTdGQkhsME8xaU8wekFhRU10N2RmZ2prMlozSmd3ZWVQWVM0RjU4RUJGeE1IT1lIU21MZDhtRTZlMTdlSVR4c29QYk45VmhFakxiVnZxYXl1NnNoMVg0czJWZWY1c3BxUUdNeUNlUlN2eHhxWmdGMW5YbTR6NjUySVNVRU1CX1A4N3IwSjhKNU1JZklld2NWSnY?oc=5": {
+        "title": "France's Mistral says security incident hit sandboxes",
+        "source": "Reuters",
+        "published_date": "2026-12-28T02:10:14+00:00",
+        "discovered_at": "2026-12-28T03:32:52.446595+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdjF2RVdsdlg0TVhHUHo1cmt3aWZzQzkzOEl5U2NEd0V6MXhZdFd0bFk4akVBUElNOUhRaFJVUGQ5ajBwUHVFcGFMNEFRbmhPZ1U5UDl1dXFRUGQ4ZGxOaGRMMXdjOUNaVjNGRzhpdThES0dvdERWOEtnX1pFX09IVmlnRE83di1PMGNQNmFGcXNwQU9hVnJGbmJPSGRTQTJ4ZGxXb20tV21HWDBYZEFucg?oc=5": {
+        "title": "Google rolls out Gemini safeguards to curb cryptography risks",
+        "source": "Reuters",
+        "published_date": "2026-12-27T21:37:46+00:00",
+        "discovered_at": "2026-12-28T03:32:52.446609+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMie0FVX3lxTE82MzlvOHBXY25VaWdIY3lHWWdYUmpBRm84aXpVLVBCTEtidHdwdFBqZFNSU19WbGhyNG5yT3ZhVVVnUWpXR3dqWmc5cXJBQXNoOFdZTkkwS0VuX09iVFo0SnMzTGd0eW9SX1RiX3laXzVvX3Zya1NIc3M1MA?oc=5": {
+        "title": "Stocks hesitant as US bill to curb China's chip access casts shadow",
+        "source": "Reuters",
+        "published_date": "2026-12-28T01:09:39+00:00",
+        "discovered_at": "2026-12-28T03:32:52.446613+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdTM2TEZzNWpBaDE1bkJ0azZRUDNrUzJ1QkxVVGQwcVFVeU5QcDFnQU5LcmlhbFJsZlVVa2oyemQ0SG15TXA4NXlEQUNXMHBKS09rVE1ZbzJIbmQ5bFk5WHZKT0FhZEx1YW1leXZ4SThQbDk0eDJuZ2gxdUtjSmtfYV9uQ0MzWkU1T2p5VUxMaU91X0VhdzN1N1ZPVWNEQ25Xdmd0MC1IMGZZek5rdzZ1U1dYcGdDWjA?oc=5": {
+        "title": "BOJ debated inflationary impact of weak yen, December meeting summary shows",
+        "source": "Reuters",
+        "published_date": "2026-12-28T00:19:24+00:00",
+        "discovered_at": "2026-12-28T03:32:52.446622+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWHpuVnAtZ2lxcDFvZjI1amFyMHhpUWc2ejQ0TEJiQmRXRWZqVURaS0hJMnlmNk1udDJ4ZUx2LUd6cDItZF81OGF4MmpyNy0tT3gtcEhOYllNTGFXaWVOU3l5OTBWQWpNWXVndDgtOXBFLTM5cl8xVW5yck5CbGl2TXpUZDgwdnM1ek5vaXBjdmdHVmE2Y1ZfOC00ZXdVeG9GZGk4?oc=5": {
+        "title": "At least 21 killed in Cameroon stadium crush ahead of concert",
+        "source": "Reuters",
+        "published_date": "2026-12-28T00:35:27+00:00",
+        "discovered_at": "2026-12-28T03:32:52.446628+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWmFwNFh2THdWeVR2em1ZZjhqbklYa3E0bmpEZDI1TWtVV05YVmdZbDdkai1NdU1aRENSQ19CLVN3cDh2Qy1WVFlJUGhvZDljSmlSWlpac0hjNmNqZEtwcjhhVWRieVRIVERVaGN5WlRka0Q0bHNuWEpYVExfcGh0dTJnVno5MHdHZWYxd3FfZnBLaXJ6Sjc5Y1RGdFhwNlZVaFJENERlV2gyYW1pMTJTRHVaTExDeVBzeUVVVEtR?oc=5": {
+        "title": "Oil falls as US push for direct talks with Iran reduces Middle East tensions",
+        "source": "Reuters",
+        "published_date": "2026-12-28T02:24:00+00:00",
+        "discovered_at": "2026-12-28T03:32:52.446633+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNMVVYX0FNTTlGM3JBTGxqYk04c0xVVHFISG13N3NOa0MyVXNCOXBQV2FmMXpRNU8tOTBZRExVRTRFM21wUW9sRGFsVzBHd2ZibEgyXzVXSGJfRVNVUmViZDV1QlozMWZXNEpHNGlCYmVuNHpBZ3lXRDNsMVdwcEJoSU1GTC1iVzhsTkk0dGpLVFFvMUFtNUEzOGtRYWZMZzAwcnJFTEh1cmRmRUNDZTUybDk5N2tHc05ZVmVzSjRBSEd1UzhFR3dZZlk1b2hnbmFEQVFtZXV5VQ?oc=5": {
+        "title": "Ukraine strikes Russia using only domestic missiles for first time, Zelenskiy says",
+        "source": "Reuters",
+        "published_date": "2026-12-27T15:05:16+00:00",
+        "discovered_at": "2026-12-28T03:32:52.446636+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMivAFBVV95cUxOY3BldzdqeGRsaWdCYmZwel92dnBhMkxzYkJKb0FSTWdmVHkzVkxQVzlqdzZkcU1jMDMyWFJwVWxRbWdHUjM4WjNEaWdhMmp3ZnpsU3hfRnFSTjFVSGE0cEE1emlyYzlBenoxRDRYTTJqUEZkdkZDdWpTTFEwM2xVV0ctYnpBYXUxbGNDZ3BWQ0UzLWV5Y1UweldtMmRxbDJ6aDdGUlBFbmw5MVV4cERRUWJYNjFSaEhaZFZ2bQ?oc=5": {
+        "title": "KPMG approves funding package for Australian business amid audit scandal",
+        "source": "Reuters",
+        "published_date": "2026-12-26T16:14:53+00:00",
+        "discovered_at": "2026-12-28T03:32:52.446641+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNUxnMEt3ckxqUVdZS1h3WWl3STI4MzNYOGpsdU1sTk5teEhEallONno0dU5faERuZmFZYUpPOVFaUUM5YVB4ODhaay1nYkwya0piM3BScEVQOFNOd3Jid3JUSXpDZ0xTbEs1UnhzTHBTM1k5N0ZoVjZ6dVFNUGFPYkJQZnVIZlE4UU0xdzJ2c2l4VFZmczZsdTBiMlJlSnFPbS15LW56YkQ4RVFadFRXUTlkYlpTc3kzdWc?oc=5": {
+        "title": "North Korea's Kim marks ski resort opening as 'revolutionary' success",
+        "source": "Reuters",
+        "published_date": "2026-12-25T23:24:00+00:00",
+        "discovered_at": "2026-12-28T03:32:52.446646+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMitgFBVV95cUxPYzFYVU8ydXNlbDFCb190YnVzaHFtcXJqMG90OEZFaXJ0RzNwRmhaNzNPWVRDRExUdFFnMUM5ZTlWcmJsaGlNZExQVlQ1QWtxR3JKYXFaeHp3VEdLdmxFWkZhVkcwdEVpUkc2bVBWWDVyVW5Tcjl5d2g3emRyTE5SWGF5MVZ3RjB2djY2c28xcmtsaFdQY0IyNXg3SjJBcGE1VFluMnFXRE9pQjdiRGxMVEdkTDZIdw?oc=5": {
+        "title": "Israeli shelling damages water pumping station in southern Syria",
+        "source": "Reuters",
+        "published_date": "2026-12-27T09:42:19+00:00",
+        "discovered_at": "2026-12-28T03:32:52.446650+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMizgFBVV95cUxNOThPeGxocHB4a3l6czRudTgxNW9UN1NpTXJBWW9HREQ2MkxuTUwyRTJ0cURoRTdEY044Z2ktQWRteEwxd1poUGQ2M05FUW9yTWJEM3pKR0dYWHBvaEV2QkJmdVM2Z0pLbGtVaGI4MUtOVlhqOUZ2d2kxX21rMlJnNXhQOFF3SHZDTnl6Q0RwNDFLaWtjOWRYLXVVMWV6cG5XQWdsN1Znd3BDM2lSMVE3cmNzWFpDNWZYRE1qYnhVQnM3a0ozUEV1NExIYmhHZw?oc=5": {
+        "title": "Most Gulf markets fall as tanker attacks, Saudi-Houthi hostilities and Iran risks weigh",
+        "source": "Reuters",
+        "published_date": "2026-12-27T13:11:22+00:00",
+        "discovered_at": "2026-12-28T03:32:52.446653+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5": {
+        "title": "Finland says object it shot down was 'highly likely' Russian cruise missile, reports new airspace violation",
+        "source": "Reuters",
+        "published_date": "2026-12-26T14:57:00+00:00",
+        "discovered_at": "2026-12-28T03:32:52.446661+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQkJibGZyX0RCeWpXVHpmM2RhRmgzdnFTM0x1YmdrZWtFWGQ0aUhrM2xNbGdTNkNqZms0TkRqd18wdlVRaldwYlpMRDVReHVxQ05rb2lXaUEtTl9QdVU2RHhSRjFoY1JjZElFRFVLb3hqdWNrMXZXdmRWSlU1ZG4xbXpWWE5XREpGb3RGT1NpY0Vlb285M3RtUEVBMWNBR3FfQTZ2cW9PbEx3VzRBWVZrYTkxdlFtWEk0?oc=5": {
+        "title": "Russian drone strikes on Ukraine kill one in Kyiv and six elsewhere",
+        "source": "Reuters",
+        "published_date": "2026-12-28T02:20:01+00:00",
+        "discovered_at": "2026-12-28T03:32:52.446664+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaEcxNjRUNGtmeW1Hc3pBMFZNV29hQlU3Vk1XSW92SmFaS2R3QVZCN0ZFRDJNbGlZQTZzZ3ZfSDdSWGxKMlhNS2s4UEpXVEZXOFFwOVlTelJWRERybDEzRXVoWWZFX0pINVBiNVQ3cHJEY3hIMXI0dzhyZTMxWGpfZWctd3NVQ0Jva0Jpb191dkp2UE0zSkI4SVZxVXpWX25MMllBRnNzTVY?oc=5": {
+        "title": "US Democrats, some Republicans warn against Trump attack on Cuba",
+        "source": "Reuters",
+        "published_date": "2026-12-28T00:34:38+00:00",
+        "discovered_at": "2026-12-28T03:32:52.446667+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeDlma1BDaU9JN3I5MEdSZml0NFV0cDNNbzBpajdwZTRianN6bXdNcnJoX2NPSHBNQTVzNVA2U09sS0FfOGo1R09MMlFGcWM4WU5tR0pZOXAySkhSenhUM2hsM3J0NFNLYzNKcVV3YlM4WlFvNUVsU0tqVm9WY0JYazhpOUdJdVlJZ3NhbUZySWtjM2x5MmRsUE9wMmdrOXI5MmptbTZTT3pwWUZrNmR0ek1JMFE1Nm9FU2g0?oc=5": {
+        "title": "Crowd crush kills 19 in Nigeria after false report of Christmas food handout",
+        "source": "Reuters",
+        "published_date": "2026-12-25T21:23:14+00:00",
+        "discovered_at": "2026-12-28T03:32:52.446670+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWUxXQVc1VFdLbkNMY1psckc2MEZlSmtaTUU0b1pWYW9UZEJMaGJ1UkpPQ2xzelhKamZoc0lIN1dPXy1KbFdXdjdTTm05dU56ZVowdjhoemFtUFMxRWZLc2Y4V1dDaXNwUjNVdjZnUkk5dWNMYkRzVzJMcmNCUXZtWGRPYUh4SHVIdTQyaWFuc3F4dFpUdUNGN0daUFZtOXZxR1E2clJKcFFibURzOHp1ZjdPZm9ESjJFRmNTdklB?oc=5": {
+        "title": "Haiti omits former president from candidate list for 2027 presidential election",
+        "source": "Reuters",
+        "published_date": "2026-12-27T16:02:58+00:00",
+        "discovered_at": "2026-12-28T03:32:52.446673+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMimgFBVV95cUxQcVZ3SlAyT0RmY25jRndDMlhibUxkV1ZFdUp2aUdwa09KcW1uQzJLVHFWbmVSOWFiNVJtOW1EdVNCZnpPUlhicmtwR1Y1NlJ0WmZST2xuNW9FRTQ0RDFiRW1ZSkdUSW1naEVVdkFmNGVJaTJ3Sk5CUnl2VTNVRVRodDJpbllpdEJaUUZ6d2pwMFJMUkRXU1hGZkxn?oc=5": {
+        "title": "Japanese education minister resigns over fundraising scandal",
+        "source": "Reuters",
+        "published_date": "2026-12-28T01:26:34+00:00",
+        "discovered_at": "2026-12-28T03:32:52.446679+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWThzMHpGdDNFNk5uaENJbVgwem5GNGNqRlJXa3JmaGdpOUd1S0ZDM2daN2tLMmRaVEI2a0JMeHVzai16azBfLTRTQUo0Rmh6d0Q0YkxpU212dlJ4RmhMbnA5LWZzTXFjTU8xUEZ0TDFTTmZuU2FfcUZzYUxlTGJLaGItYTAyS3IyRzZkNW9WbVJuVkZHdVlsRWUxdW9GWlhEekNPMHpXUFp3TmNjakE?oc=5": {
+        "title": "US asked Iran for direct talks, says senior Iranian official",
+        "source": "Reuters",
+        "published_date": "2026-12-28T02:42:00+00:00",
+        "discovered_at": "2026-12-28T03:32:52.446683+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQeEl1eGd2OVFmVVdQbEtPdVl1M3htenlEeUI3a2JZd0o0SEFuWUxrV0ZJVVBjWUZEakRZbDIwM2ltaEF6Ri1pU1UwUEZrWlBYSlhXcDdCajNRZ0Z1cHdua2ZrMWpGY19CUEswQU5oM3Q2ZWN5ajc3U0swakhCYlUtSWRmV1kwWm5NbEdLSC1CR0tpN3NzSnlVM3BDWTJzQlVycVJzcWNEV3luNnY0Qmctd2FVaHJSeDl0U3NN?oc=5": {
+        "title": "India sweep Sri Lanka T20 series as Sooryavanshi shines in Pune runfest",
+        "source": "Reuters",
+        "published_date": "2026-12-27T18:08:15+00:00",
+        "discovered_at": "2026-12-28T03:32:52.446689+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPek92Mkx0aHluQzlVbGlLdEpDQ19OUndzdWdwU1J2dFBPU190am1BT0FMaDFHaFo5YnNQaWcwbEtvcEhqOW9EWWZsM0d6UEJDV3pmbkM2R1NaNkluaElRaHprV0Y2SHR5dFZZMXdyWjh4VThWRUtUa29fa2xuVVBibVZJbXR0LWo1aU54Mlk5Ty13aWxiVGdDb08yNDFVbkxvaE5vbVVwYk9CQUh5Mno0cDQ4ay1FNHRF?oc=5": {
+        "title": "Tanker struck by unknown projectile off Oman's Khasab, UKMTO says",
+        "source": "Reuters",
+        "published_date": "2026-12-27T21:39:10+00:00",
+        "discovered_at": "2026-12-28T03:32:52.446694+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOY1hYUXptbWxtNUVrWFdTMlQ3bXRpNy1OeklycmRzSkEwQm9sOVkzQlhsQnVrY1RxOE9jZUh6Rm5IXzBzQktUQkpYa0JpdFpZclN0LU5pUW1MTHFabU5oeEJhSWtnZGpZTlExbnB4eldsYzlMdnpVRUZfZHVPcnM1RU1jMGZ4Y1hCWFB0NGFDYVBoZDB4bjZhLTFtT1ZRUVlsYk1BckpNLWpPc2Vxa1JYcUNNdUQtV2JQR3BV?oc=5": {
+        "title": "Rashford ends two-year goal drought as Man United escape relegation zone",
+        "source": "Reuters",
+        "published_date": "2026-12-27T19:49:58+00:00",
+        "discovered_at": "2026-12-28T03:32:52.446697+00:00",
         "status": "PENDING"
     }
 }
