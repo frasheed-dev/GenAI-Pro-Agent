@@ -1,8 +1,59 @@
 {
   "version": 1,
   "site": "https://genai-pro.com",
-  "updated_at": "2026-12-28T03:33:12.636824+00:00",
+  "updated_at": "2026-12-28T20:27:07.714608+00:00",
   "articles": [
+    {
+      "id": "2026-12-28-amazon-launches-managed-agents-for-openai-on-bedrock-new-benchmark-highl",
+      "slug": "2026-12-28-amazon-launches-managed-agents-for-openai-on-bedrock-new-benchmark-highl",
+      "published_at": "2026-12-28T20:27:03.467208+00:00",
+      "title": "Amazon Launches Managed Agents for OpenAI on Bedrock, New Benchmark Highlights Prompt Precision",
+      "dek": "AWS adds a managed loop for stateful OpenAI agents while researchers show that tighter prompts boost functional correctness in AI coding tasks.",
+      "lead": "Amazon Web Services announced Bedrock Managed Agents for OpenAI, a preview service that runs the OpenAI Codex harness on Bedrock and handles session state, tool execution, and authentication. At the same time, a new ICLR‑2027 benchmark, Senior SWE‑bench, reveals that specific prompts raise functional correctness of AI coding agents by over 20 points. Both developments sharpen the focus on engineering‑level control and prompt engineering in production AI.",
+      "category": "ENTERPRISE AI",
+      "tags": [
+        "Amazon Bedrock",
+        "Managed Agents",
+        "OpenAI",
+        "AI coding benchmark",
+        "prompt engineering"
+      ],
+      "read_minutes": 3,
+      "sections": [
+        {
+          "heading": "",
+          "body": "AWS’s Bedrock Managed Agents (BMA) package the repetitive infrastructure that developers usually build for each AI agent. The managed offering runs the Codex harness, maintains per‑session state, and executes tools on customer‑controlled compute. Users define an agent’s instructions, tool set, environment limits, and identity permissions, while BMA supplies the loop that repeatedly queries the model, runs the selected tool, reads the result, and repeats until the task finishes. The preview demonstrates a typical invoice‑checking workflow: an invoice arriving 15 % over budget triggers a series of model‑driven checks, a correction step, and a final payment decision, all within a single session.\n\nThe service promises to eliminate the need for custom code that stores session history, trims context, handles interruptions, and audits tool usage. By keeping inference and session data on Bedrock and tool execution on the customer’s own compute, BMA aims to satisfy security and compliance requirements while reducing engineering overhead. AWS positions the offering for multi‑step, long‑running tasks where continuous operation and data residency matter, such as finance, supply‑chain, and IT operations.\n\nThe Senior SWE‑bench benchmark, presented at ICLR 2027, challenges AI coding agents with terse, realistic prompts that lack the detailed hints found in older suites like SWE‑Bench Pro. Researchers evaluated 30 tasks across 18 models, varying reasoning settings and compute budgets. Adding design hints boosted functional correctness by an average of 24.6 percentage points, but code quality improved only marginally (2.3 points). Higher reasoning settings yielded similar patterns: correctness rose, quality stayed flat or slipped. Claude Opus 5 achieved the highest raw correctness (60.7 %), while Claude Fable 5 led on the combined quality metric (64.0 %). The study concludes that prompt specificity drives success more than raw compute, and that model architecture dictates code cleanliness.\n\nThese findings intersect with BMA’s promise of managed loops. Teams deploying Bedrock agents for code‑related tasks will still need to craft precise prompts to achieve reliable outcomes. The benchmark suggests that even with a managed infrastructure, the onus remains on prompt engineering and model selection to deliver production‑grade code. Monitoring reasoning settings and avoiding overly aggressive configurations can prevent quality regressions while still capturing the correctness gains of higher‑tier reasoning."
+        },
+        {
+          "heading": "",
+          "body": "Engineers should treat BMA as a plumbing layer, not a silver bullet for AI reliability. Integrating the service with rigorous prompt templates can close the gap highlighted by Senior SWE‑bench, ensuring that agents produce both correct and maintainable code. At the same time, organizations must benchmark multiple models under realistic prompt conditions before committing to a single provider.\n\nFuture work may see AWS extending managed agents to other model families, adding built‑in prompt‑validation utilities, or exposing reasoning‑setting controls. For now, the combination of a managed execution environment and disciplined prompt design offers the most pragmatic path to scaling AI‑driven workflows without sacrificing correctness or security."
+        }
+      ],
+      "takeaways": [
+        "Bedrock Managed Agents offload the agent loop, session storage, and tool safety to AWS while keeping user data and compute under customer control.",
+        "The service runs OpenAI’s Codex harness, enabling long‑running, stateful workflows such as invoice validation without custom plumbing.",
+        "Senior SWE‑bench shows that reducing prompt length to realistic, terse specifications cuts functional correctness by 24.6 percentage points on average.",
+        "Higher reasoning settings improve correctness but not code quality; model choice remains the dominant factor for clean, maintainable output."
+      ],
+      "analyst_note": "",
+      "sources": [
+        {
+          "name": "AWS ML Blog",
+          "title": "Introducing Amazon Bedrock Managed Agents for OpenAI (preview)",
+          "url": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/"
+        },
+        {
+          "name": "The Decoder",
+          "title": "Vague prompts are holding your AI coding agent back, new benchmark shows",
+          "url": "https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows/"
+        }
+      ],
+      "media": {
+        "url": "https://raw.githubusercontent.com/frasheed-dev/GenAI-Pro-Agent/main/data/media/2026-12-28-amazon-launches-managed-agents-for-openai-on-bedrock-new-benchmark-highl.jpg",
+        "type": "image",
+        "alt": "Amazon Launches Managed Agents for OpenAI on Bedrock, New Benchmark Highlights Prompt Precision"
+      }
+    },
     {
       "id": "2026-12-28-deepmind-adds-safeguards-to-gemini-to-block-encryption-attacks",
       "slug": "2026-12-28-deepmind-adds-safeguards-to-gemini-to-block-encryption-attacks",

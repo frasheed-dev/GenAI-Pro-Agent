@@ -1,35 +1,4 @@
 {
-    "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/": {
-        "title": "Google may have paused its work with data labeling startup Mercor",
-        "source": "TechCrunch AI",
-        "published_date": "2026-12-12T20:50:56+00:00",
-        "discovered_at": "2026-12-13T08:16:13.769631+00:00",
-        "status": "PUBLISHED",
-        "publish_history": {
-            "facebook": "2026-12-13T08:18:51.433823+00:00",
-            "linkedin": "2026-12-13T08:19:07.332907+00:00"
-        },
-        "updated_at": "2026-12-13T08:19:07.332922+00:00"
-    },
-    "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/": {
-        "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
-        "source": "TechCrunch AI",
-        "published_date": "2026-12-12T18:00:00+00:00",
-        "discovered_at": "2026-12-13T08:16:13.769639+00:00",
-        "status": "PUBLISHED",
-        "publish_history": {
-            "facebook": "2026-12-13T08:18:51.445408+00:00",
-            "linkedin": "2026-12-13T08:19:07.344094+00:00"
-        },
-        "updated_at": "2026-12-13T08:19:07.344100+00:00"
-    },
-    "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/": {
-        "title": "OpenAI reportedly sees major revenue slowdown",
-        "source": "TechCrunch AI",
-        "published_date": "2026-12-12T17:27:55+00:00",
-        "discovered_at": "2026-12-13T08:16:13.769643+00:00",
-        "status": "PENDING"
-    },
     "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/": {
         "title": "In 2027, Apple could launch smart glasses and so many iPhones",
         "source": "TechCrunch AI",
@@ -9639,6 +9608,485 @@
         "source": "Reuters",
         "published_date": "2026-12-27T19:49:58+00:00",
         "discovered_at": "2026-12-28T03:32:52.446697+00:00",
+        "status": "PENDING"
+    },
+    "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/": {
+        "title": "How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore",
+        "source": "AWS ML Blog",
+        "published_date": "2026-12-28T18:05:17+00:00",
+        "discovered_at": "2026-12-28T20:25:46.393154+00:00",
+        "status": "PENDING"
+    },
+    "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/": {
+        "title": "Introducing Amazon Bedrock Managed Agents for OpenAI (preview)",
+        "source": "AWS ML Blog",
+        "published_date": "2026-12-28T17:08:11+00:00",
+        "discovered_at": "2026-12-28T20:25:46.393161+00:00",
+        "status": "PUBLISHED",
+        "publish_history": {
+            "facebook": "2026-12-28T20:27:07.719157+00:00",
+            "linkedin": "2026-12-28T20:27:14.027888+00:00"
+        },
+        "updated_at": "2026-12-28T20:27:14.027900+00:00"
+    },
+    "https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock/": {
+        "title": "Design for fast-changing models: Managing foundation model end-of-life on Amazon Bedrock",
+        "source": "AWS ML Blog",
+        "published_date": "2026-12-28T16:30:45+00:00",
+        "discovered_at": "2026-12-28T20:25:46.393165+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiywFBVV95cUxPdGEtejJNeHlDd2I2clJMakdCaHlLWFFtdW95UnNzR1pEelU0cUYwbWZqUHJLZ3pGWUpnNWRBTTlIS1ZRZ1UzVVlZeENWWFhzM1E1TVU3dlE3Y05mdUN6ZHgzeXRSXzVaOVdHc2tUNEw0bW9sXzJXYkppOHU1TjF5R0UyVWZ2RkQ1OWtwQno0dDd4ZXRiVmE5Rjk0NlB0UnNJRTU5VlI3a1JOMEpCdUw4OTE4bzJyR09YbWpLd0VDT01jLXYwM1E1UjBkaw?oc=5": {
+        "title": "Former OpenAI, Anthropic researchers detail effort to lower safety standards, court documents show",
+        "source": "Reuters",
+        "published_date": "2026-12-28T19:02:55+00:00",
+        "discovered_at": "2026-12-28T20:25:46.393168+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSFBCc1J1bS11Y0dWbUNYVmJlYWxaMU1WQkF3WDRxM2RuRG82Ni1qLXM1QUNfb3pVckFXRjROQk8xUkdUNFk4WGNnUjBKVVNBWThxQ3pYc2YyZEJBQWI0N1FVSWttM3EtYjdfd2JBMmNoel9kU3RhOF9ZQ2dCSlB1T0d3SDNFSF9MMG10RjdwWEFzQjJxai0ycUFmRm9raU5TTkE?oc=5": {
+        "title": "US goods trade deficit hits a record on AI-led imports surge",
+        "source": "Reuters",
+        "published_date": "2026-12-28T15:13:19+00:00",
+        "discovered_at": "2026-12-28T20:25:46.393171+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMizAFBVV95cUxNbzRBcXdKQUV5X0hOUG13dTlHVlhTQ0tob3ZUQWR5M0REazJTSU5WVnlRWURpZHJQaEItY3pvZEdSRlZkQmVoalZDM3VfOWo4eVZzQUJJQlMxQXhEelRNNk04eFFGNGNndFNsclBoaWpxUzRDODNxR1dXMU80Y1F3Q1F6eE9taWw5TncwUG5NRnZ0ZVVrTUV5WTdaay1JMWhkenR0cmc5QXBhVGNXbTlab0YwWTJQNkQ5Q2kyUDgtR3pHTktDTFhkQ0pQTHY?oc=5": {
+        "title": "Banks’ new No. 1 priority: Keeping hackers out, whatever it costs",
+        "source": "Reuters",
+        "published_date": "2026-12-28T17:06:51+00:00",
+        "discovered_at": "2026-12-28T20:25:46.393174+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMivAFBVV95cUxOdzlfaDFKRnBhSERhTWtoc3RQNXRoQThsWDU0R1ZTbnBPWnE4MjNTQy1pNFU0cEVDZUNVdUQwNkM4RzFtandfVVRJUlpUNUxJV3JXc0FhZW1DM2VfZ3U3aVlKNzdkYkdjZVJWa201cXBzQ29ocDU1Mmdwd3o5a1kwV0tPbFdtbldFNDlvVWpKdU9ESFNFY1BlbkYxdVNkd0RWZVJCeHR6OXpNWkpyakEtY0xDYXotUXpCaTI4eQ?oc=5": {
+        "title": "EXCLUSIVE: Chinese banks to raise cybersecurity spending in 2027 as AI hacking fears mount, sources say",
+        "source": "Reuters",
+        "published_date": "2026-12-28T10:10:57+00:00",
+        "discovered_at": "2026-12-28T20:25:46.393177+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiugFBVV95cUxQcldFVzFQSnVhWVBDYnV6ZUcxclMwbDhrb1ZGUTdBMzB3R1Y2OWdCa1U0R0JVT1JZVF9LZ1U5YVJxSDh6ZlVfUUV5S1RtUUcyQmt4TGcwNm16elVCclBxTUJIdl9kemdCMEVGTGduLVZMOWpFaHl5MDVxNEl2QWJTdU1wX1V5akIyX2h5RVhiYWplcWw4RWhzNFMyTGIwUXBFVDEyamNmd3ZlVGVudVY4eGxDNnJLMG1MWWc?oc=5": {
+        "title": "As AI raises cyber risks for financial firms, what does it mean for consumers?",
+        "source": "Reuters",
+        "published_date": "2026-12-28T13:17:07+00:00",
+        "discovered_at": "2026-12-28T20:25:46.393180+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiugFBVV95cUxPN3M0YlZWdWhPZEV4LVc5TUUxaC12THVZY3Y1c3lYS1dIaThpeXp4X2g0MHZ5S2JwZ0lrZ0t3dzI1NW81UEl1ZVBQSkxfOEE5WDc2MFFLUml1dVU4VlFXcm9ucmNWODRHQ0JqOHJWb0g1LTNVU0RvTm1iRUJpUHJlZDJqdUw1aVdhS3VySlJyVk9DR1l4bHRFWXRfY1BoWEZpOXVwSFcwbWVvRUptQ3JoVzRpeHl1bElBOUE?oc=5": {
+        "title": "China submits draft AI bill to top legislature for first review, Xinhua reports",
+        "source": "Reuters",
+        "published_date": "2026-12-28T02:28:57+00:00",
+        "discovered_at": "2026-12-28T20:25:46.393183+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUVczQmctcE44Z2d4OE1qdEJJX015Z1VnTGpWNklKV0R5MHJickpYRzU4YkdncERmc2dLcjNZWDFXZk04X0ttVEdvcEVMT0pKanN5QktuWlVaX0lxTEtRb2ppcmdVTGVnU0ktMXpwS296SUNldGNtVTl3d00ybkU0WEtFa0thalJzWnNqVVJDUno4OXU2MnpuSlN4RzVfRVc1Tkdwdndqdm9SQTQyQnNlUkIyMkl3MWw5VjlBWkRsdjBPTFN0MnREcnZB?oc=5": {
+        "title": "Singapore prosecutors charge Megaspeed in case linked to Nvidia chips",
+        "source": "Reuters",
+        "published_date": "2026-12-28T10:56:26+00:00",
+        "discovered_at": "2026-12-28T20:25:46.393186+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdW90N1pPeWVHdHZWaTE2dWVmdE51UjdKamI0T1pHcUEzaUdQdnF3bm92Mm1KeTZiUmZSRWs5MFJjWEY3NjRrQlBtU3JVOWUxZ2hPSEJhQUVUb1VlQ2dYTlpBU3U1QUp3VnNwbHhFZ0JTVU9NR05FRHZNM3l5N2hoTVRlbk02eUVhd2tueURJLWx1UzBON0E?oc=5": {
+        "title": "Indian shares edge higher in choppy year-end trade; AI-chip curbs weigh on Asia",
+        "source": "Reuters",
+        "published_date": "2026-12-28T10:23:13+00:00",
+        "discovered_at": "2026-12-28T20:25:46.393189+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPQzBQazRzZzhCT1UyUkFfcWFTZ1lRU3ZicEx5b04zbGZwS0JGUERsODVtWF9pbUVWUjVkbVBkZ3YtV0pLX3Ixa3BYZWdSSVZvVndqd0pWdEFGeDF4N2xSakJNVFRjTHR6ZUJrSlNtajl4cjZWSXFrQjJZaGRRMmUzdHVtajFFWW9pdWx2UE5WS1N5N2FEcWVyNkRMdVowX1hoOURKc2k3UnJ2dER0bFdHZGxJQ1dkaUdaOHFUbEdJTEFiWlk?oc=5": {
+        "title": "South Korea mounts 'all-out efforts' to fix errors in homegrown AI service",
+        "source": "Reuters",
+        "published_date": "2026-12-28T10:09:23+00:00",
+        "discovered_at": "2026-12-28T20:25:46.393192+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSnB6SzNjajdYZS1iR2hxaEt6bktJenVidkRrQ3BKVU5xeTJROWJNTlVkMnhPdnFlYjNrSlBFaFpORE1sMEU4ZTdtMzRIY2pxZ3RuU2FVSTktQ0pYa1FrREZ6XzNGclFUS01nd3RXbkhEbS1QZ2c0SFlTN1VxQnhUYXdNRF82WV9ZMndwR01rYnN4RzJSQ2pzVXZMMnQzdUZIcDhxazluTUhkUzJKcEQ2Qzg1clp6Y00?oc=5": {
+        "title": "Wall St falls as China chip bill, Cuba strikes rattle markets",
+        "source": "Reuters",
+        "published_date": "2026-12-28T17:01:41+00:00",
+        "discovered_at": "2026-12-28T20:25:46.393194+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVDhsaVRmaDhHZnJuaFBEVUd3QXZKS09CZGdCSUd6T2lWdEViNUxfQnF0c1NFLTQ3TXdPd1QzU2w0ZXJVTFhqWGFXRmRfUjNxdlJCbU9xb2ZXU2J1Y3g2ZzVwcUhEeE80RmdRSG0yVDlxZUJCNERjX0JqZG0wcGpxV2NKbl9nOWdpaXdqRnV2RmtMQm5zSkp0LXc5ajROZG4zXy1LTkVtazBDUDNoaUlYaFZR?oc=5": {
+        "title": "TIM drops board review of Italy's bid for EU-backed AI gigafactory, sources say",
+        "source": "Reuters",
+        "published_date": "2026-12-28T17:17:15+00:00",
+        "discovered_at": "2026-12-28T20:25:46.393197+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMimwFBVV95cUxNYmtYd0VrRldMdk5kbUp0cUlrallhUE92N0lQdlppX0lHc1luZnN2YnBJZ3dUVG5lNzg0QWItaU50d1dkb3ZYMFRpNzlxeDJPUGlGQ1NOMVJxanVUX3pxeWJuQS0wMldYSEV6MTVYamN0TVZ0ZkFyeFdXV3FsS1VJT2FNdkdwNUJHZVpXQzYzYkFRbTREX1RWblJ6dw?oc=5": {
+        "title": "Trump calls Taiwan part of China in social media post",
+        "source": "Reuters",
+        "published_date": "2026-12-28T14:38:41+00:00",
+        "discovered_at": "2026-12-28T20:25:46.393201+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNDBtcFI5OUE0YWR3V0xWaHh0VGlObXlMSHNQUS1wWURjanI4ZEh4UGNhaEZYM084LWlTMkg0eEpPSFNfME1hMDg3YnZuNk1FT2thQkxpX1QteFByUjNndVh4THVPd19McEN1MU9jajVpU3dBNTl4WnpWZTJCVGJnM3N1OVQxaFVYNzlMSkdfbXlyODR6U0d2dlRLYkVuMTZJY09mY2U1ZUwwdm1rMGc?oc=5": {
+        "title": "Prysmian to acquire TKH Group's optical fibre business for $240 million",
+        "source": "Reuters",
+        "published_date": "2026-12-28T16:43:28+00:00",
+        "discovered_at": "2026-12-28T20:25:46.393204+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSzROOUlubE9NVTNCRWVGUms0MldxNU9qNVl6amc2QTJkMUYyVHVYdkd6MlROUW0xOXZYS0RXLVo4NWdYOHZmcF9SdFhUWS0tdm9BN21jNkRtV1pmMF9WZHBaS2hyX2JRaW5xOTZWdXRZd0RYemMwS2ZScGxQZjFLUVNnUnBCSzh2WnBzaUdkN21OWXpPLWFBVDhZXzFVYXJTMzhWNE1R?oc=5": {
+        "title": "US stock bull market under pressure as 2027 kicks off",
+        "source": "Reuters",
+        "published_date": "2026-12-28T16:11:24+00:00",
+        "discovered_at": "2026-12-28T20:25:46.393207+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQaEVOMlNKclRQcGxOSU1fTkhrQmRvc2FiQ2FiQ2c1TTNUUy1JcUR5QndOMHZhSFFjQ2JUNXFJMUhRQjdSVG50WjJySFVQcy1sUzZXRTU1NUJqQ0ZXazhSN0p1NXRTLV9VS2ZiLXBEMTdUbF90cTlXWEFfc0RXaXFBdGJIX2FqZ3BUcFc1emlKd0E1MEtVbnpaVTZpTEJqR1d1clZWaXBIUmZhNGJDS2N3QUJxMFg4SmNlWnBTSnpkOHY?oc=5": {
+        "title": "Wall St Week Ahead Investors eye Fed minutes to close out volatile US stocks year",
+        "source": "Reuters",
+        "published_date": "2026-12-28T01:28:50+00:00",
+        "discovered_at": "2026-12-28T20:25:46.393210+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUXFnSzlNNDFHM3p1WWEzd28tNlFRQndXX1ItT0YyRHlvTWk2dzhFWTRLN0RnaGRESk9QX0NQbUxwUU0xem83VE52R2JXQkNieWpiQk1CdEVjY0VibVhtbl9pMURVS1NaYXYzT2tESlNnQm92dDJuSGEyUFI2aWFpSmx4b1NqRkVDMHhTMUk0S3lDTkZYRnMyV1F2ajZpUkVfT2hQazVnMFZrd2E3aHZxVjBlSnJmbUF2?oc=5": {
+        "title": "US removes CXMT from Pentagon's list of Chinese military companies, notice shows",
+        "source": "Reuters",
+        "published_date": "2026-12-28T17:00:49+00:00",
+        "discovered_at": "2026-12-28T20:25:46.393213+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMipwFBVV95cUxPa3FoMk1ZNWRtR3lsVUs4eXZ5YzhrTmFfc3poR3NvaEViWlh2R3RGdE9LTjk1cVI3aGhtYzFyd1pWTmZpeTF6QlUwN2d3dW5LU1poZ1VoT0QzMmpRVWR4Mnk0T3F0OTdWMEZWVk5WRlJuQ0hzdUlxWG5tWHhKdUo5SW01Wklzd1pYTlNLcU1VVVhBZkVqd2kwVEduSmRib1JFMTVMVDd2bw?oc=5": {
+        "title": "Dollar climbs on chip curbs, Cuba strikes",
+        "source": "Reuters",
+        "published_date": "2026-12-28T14:51:43+00:00",
+        "discovered_at": "2026-12-28T20:25:46.393216+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSmN0ZVBEYU9RbDg4aU9CTmxUN1VQeGdIeUpZRll1eXFHc3o1Wk9fQlBlUzRSLVJRZ3pyOUdBTE1PM1E0S05kc0x5MlpZZWxWcjNBbXdZTTNSVzg2QjVVU3lGTWI3cVhmV0FzeklHOHAyTTRGcUhOSVZFZWRLazJaOWgwNmRkMTNGSlZjWlltbDduaEpJQk1pUzVxTXdoTFg0ZWVhYllidFAydm1RbFpvdE9B?oc=5": {
+        "title": "Trump calls Cuba 'direct threat' to US after ordering overnight attacks on Havana",
+        "source": "Reuters",
+        "published_date": "2026-12-28T19:32:19+00:00",
+        "discovered_at": "2026-12-28T20:25:46.393220+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZTU2Zy13SnQwZjgtWjQydG1CcjFmQWtGTGp3QlR5XzhpMTVCaGpIdU9lUUVGYnhWRU9JWjJEODg3b3BIT0RnNm5HSS1peVM3azM5aEpSZV9yNTdLbEJYVGI1a1lzSXdTVjRQY2FRR3IyZmN3TDc0VjVYU3pQbTYyR2lsYUtUNndsY2ZFOElWZHRqeTlUazJ5bEVLbnotekVwWFE0ZnVTTVhNdw?oc=5": {
+        "title": "US equity funds record their largest weekly inflow in five weeks",
+        "source": "Reuters",
+        "published_date": "2026-12-28T10:16:09+00:00",
+        "discovered_at": "2026-12-28T20:25:46.393223+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbk80bjZSa3VaSUtSd2hsbUZsRmwwOFdrTXpSZm5ndldvVVdTTW5ZckN4Nkk5a0tsajc3VjBVbHRfbUpmY3BFSE5CRWdqZDJjYjRQNU9WdjBUWWROemRGTHhSRnQtU0tvSnluMTROa1c2NUFxdWlZQTEzUnRaMlcya1ByM2o1dlM1Wi1ibGtWREozV21MaHVXYkFyYW9UelJLb24ya0w5aEw3UUd4?oc=5": {
+        "title": "Italy asks Stellantis to update national plans ahead of January talks",
+        "source": "Reuters",
+        "published_date": "2026-12-28T13:45:23+00:00",
+        "discovered_at": "2026-12-28T20:25:46.393225+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMipAFBVV95cUxQU3ZzNUluV0ZBOTg0S1d3d1hDWTMyLWFyN3NLTS11Q1FZbEFaOHI0bV9CZVJ5RlByYWlwYWtZcUlrRm9hVUVBOW5GNEpUUXhfcWk4NS1WM1VVUXlKWEhwajd3VG0wSGM0YWxXWWlXWUR4emVnRDFtQ3YwLUI1TnotV2toTGlYNVJxdGFwT2M4MEdrUTFEUkRmOG03WEd3bkxnakp6Xw?oc=5": {
+        "title": "Investor risk aversion flares after US attacks on Cuba",
+        "source": "Reuters",
+        "published_date": "2026-12-28T14:33:30+00:00",
+        "discovered_at": "2026-12-28T20:25:46.393229+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMixwFBVV95cUxQSFY5Ymo3VmlOUGFoSGFWdEs5ekowVnQ4VjVBMWdSd0tacm1Sa1E5Z2ZyRGNNYzQ5cXdueEd6cFdmTlNSdFpOR1hfNmVkQjUxOHItaUlpUU9GWFFqUE5CWG5sbVo3QXJzdEllQmxLMkV4M3dVZ1UzSW1qZGdYcFZkeXdCc2N3UXdvaFZkYUlsaEZEdE1yV2hTWkt6WVR3S1R3NXNpUDYtbWFKNGpxV1FHWllnMDZ2c01acmhEOHlfaF9iVEVCVERR?oc=5": {
+        "title": "President Kiir launches campaign in South Sudan's first national election",
+        "source": "Reuters",
+        "published_date": "2026-12-28T16:03:43+00:00",
+        "discovered_at": "2026-12-28T20:25:46.393232+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMjRVeUpXa2ZEbzI3TkVpWnlYcUd1RlR3OUxKSEE3NE9oSE5FbFVhWGlUOV82aGoyekphcWYxVzFBdU9tMk1jdEU4UENucDJGdEhJTXlmeGZha1M5WWdheDY4ZHZMalA2ODRLQVE5WkREQmtPS3ZHZzdmM0Z4MnRRc0g5QUFFV0t5VXl0bTM1cGpyZ1VTUmxVQ0h1RlVual8zWDk0NmR4RVJpejFBZTBNaVVnS0R1aUtITXc?oc=5": {
+        "title": "Oil stocks in US strategic petroleum reserve fall to lowest level on record",
+        "source": "Reuters",
+        "published_date": "2026-12-28T16:14:28+00:00",
+        "discovered_at": "2026-12-28T20:25:46.393234+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMivwFBVV95cUxQeHRMQ2ozenh5WG91X19OYk8wdmlGWUgyckpiWUhtU2JTMkhDOTBnOUJUOF9pM1U4cXN2UEVqcjI3YlBhSTNFUUVYTnZadnZHX25zYVpuTVdCZFcyWjlNT1VxV2FDT3FncUZBVjNFd3BYRTIzSVpzWXFidC1WWUtuSHdTLTkwWThpQlhzS1BXcjRGS09wZ1huM3F5dFlVZnJvaWk2NGNHMTFMdjVFWDl6R2plaFR5bWoyeGZqRzc2MA?oc=5": {
+        "title": "Malaysia's Maybank restricts web banking in Singapore after cyberattack",
+        "source": "Reuters",
+        "published_date": "2026-12-28T02:46:21+00:00",
+        "discovered_at": "2026-12-28T20:25:46.393237+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMizAFBVV95cUxOXzM1ZFNWTzNWMEdHa2pqZTBiR1dDcWZtRkoyN2M5RHNvNFFGU2hOQ1l4VENORXJpTE9BMWItRVlZSEJibjhFbzFQMVNsNHVnVmY3UFYxYmZXbE1DT1hodWpUYkFCWHItZFVqX2p2UTlUdUdlOXRsX29tYVZlRFJZZ2hoUFdLcTdWaU4tVFdtQVNZWHJXamEtaFM0X2xXNS1JOE4wNGZGX0QtaS1YTWtxckxJZWliT1NOckNmMHY0bmRQUEVuNDA5MHVTUTg?oc=5": {
+        "title": "Belgium's French speaking region's government hit by major cybersecurity incident",
+        "source": "Reuters",
+        "published_date": "2026-12-28T07:47:14+00:00",
+        "discovered_at": "2026-12-28T20:25:46.393241+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdmdKRk51RWI4NmRHbWxlMDB3X2VsazB0cU5tUXdHYVdzcnNKWnM2dml3NHZkWG9PRzJ3WnY3cm5DOU8yVXRReXY2WXBFSDEydExZNVFSYVJ1dDZhTnJtYjF4TGVlRG9Zc3Bkb0pUWTQ2VENrZnRMN05RRi1HVG52TkZ2TDRfSUFZbGVZU0tReV9jb1c3U2IwRVR4M1FrOHNhNnJfSS1QenFmd19iTmFZS2dn?oc=5": {
+        "title": "Russia's Rosatom begins start-up of Turkey's Akkuyu nuclear plant",
+        "source": "Reuters",
+        "published_date": "2026-12-28T10:55:43+00:00",
+        "discovered_at": "2026-12-28T20:25:46.393243+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMHhjX1BBOTBPVzJqWnhLQjBmMUQ4M3pYUmFDbUVKZU5hZjQ4Q2J4RURhRlZ3S2lDSXFtM1FIbHFwSTNYZzRSd21ESW5pWUxoWmtReFRBY1B2R2N0alBXbGpfWlZBNUtiM0dCNXdOa0trWTVDaU5uTlllVVBqd3o4am5mbHg4RTJncjBnZUZ0d1FIX1ZSZnQxRXBWRTEtXzE1ZURRUFByV0g?oc=5": {
+        "title": "Russia to redirect LNG supplies away from Europe as EU ban looms",
+        "source": "Reuters",
+        "published_date": "2026-12-28T09:13:43+00:00",
+        "discovered_at": "2026-12-28T20:25:46.393246+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQX3FzalNOV3ZzOTZwZ1VzQ0JsVDYtU2xzeTljcWVDM2Nhd1pNcTRZbGFodHRBeXhRMzRlUHJVSmlaU2ZFQlRnRTM2enpVdnhldDE5SEw3MXF2TVNZSVdkN2Z1THBadlI3VENuTjNEd3laUjJOMTJXS1BJTkJlbGx2QmVlQnZnVzRHeC1aOGNtZ0NrQTNDRXJTcVdOREQwS3BNLXhyX19SM2xLRlBKTExVNm5QeWVIUkxCTVZLZ3FDRnFfbER2WlRuRg?oc=5": {
+        "title": "Russian oil exports beyond China, India remain limited in 2026 despite new market plans, LSEG data shows",
+        "source": "Reuters",
+        "published_date": "2026-12-28T08:54:43+00:00",
+        "discovered_at": "2026-12-28T20:25:46.393249+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeUZXX0Q2cG1YbTg3eVpjWEVmS25OMEN2bk5ib0pnQ2FVVTVvTUgzTmpCNkJGNU9fS1JiblYzSUR2dklMcXd4em9yTGt4MXlvQ0tTbTVGVm9qZWhvZ3dHUW44RHMxdkhydlJqMl9seFFMdGNCSjlHOUFtNnNZV2xDSTdodi0zYmVPV0xQT25ScWViZEFYRWVjdE1XY2pjcmlDRjZ5MlE0R0k?oc=5": {
+        "title": "Mount Fuji's 'doctors' monitor the volcano's vital signs",
+        "source": "Reuters",
+        "published_date": "2026-12-28T02:40:15+00:00",
+        "discovered_at": "2026-12-28T20:25:46.393251+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNc09QNjA0eG9LaGZTbVUyRkhtZ3NIMF9UZ090Ny1MS2xPTnY5ZUNJVFc1RGplM19DU0NQS2hRbjNZREZuWThxUmhBeWdxSU5IOE9JZGh1QnNyN0ZkeGhuVzRxQlpRdjhFRGM2MzViOFJ6Ny1UMzVEMnFDc01TbzBiR054UTZ1cy1xR2F0cElYY1RoYjVpRHVLMFpPWEFmWHlIVjFUVHdWelNqa3lXZFhMdkFjOEVBOXdoNlg5ZEN6LUU2MC0tS3Zfbw?oc=5": {
+        "title": "Russia's Putin admits Finland missile incursion, blames technical fault",
+        "source": "Reuters",
+        "published_date": "2026-12-28T18:01:52+00:00",
+        "discovered_at": "2026-12-28T20:25:46.393255+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiggFBVV95cUxQM2pqVDVsY2VxMXFXN2stOG0yTWlPcF9hT3pDQWQ5aGdDM2QtLXBBU0R1T0xmRlFrSjFoODRJX3hSdGhIT1htQUZpWXhRZS1Qd0d3a2IwX3lBWE96UGYyaUZWdGFBS3h6SEJzc1pKVFZuZGxPN3I4Z0pQUlYxRmhleW9R?oc=5": {
+        "title": "Global equity funds draw largest weekly inflow in five weeks",
+        "source": "Reuters",
+        "published_date": "2026-12-28T10:29:48+00:00",
+        "discovered_at": "2026-12-28T20:25:46.393257+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMitwFBVV95cUxPOXVrcHpERmF5TFZYZXF4MzdTNWdfTVZpaVFaQXNZb21qNUxXRExWVGVySTBPOXJPX1cyT2FhVHRseG42a2dRM0gxZzFWZkN6dXhsOXpMSExDNmI4TUFKNmRPVDNuNkZnSFM3MkNqcmFrRmRNLW9TYWVJalJzRm8zVy00Y3ZGM1hNdHkyeGFaX1ZRSVJfdXFWajZNOVpjM09FemxiS0VDaloxTUQxV1J6UkJPUG1oYU0?oc=5": {
+        "title": "Swisscom CEO says cyberattacks have surged since late September",
+        "source": "Reuters",
+        "published_date": "2026-12-28T07:17:56+00:00",
+        "discovered_at": "2026-12-28T20:25:46.393261+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVEhOLTRLNTUydk9FY0JLLWVGLUNSSzZjX3hWYmtVbnZNYWJoeXEwaGlldWVIU2Y1bmczN0czTk1ZT2RYTnFQbHJDb0N6RVJ5dlFXQmhtQ3ZiZWN3aGplU2ROR3hzeU5Vd0k0aHZrV1NzbGUxTDVnQzBLb0RRQ2JtNEJNUExnSXY2QWVvaWdxX3FSV2lVQTlGWmp1TFFfX3VlQXhuSjBPdUk1VVltSl96Mzd0WUc1OHc?oc=5": {
+        "title": "Cuban envoy to Spain condemns US strike, says Cuba will defend itself",
+        "source": "Reuters",
+        "published_date": "2026-12-28T10:08:37+00:00",
+        "discovered_at": "2026-12-28T20:25:46.393264+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMixgFBVV95cUxQcWpZSzhabmcxd3ZVVTJqMlo5TjNuZVhjZVZWb3gwdXlIdHhOTVR0b0VYVmgxWlVhZmx4VFRLWjZVNGdkdlhNVTZ1bmVwQzlHTERZMENNU0FaRWNEdVFoM1pyWUpoR2hHM1JpVkk3T3JmbDZyVk8yVU1mUGwzb2JrSVBJN3JzVFVTWTV5T09UWGRkME1zdy10WGZfaXcxWDd6bDhiamIxZlM3VEpxVDU2NV9lSE1RSVZQT25VT3N5d3R6Y2c0Qnc?oc=5": {
+        "title": "South Africa condemns US military strikes against Cuba, foreign ministry says",
+        "source": "Reuters",
+        "published_date": "2026-12-28T10:40:03+00:00",
+        "discovered_at": "2026-12-28T20:25:46.393266+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiigFBVV95cUxPYlpmNGw2eEZfZUZpblVHeEMzeHdoSXNTLXQxcHdxcmplbkpyeU42MVVMSG9VczRpY1dJNzQ0cm5kYnVwZF9ITzVWOEZsMm55bGFpQUpGdnBWY3lhS2hoanNsVDJJRzgzRWJscmZlSXk1NmRvbHJWelFIaVlOOG42eHl4ZmktZmYtZWc?oc=5": {
+        "title": "Rescuers race to find survivors after German building collapse kills at least two",
+        "source": "Reuters",
+        "published_date": "2026-12-28T16:06:47+00:00",
+        "discovered_at": "2026-12-28T20:25:46.393270+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZjNTWkpsNU5yZnBubFl5SnRUMHhYTGpTSzczTmtpMzlKclg2SVFvME9uY1pPZFlJZVFtd0tQZDVaWkhXTWoxUDFxeE1TTTJRb2l1TUIxRUtjbjc5VFR6cmYxWkpMRFRrVVdIa0FzdDNhSXFEaGp1aTZfYzVaYmZsaWdOY0tFZzlWZnpxUG5wbDVJZzllZWczTlhTc3pic21nWWVVNUJmUHowNWpmS0dYYVVkWEUwdWdJdUNEMnQyS182NkV5R1E?oc=5": {
+        "title": "China 'strongly condemns' US strike on Cuba, urges immediate stop to military operations",
+        "source": "Reuters",
+        "published_date": "2026-12-28T11:46:14+00:00",
+        "discovered_at": "2026-12-28T20:25:46.393273+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOajA0WFRPbEEtaGM5Rnd3MTlNVU4xX3ZMdWhCdC1FVmQ4a2U1cEQ4TVU1M1hJQWx6Q0hSMkZmYlFQaE01M1drWVJNd2kwZ3MybHNpUlpZejFQMzZ3eHYzcWhROS1pOTV0MTJseTRQU2JMdUxVclNHNjI2WmJuWTNOV2tHZDVpUWxMNzJ5MnRpY1hOdVhKOWNJa3hmRVBFSmdfUkhDcV9tUXhBb0k?oc=5": {
+        "title": "Turkey stands against US attacks on Cuba, ruling party spokesman says",
+        "source": "Reuters",
+        "published_date": "2026-12-28T18:34:57+00:00",
+        "discovered_at": "2026-12-28T20:25:46.393275+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZDVBU2FmeGFhTzlGUjBhMmxkU0lzM1JZZ2d1YlNrRkJ2cEdmM0V3dE9oTnBpTmdJUnNueUZzYk9tam1XUTlMd2tsSlJfNDdsd2U3WTFhdGVzOEJ1WmpUdzYyU0FhQldnTWlxYUxuVlFYMGZPOUJEWC1BampQNVVGT3gwVVpyQURFWkI4Q2JzNWh5b1lIQ1VTakM0R2R2NkFBRVMyVmIzd1lhcDBBYzBtWVpZd1dVMUp2UHBpbVV2MjdjVFdjbzA5Sg?oc=5": {
+        "title": "Israel military denies strikes that caused large fire near Beirut",
+        "source": "Reuters",
+        "published_date": "2026-12-28T13:03:45+00:00",
+        "discovered_at": "2026-12-28T20:25:46.393278+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMivgFBVV95cUxNY0UwLWNzZXVEb3FnVXc5QVdNNnFtVU9uZlduTHh4ZndUZmJ4NG44bnZKQU1SUUZlOWh2TVo3R24xbTFMWjlJSENKRWo4Tzkwd1pJWFdOZ01OWjZ5M1k2RnUtYnR6cVM1Sll4MnJLVGJhV3YxT0I1ZXJwb1lLaTdDWkVXS2hMbzZiOVJRUTVQcFFObTgtZ2RPZy03NVltQVJhbFF2dUVoNFdfMUNDU2FDUzc5bnhydl9ndlVqckxn?oc=5": {
+        "title": "Hasina says Bangladesh barred her entry as clashes kill seven",
+        "source": "Reuters",
+        "published_date": "2026-12-28T15:33:12+00:00",
+        "discovered_at": "2026-12-28T20:25:46.393281+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMixAFBVV95cUxNaDB5YmxRdF9yeV9Xc1g5YVdsX0VSUjdjN0ZINzlMbV9qWGx6OFZObGliTnF4WEVaZ2VUQzBfdUpnY09oRHJmTGhXQ04xbEJCdENDOFBXVWplZDUyVDlZSkpuRzBRY3d1c1NUclZnYkptd2w2bWZPNGxucGNxN1JPbkNFX0J0Y204bXpaeURDRjVHNk9BRlZVNXpLTmlQMkxUUk5LQndRUThvRUJoOUtMZHVmbXl6SUlMdEk1SkhSMExEOFg3?oc=5": {
+        "title": "Britain voices concern over US strikes on Cuba, urges respect for international law",
+        "source": "Reuters",
+        "published_date": "2026-12-28T18:36:39+00:00",
+        "discovered_at": "2026-12-28T20:25:46.393285+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTVZPdlpqOEhIWTVOcWEtaGw1SmxFSlBjeEtHZFctNUdETGdiVkJMaF9HTWlnMnBPeGNyNWhkWXhBeTVjNFJkdmZXY1hOQ0kxZEdidEJlaGZmWTV2NHlyRjBqWEY5RTAxT3ViNkdyWXA3TEw1M1kyZWprM0pGRnBhTlU3S09RbWpDalVBZW8zR0FKY0sxUC1waU5pOUlPNHg2OV95RUoxNHpUSEFWbHc?oc=5": {
+        "title": "Israeli military says it will strike Hezbollah in Bekaa after killing group's commander",
+        "source": "Reuters",
+        "published_date": "2026-12-26T19:37:00+00:00",
+        "discovered_at": "2026-12-28T20:25:46.393288+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMixwFBVV95cUxONTNpbWpWZVdOQkUxTEtrRjNvR3d5VkN5bHBXempLUGozYkZMYUJhM1FScHJFeDEyNGxHaWxhZTVLVHI0Z1FtWWRyWWlsb1dpSGl0TURsZ20xSXhNS0V3V2NJbXdZeWQ1TEpycTNvM1J6Vnp0Q3pOZ1AzVTlhNFlfWTl6TjE4d1hDa0JpeFJ0RWVsbnhOU05Bd2syUnh6T2V2RlpCNk01djlRckNodm82WjdNX2l5WnIxZTNOeWVwbkFrRG82TFJB?oc=5": {
+        "title": "EXCLUSIVE: Sheikh Hasina unlikely to attempt another return to Bangladesh until government changes, son says",
+        "source": "Reuters",
+        "published_date": "2026-12-28T15:34:02+00:00",
+        "discovered_at": "2026-12-28T20:25:46.393290+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdmhhNExnY2NxUlJtNmEyczBvSHBWLUxCU2JRYkRncWtxV3d2Z0JPSGVLekREWkZJQWVfVWZrSWNNeGp2ZUFuV0JaUmJWTHhIOHNnYXJCTWYybTZkbWJOSnB3dFRBOGlVMVpnMTdrb3NVWlM3UXhKX0VEMU5Oak50c203bW51WmpuQ0xWbDhLeDZvd3VyUjB1NkVRVmJQejg5T3NZaA?oc=5": {
+        "title": "Malaysia's government to stay after king intervenes to quell political turmoil",
+        "source": "Reuters",
+        "published_date": "2026-12-28T14:18:14+00:00",
+        "discovered_at": "2026-12-28T20:25:46.393301+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPN0FsSF9HejlUWXIxaXN5dFo0YjBBdXlHcjcwN29UZEtzaEhuUXkyOUtrVHV5UDUzV0xpTlJwU1Mxbm9LYlBCWGpxSG1nNXpjc1d4NXJxUnV1R0cwQnlEMk8wTktKM19HbnRCeHJFZk1EaHBkZE1iX3g3VmxycUZ2dld5SDQ0MkxCd2N1Mk5RWUZJV3IzaGF1QnpSbkxEb2RFNk85dU81aXFFWUFQWTNqTHBXWEEyempid3BUYjR2bDZmREM0QnRsbg?oc=5": {
+        "title": "German job market set to stay 'lacklustre' in 2027, says labour office head",
+        "source": "Reuters",
+        "published_date": "2026-12-28T03:08:41+00:00",
+        "discovered_at": "2026-12-28T20:25:46.393304+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMixgFBVV95cUxPU2FvZDFDTVhoeV9TNzJsZV9HTUlGQzhYLTZSM3l2TVpQeEdEcHVtNG1KRDQ2V1E5eHNBREd0T3BpYTJSWlp5eWU4NVlLbzh0SE10dEtJb2RDdk5vVW9xVXpUaU1MbzF4dElmZS1YNGF2eGExUWRVWFZ2MUg3TUVWV19RQVh2ZGJ2bVVfUmJZd1h6WmtHbzI0dkJwNHV1YkNqOTFmTTBOT3ZlVmthNHRNSHE4VGZkdFY5RnQ4RHJmOTJmX2luT3c?oc=5": {
+        "title": "Singapore charges Megaspeed with two offences under law to confiscate crime proceeds",
+        "source": "Reuters",
+        "published_date": "2026-12-28T06:18:01+00:00",
+        "discovered_at": "2026-12-28T20:25:46.393308+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMingFBVV95cUxOWG53Nnd5c1M2V2IzdDRzVTQ2NFZGTlhrVnRzbWx4S1NETHEydlBPOVRGZ1RGWUhJUUdqQW1LY3YxeDFGMjg0a0RXTHJVUTNvczBJdWt3djRuLTgtYUJIT3lIMEtldmhJUXhwcDhPbkNzaTlrek0xTTBpdGZiZTRFeUZKS1FpQ3kyd29wc1l3T05YcFRDYWw1SHp5VFpPZw?oc=5": {
+        "title": "Trump's Cuba strikes defy voters' midterm rebuke",
+        "source": "Reuters",
+        "published_date": "2026-12-28T18:25:07+00:00",
+        "discovered_at": "2026-12-28T20:25:46.393311+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMijwFBVV95cUxPWktidWwyWUhfU0ZING5zRGpfSDN1SmM5aDRVZmVhVFpzeUxUM3dMNVVlYTJHTWFsaElSa3ZzcWh2dHBPT1Y2dk5MWWkzUU9pWDBUeUhmeVM2ZFdTZU1CVG1OX1RzbE5VMWZkQ25FVlVNZ2ZIUmRURHB1enpZOVpydExkeUtnTmdkZXhZbmxLWQ?oc=5": {
+        "title": "What we know so far about US strikes on Cuba",
+        "source": "Reuters",
+        "published_date": "2026-12-28T17:13:18+00:00",
+        "discovered_at": "2026-12-28T20:25:46.393314+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWVhvZzkyWkJwallFSUVBUFBfeTJsR2R1MUxOcWZweGhEZi1vNFo0c0NUeFNVVWpPeUNjMjZSQTcxSmJOckstRTZlQU1pZWhvaHNEUGhNZDNRTGVIRTlZSU55d2ljVkpkcEx4RTFBRmFMaTFKOVlVZi1pNGdNM25HTS1qbkFGRnhnRFllekpEenktaGtuNE5SenU2REtsVjBsQl8xZ29rUkE0M3hCWWNJ?oc=5": {
+        "title": "Cuba strikes spur Democrats to seek limits on Trump's war powers",
+        "source": "Reuters",
+        "published_date": "2026-12-28T18:30:05+00:00",
+        "discovered_at": "2026-12-28T20:25:46.393317+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMimwFBVV95cUxOYkdWMmhTeWFpN0YyUVVyTVBZd1BZbUhSVGxRNUVaN0pHemVLQ1JjY1FpamZCTVVLd2FDZkxMYWpVeU43QVFGSlJJQXhZc0NVdHZiZGFUNi1Vck4yd3ZCVWFyQlVQRGJXa0pFQmt2YUI2X3ktQXFodnpydDZtcWhIMnZUV20wRzE0MF8zTHprMFFQMkJuY2hGQ2dodw?oc=5": {
+        "title": "Gold slides over 1% as strong dollar, Fed hike bets weigh",
+        "source": "Reuters",
+        "published_date": "2026-12-28T14:37:42+00:00",
+        "discovered_at": "2026-12-28T20:25:46.393319+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVXo3RnJhOE1PenBxU0pkaUk0MmUxNEhQU0h2Qi1sSTRHWVRXRm82czFvaGh0SWJReDM4VUcwbkpGMFRHODFxbFlGWFJBU1Q2ME5IUVBlQ0tqUkZzZXR5clBJUl9Xb0YyZzREZXVBY1JReDVvMHlRVTdNaUttYmZ3cFV2SXZRck5NOEZZWWFkWnR6bjBuQnByVkNWem1WNUV3QTRsQ054MzJ4RFhKNVh6T3NaOWZZZw?oc=5": {
+        "title": "Iran says Iraq capable of resolving tensions with armed factions",
+        "source": "Reuters",
+        "published_date": "2026-12-28T09:43:49+00:00",
+        "discovered_at": "2026-12-28T20:25:46.393322+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMinwFBVV95cUxNemh3akRGSkUwdmFWZVhkQ3BCTGFJUEtpWDk2NFI3MDVETzFTV3dNU3lxdEhzWTBkLVQ2dGtxZEdmYTRwalBqeUJIQ0V3Zl85XzRQZFp3T0h3TmhQT2t2QndNOHU1Z2V1R3dxQmdmc2FVQ25XMS1BdE9KT0R4UXpQLXp1WGYyc3V2clVTb2VIRVNXNGo5bmUtcjNlc2J3cXM?oc=5": {
+        "title": "Upbeat dollar drags rupee to one-month low, forward premiums slide",
+        "source": "Reuters",
+        "published_date": "2026-12-28T10:06:34+00:00",
+        "discovered_at": "2026-12-28T20:25:46.393325+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZ3VYYlNkVmJEaXM5NU1wMzJlNVpMVzZ0anVKMVJ2SWRxS3NsVlpxdVdpRU5xWk5QT3Z4NjVyTjMybDVaS3JKNVBXRDdHSXhtLXpYbW96akpFdk10T2Z5Q1Q1YVlFbGxJLWgtbFltQjNsWW1RWVVIclRrMEZCdTNoNHV1OTVrOEt1MXp0MmdMNHUtaW9wOGI2Sk1Bcw?oc=5": {
+        "title": "US prepared for Cuba retaliation that never came",
+        "source": "Reuters",
+        "published_date": "2026-12-28T19:38:08+00:00",
+        "discovered_at": "2026-12-28T20:25:46.393328+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMipgFBVV95cUxQejFPVEhCYXBwYjRCeEFfTlBISE5UMl90YkxaSXQ1WEc1YXJHMkJKanpHTDNfYWkxR29yVy1Qa1RxRzA0ZE9KN0oyckR1bEVDR2FSc0FqTm9lUmd6cGJ1ZU5veG1IeFM3R0h3Q0RqdmhxUHBGZ3R0RjQ1NU5sSUhqeGRWRm9ZWHdJODZZSzhDS2tJb1pVTnZJVnFNUFdyczdOMndacG1R?oc=5": {
+        "title": "US strikes, Cuban airspace bans raise fears of regional flight delays",
+        "source": "Reuters",
+        "published_date": "2026-12-28T18:51:23+00:00",
+        "discovered_at": "2026-12-28T20:25:46.393331+00:00",
+        "status": "PENDING"
+    },
+    "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVVRCNXF0NERKUlZJMTFxLUc1MjJvZkZXR3gzYlFYS1Y5WklPWVk5b0dEdmxfcXF6dmJjd0MyWEF5QVFaenZRLVdUaGpzXzRtOXpObDFnTG5jSFJUSlhSWFZfelBfdHBlRi1GUEpyYWVRX3VVeWtwWkFaTFIzM093RkN0cW9jV2cxaUI5dE5NRnlteFNNRF9QNkV3dDlqY0NNajhSMnJ4WVNBZWpHSkpFM01vUEpGeFpsMkpqNkF1WHpLaWFjcmZj?oc=5": {
+        "title": "Singapore cyber breach led to unauthorised transfers, says Malayan Banking",
+        "source": "Reuters",
+        "published_date": "2026-12-28T02:37:31+00:00",
+        "discovered_at": "2026-12-28T20:25:46.393334+00:00",
+        "status": "PENDING"
+    },
+    "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/": {
+        "title": "2026 was the year that AI changed security forever",
+        "source": "Ars Technica AI",
+        "published_date": "2026-12-28T13:00:38+00:00",
+        "discovered_at": "2026-12-28T20:25:46.393336+00:00",
+        "status": "PENDING"
+    },
+    "https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows/": {
+        "title": "Vague prompts are holding your AI coding agent back, new benchmark shows",
+        "source": "The Decoder",
+        "published_date": "2026-12-28T18:41:12+00:00",
+        "discovered_at": "2026-12-28T20:25:46.393339+00:00",
+        "status": "PUBLISHED",
+        "publish_history": {
+            "facebook": "2026-12-28T20:27:07.726374+00:00",
+            "linkedin": "2026-12-28T20:27:14.036188+00:00"
+        },
+        "updated_at": "2026-12-28T20:27:14.036195+00:00"
+    },
+    "https://the-decoder.com/anthropic-faces-criticism-over-hidden-data-collection-in-claude-apps/": {
+        "title": "Anthropic faces criticism over hidden data collection in Claude apps",
+        "source": "The Decoder",
+        "published_date": "2026-12-28T15:38:17+00:00",
+        "discovered_at": "2026-12-28T20:25:46.393341+00:00",
+        "status": "PENDING"
+    },
+    "https://the-decoder.com/your-job-is-safe-for-now-only-because-ai-is-still-terrible-at-working-together-deepmind-researchers-say/": {
+        "title": "Your job is safe for now only because AI is still terrible at working together, Deepmind researchers say",
+        "source": "The Decoder",
+        "published_date": "2026-12-28T11:11:06+00:00",
+        "discovered_at": "2026-12-28T20:25:46.393344+00:00",
+        "status": "PENDING"
+    },
+    "https://the-decoder.com/ai-agents-and-ai-assisted-peer-reviews-are-standardizing-statistical-methods-across-science/": {
+        "title": "AI agents and AI-assisted peer reviews are standardizing statistical methods across science",
+        "source": "The Decoder",
+        "published_date": "2026-12-28T10:24:36+00:00",
+        "discovered_at": "2026-12-28T20:25:46.393347+00:00",
+        "status": "PENDING"
+    },
+    "https://the-decoder.com/trump-warns-tighter-us-chip-export-controls-could-trigger-world-war-iii-and-a-taiwan-attack/": {
+        "title": "Trump warns tighter US chip export controls could trigger World War III and a Taiwan attack",
+        "source": "The Decoder",
+        "published_date": "2026-12-28T09:00:37+00:00",
+        "discovered_at": "2026-12-28T20:25:46.393350+00:00",
+        "status": "PENDING"
+    },
+    "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act": {
+        "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+        "source": "The Verge AI",
+        "published_date": "2026-12-28T15:13:10+00:00",
+        "discovered_at": "2026-12-28T20:25:46.393353+00:00",
+        "status": "PENDING"
+    },
+    "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents": {
+        "title": "I’m ready to hand my inbox over to AI",
+        "source": "The Verge AI",
+        "published_date": "2026-12-28T13:00:00+00:00",
+        "discovered_at": "2026-12-28T20:25:46.393356+00:00",
+        "status": "PENDING"
+    },
+    "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026": {
+        "title": "The year AI broke our faith in the written world",
+        "source": "The Verge AI",
+        "published_date": "2026-12-28T12:30:00+00:00",
+        "discovered_at": "2026-12-28T20:25:46.393358+00:00",
+        "status": "PENDING"
+    },
+    "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win": {
+        "title": "The AI race to where?",
+        "source": "The Verge AI",
+        "published_date": "2026-12-28T12:00:00+00:00",
+        "discovered_at": "2026-12-28T20:25:46.393361+00:00",
         "status": "PENDING"
     }
 }
