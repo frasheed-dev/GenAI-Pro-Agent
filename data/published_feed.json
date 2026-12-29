@@ -1,8 +1,59 @@
 {
   "version": 1,
   "site": "https://genai-pro.com",
-  "updated_at": "2026-12-29T05:04:21.128855+00:00",
+  "updated_at": "2026-12-29T17:38:20.444830+00:00",
   "articles": [
+    {
+      "id": "2026-12-29-llada3-0-live-brings-full-duplex-speech-to-speech-to-open-source",
+      "slug": "2026-12-29-llada3-0-live-brings-full-duplex-speech-to-speech-to-open-source",
+      "published_at": "2026-12-29T17:38:13.208503+00:00",
+      "title": "LLaDA3.0-Live Brings Full‑Duplex Speech‑to‑Speech to Open Source",
+      "dek": "Hugging Face unveils a 7.9B mixture‑of‑experts model that streams audio with sub‑10 ms latency and beats GPT‑Realtime‑2 on benchmark dialogue dynamics.",
+      "lead": "Hugging Face released LLaDA3.0‑Live, an open‑source full‑duplex speech‑to‑speech system that can listen, speak, and delegate in real time. The model combines a streaming audio encoder, a 7.9 billion‑parameter mixture‑of‑experts language backbone called Thinker, and a low‑latency decoder named Talker. Its performance on conversational dynamics benchmarks suggests a new baseline for interactive voice agents.",
+      "category": "RESEARCH & BENCHMARKS",
+      "tags": [
+        "LLaDA3.0-Live",
+        "full-duplex speech",
+        "real-time AI",
+        "open-source models",
+        "streaming audio"
+      ],
+      "read_minutes": 2,
+      "sections": [
+        {
+          "heading": "",
+          "body": "LLaDA3.0‑Live is built around three components. The streaming audio encoder ingests raw waveform in real time, feeding it to Thinker, a mixture‑of‑experts language model that activates roughly 1.3 B parameters per token while retaining a 7.9 B total parameter pool. Thinker is trained with a joint autoregressive and block‑diffusion objective, which enables self‑speculative decoding and reduces the number of forward passes needed for each output token.\n\nThe Talker decoder converts Thinker’s token stream back into speech with a reported first‑frame latency of about 10 ms. It supports dynamic prosody shaping, emotional tone, dialect selection, and other paralinguistic features, making the output sound more natural than prior streaming synthesizers. The full pipeline runs end‑to‑end on a single GPU, and the model is released under an open‑source license, inviting community extensions and integration into voice assistants."
+        },
+        {
+          "heading": "",
+          "body": "From an engineering perspective, the biggest trade‑off lies in the MoE routing overhead. While activating a fraction of the parameters saves compute, it introduces latency spikes when routing decisions must be made for each token. Teams deploying LLaDA3.0‑Live should benchmark routing latency on their target hardware and consider static expert selection for latency‑critical use cases.\n\nCompetitively, LLaDA3.0‑Live’s benchmark scores place it ahead of Meta’s GPT‑Realtime‑2 in both interruption handling and synthesis quality. Its open‑source nature could accelerate adoption in research labs and startups building multimodal agents that need seamless voice interaction. Watch for upcoming toolkits that integrate the model with retrieval‑augmented generation pipelines, as that will define the next wave of real‑time conversational AI."
+        }
+      ],
+      "takeaways": [
+        "Thinker uses a 7.9 B MoE backbone with only 1.3 B active parameters per inference step, enabling high capacity without proportional compute cost.",
+        "Talker achieves roughly 10 ms first‑frame latency and offers fine‑grained control over prosody, emotion, dialect, and other paralinguistic cues.",
+        "The system scores 94.3 on the Artificial Analysis Intelligence Index Conversational Dynamics benchmark and 53 on Full‑Duplex‑Bench v3, outperforming GPT‑Realtime‑2 in streaming synthesis quality.",
+        "LLaDA3.0‑Live decouples dialogue handling from background tasks, allowing agents to delegate searches or computer‑use actions without breaking the audio flow."
+      ],
+      "analyst_note": "",
+      "sources": [
+        {
+          "name": "The Verge AI",
+          "title": "PlayStation has been training AI on your personal data for months",
+          "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training"
+        },
+        {
+          "name": "Hugging Face Papers",
+          "title": "LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex",
+          "url": "https://huggingface.co/papers/2612.44721"
+        }
+      ],
+      "media": {
+        "url": "https://raw.githubusercontent.com/frasheed-dev/GenAI-Pro-Agent/main/data/media/2026-12-29-llada3-0-live-brings-full-duplex-speech-to-speech-to-open-source.jpg",
+        "type": "image",
+        "alt": "LLaDA3.0-Live Brings Full‑Duplex Speech‑to‑Speech to Open Source"
+      }
+    },
     {
       "id": "2026-12-29-anthropic-disables-hidden-umber-finch-telemetry-after-user-backlash",
       "slug": "2026-12-29-anthropic-disables-hidden-umber-finch-telemetry-after-user-backlash",
