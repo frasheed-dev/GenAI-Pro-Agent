@@ -1,8 +1,59 @@
 {
   "version": 1,
   "site": "https://genai-pro.com",
-  "updated_at": "2026-12-31T00:43:14.157030+00:00",
+  "updated_at": "2026-12-31T17:36:02.965391+00:00",
   "articles": [
+    {
+      "id": "2026-12-31-samsung-account-deploys-multi-agent-aiops-on-amazon-bedrock-agentcore",
+      "slug": "2026-12-31-samsung-account-deploys-multi-agent-aiops-on-amazon-bedrock-agentcore",
+      "published_at": "2026-12-31T17:35:57.761288+00:00",
+      "title": "Samsung Account Deploys Multi‑Agent AIOps on Amazon Bedrock AgentCore",
+      "dek": "Samsung’s SRE team expanded its Bedrock‑based AIOps platform from read‑only analysis to autonomous planning and execution, using a unified console and Slack for day‑to‑day ops.",
+      "lead": "Samsung Account’s site‑reliability engineering team has put a multi‑agent AIOps system built on Amazon Bedrock AgentCore into production, moving beyond passive monitoring to planning and executing approved operations. Operators now interact through a web console and Slack, issuing natural‑language requests while retaining human approval. The rollout shows how a service that reaches 2.1 billion users can add AI‑driven autonomy without surrendering control.",
+      "category": "ENTERPRISE AI",
+      "tags": [
+        "Samsung",
+        "AWS Bedrock",
+        "AIOps",
+        "SRE",
+        "Multi‑agent"
+      ],
+      "read_minutes": 2,
+      "sections": [
+        {
+          "heading": "",
+          "body": "The Samsung Account service, which connects roughly 2.1 billion users to Samsung devices, runs a multi‑agent AIOps system built on Amazon Bedrock AgentCore. In its first phase the system operated in read‑only mode, surfacing analysis to engineers. The second phase added a planning layer that drafts operational changes, which human operators review and approve before execution. Operators interact with the system through two front‑ends: a web console and Slack. Requests from either channel are routed to the same Orchestrator and follow an identical processing path. Slack provides a natural‑language interface for quick questions and urgent issues, while the web console offers a richer view with a left‑hand menu, central display area, and a persistent chat pane on the right. The console is organized into eight top‑level tabs; four representative tabs are highlighted:\n\n- MAIN – overview of system health, agent status, conversation and analysis history, request traces, and guardrail detection history.\n- AGENTS – list of autonomous components and their current state.\n- BLACKBOARD – shared knowledge store and guardrail detections.\n- TRACE TRAIL – end‑to‑end visualization of each request’s path."
+        },
+        {
+          "heading": "",
+          "body": "The Samsung team emphasizes safety through explicit guardrails and a mandatory human‑approval workflow. Even when the system drafts a change, the operation is only carried out after an operator validates it. This approach allows the service to benefit from AI‑driven insights while preserving control over production changes. The unified console and Slack integration illustrate how operators can issue natural‑language commands without leaving their current workflow, and how the system surfaces relevant context—such as agent status and guardrail alerts—to support informed decision‑making."
+        }
+      ],
+      "takeaways": [
+        "Samsung’s AIOps platform is built on Amazon Bedrock AgentCore and has progressed from read‑only analysis to planning and executing approved operational changes.",
+        "Both the web console and Slack feed requests to a single Orchestrator, enabling natural‑language interaction across channels.",
+        "The console groups functionality into MAIN, AGENTS, BLACKBOARD, and TRACE TRAIL tabs, each exposing status, history, and guardrail information.",
+        "Human oversight remains required; the system only performs actions that have passed an explicit approval step."
+      ],
+      "analyst_note": "",
+      "sources": [
+        {
+          "name": "AWS ML Blog",
+          "title": "Samsung Account AIOps: Practical use cases and expanding autonomy with Amazon Bedrock AgentCore",
+          "url": "https://aws.amazon.com/blogs/machine-learning/samsung-account-aiops-practical-use-cases-and-expanding-autonomy-with-amazon-bedrock-agentcore/"
+        },
+        {
+          "name": "Hugging Face Papers",
+          "title": "Learning the dynamics of clinical trajectories during hospitalization",
+          "url": "https://huggingface.co/papers/2612.47620"
+        }
+      ],
+      "media": {
+        "url": "https://raw.githubusercontent.com/frasheed-dev/GenAI-Pro-Agent/main/data/media/2026-12-31-samsung-account-deploys-multi-agent-aiops-on-amazon-bedrock-agentcore.jpg",
+        "type": "image",
+        "alt": "Samsung Account Deploys Multi‑Agent AIOps on Amazon Bedrock AgentCore"
+      }
+    },
     {
       "id": "2026-12-31-aws-adds-automated-inference-recommendations-to-sagemaker-hyperpod-clust",
       "slug": "2026-12-31-aws-adds-automated-inference-recommendations-to-sagemaker-hyperpod-clust",
