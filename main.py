@@ -22,7 +22,12 @@ from core.llm_processor import (
     generate_image_metadata,
     is_gemini_disabled,
 )
-from core.state_manager import mark_as_published
+from core.state_manager import (
+    get_pending_deliveries,
+    mark_as_published,
+    record_brief_delivery,
+    update_delivery_status,
+)
 from core.telemetry import setup_tracing, shutdown_tracing, span
 from core.video_generator import compile_video, draft_video_script, generate_audio
 from core.web_feed import build_feed_entry, fetch_pexels_photo, publish_to_web_feed, save_web_media
@@ -51,11 +56,76 @@ def main(selected_platforms=None, is_autonomous=AUTONOMOUS_MODE):
         shutdown_tracing()
 
 
+_PLATFORM_DISPLAY = {
+    "facebook": "Facebook",
+    "linkedin": "LinkedIn",
+    "instagram": "Instagram",
+    "x": "X",
+}
+
+
+def _retry_pending_deliveries(pending_deliveries: list[dict], cfg) -> None:
+    """Retry only failed/pending social channels from a prior partial run without duplicating succeeded ones."""
+    print(f"\n[Recovery] Found {len(pending_deliveries)} brief(s) with pending channel deliveries.")
+    still_failed: list[str] = []
+
+    for entry in pending_deliveries:
+        brief_slug = entry["brief_slug"]
+        curated = entry.get("curated") or []
+        web_article_url = entry.get("web_article_url") or f"https://www.genai-pro.com/articles/{brief_slug}"
+        image_path = entry.get("image_path")
+        metadata = entry.get("metadata") or {}
+
+        if not image_path or not os.path.exists(image_path):
+            headline = metadata.get("headline") or (curated[0]["title"] if curated else brief_slug)
+            prompt = metadata.get("image_prompt") or headline
+            image_path = create_news_image(
+                image_prompt=prompt,
+                headline=headline,
+                output_path="drafts/news_image_universal.png",
+            )
+            if image_path:
+                image_path = os.path.abspath(image_path)
+
+        for plat_key in entry.get("retry_platforms") or []:
+            platform = _PLATFORM_DISPLAY.get(plat_key.lower(), plat_key.title())
+            print(f"\n[Recovery] Retrying failed channel '{platform}' for brief '{brief_slug}'...")
+            post_content = draft_social_post(platform, curated, web_article_url=web_article_url)
+            if not post_content or "Error generation failed" in post_content:
+                update_delivery_status(brief_slug, platform, "failed", error="LLM drafting failed on retry")
+                still_failed.append(f"{brief_slug}:{platform}")
+                continue
+
+            success = post_to_make(platform=platform, text=post_content, image_path=image_path)
+            if success:
+                print(f"✅ Recovery webhook accepted for {platform} ({brief_slug})!")
+                update_delivery_status(brief_slug, platform, "webhook_accepted")
+                for article in curated:
+                    if article.get("link"):
+                        mark_as_published(article["link"], platform.lower(), delivery_state="webhook_accepted")
+            else:
+                print(f"❌ Recovery webhook failed for {platform} ({brief_slug}).")
+                update_delivery_status(brief_slug, platform, "failed", error="Make.com webhook failed on retry")
+                still_failed.append(f"{brief_slug}:{platform}")
+
+    if still_failed:
+        print(f"\n❌ Recovery finished with remaining channel failures: {', '.join(still_failed)}")
+        sys.exit(1)
+    print("\n✅ All pending channel deliveries recovered cleanly.")
+
+
 def _run_pipeline(selected_platforms=None, is_autonomous=AUTONOMOUS_MODE):
     print("=== Starting GenAI News Agent ===")
     cfg = get_settings()
     platforms = selected_platforms if selected_platforms else ["Facebook", "LinkedIn"]
     cfg.validate_for_runtime(is_autonomous=is_autonomous, platforms=platforms)
+
+    # 0. Retry any failed/pending channel deliveries from a prior partial run without duplicating succeeded channels
+    if is_autonomous:
+        pending_deliveries = get_pending_deliveries(selected_platforms=platforms)
+        if pending_deliveries:
+            _retry_pending_deliveries(pending_deliveries, cfg)
+            return
     
     # 1. Fetch
     print("\n[Stage 1] Fetching recent AI news feeds...")
@@ -174,6 +244,16 @@ def _run_pipeline(selected_platforms=None, is_autonomous=AUTONOMOUS_MODE):
         web_feed_persisted = True
         print(f"✅ Published web brief '{feed_entry['slug']}' to {feed_path}")
 
+    if is_autonomous:
+        record_brief_delivery(
+            feed_entry["slug"],
+            platforms=platforms,
+            curated=curated,
+            web_article_url=web_article_url,
+            image_path=image_path,
+            metadata=metadata,
+        )
+
     # --- Platform Posting Loop ---
     for platform in platforms:
         if not is_gemini_disabled():
@@ -190,6 +270,8 @@ def _run_pipeline(selected_platforms=None, is_autonomous=AUTONOMOUS_MODE):
         if not post_content or "Error generation failed" in post_content:
             print(f"\n❌ CRITICAL ERROR: Post preparation failed for {platform} (LLM drafting issue).")
             print(f"Skipping {platform} to prevent sending incomplete payloads to Make.com. Reason: {post_content}")
+            if is_autonomous:
+                update_delivery_status(feed_entry["slug"], platform, "failed", error="LLM drafting failed")
             failed_platforms.append(platform)
             continue
         
@@ -201,12 +283,14 @@ def _run_pipeline(selected_platforms=None, is_autonomous=AUTONOMOUS_MODE):
             success = post_to_make(platform=platform, text=post_content, image_path=image_path)
             
             if success:
-                print(f"Post payload successfully handed off to Make.com for {platform}!")
+                print(f"Post payload successfully handed off to Make.com for {platform} (webhook_accepted)!")
                 _persist_live_web_feed_once()
+                update_delivery_status(feed_entry["slug"], platform, "webhook_accepted")
                 for article in curated:
-                    mark_as_published(article["link"], platform.lower())
+                    mark_as_published(article["link"], platform.lower(), delivery_state="webhook_accepted")
             else:
                 print(f"\n❌ CRITICAL ERROR: Make.com Webhook failed to process or upload image for {platform}.")
+                update_delivery_status(feed_entry["slug"], platform, "failed", error="Make.com webhook failed")
                 failed_platforms.append(platform)
                 
         else:
