@@ -1,8 +1,59 @@
 {
   "version": 1,
   "site": "https://genai-pro.com",
-  "updated_at": "2026-12-31T17:36:02.965391+00:00",
+  "updated_at": "2027-01-01T01:00:24.508975+00:00",
   "articles": [
+    {
+      "id": "2027-01-01-hugging-face-launches-banyan-a-unified-search-layer-for-agents-to-tap-12",
+      "slug": "2027-01-01-hugging-face-launches-banyan-a-unified-search-layer-for-agents-to-tap-12",
+      "published_at": "2027-01-01T01:00:19.429832+00:00",
+      "title": "Hugging Face launches Banyan, a unified search layer for agents to tap 125k public data variables",
+      "dek": "Banyan, built on the new Agentic Resource Discovery 1.0 protocol and Open Knowledge Format, lets LLM agents locate and query live economic and regulatory data without pre‑wired connectors.",
+      "lead": "Hugging Face released Banyan, a discovery service that indexes more than 125,000 public variables from sources such as the SEC, World Bank, Eurostat and the U.S. Census. The service implements Agentic Resource Discovery (ARD) 1.0 and the Open Knowledge Format (OKF), giving agents a standard, live‑access path to open data. By returning structured OKF cards instead of scraped text, Banyan enables agents to fetch up‑to‑date figures directly from the original publishers.",
+      "category": "ENTERPRISE AI",
+      "tags": [
+        "agentic resource discovery",
+        "open data",
+        "hugging face",
+        "AI agents",
+        "data integration"
+      ],
+      "read_minutes": 3,
+      "sections": [
+        {
+          "heading": "",
+          "body": "Banyan extends the ARD 1.0 protocol introduced in June, which gave agents a way to discover MCP servers, skills and spaces at runtime. The new addition is the Open Knowledge Format, a lightweight schema that describes a data variable’s meaning, units, provenance and query pattern in plain Markdown. By separating description from the underlying table, agents can locate the exact variable they need and retrieve fresh values directly from the source.\n\nThe public catalog currently aggregates datasets from the U.S. Securities and Exchange Commission, World Bank, Eurostat, U.S. Census and other open‑government portals. Each entry includes an OKF card with a variable identifier, a URL template for API calls, and any caveats such as reporting lag or estimation methods. When an agent asks a question, Banyan returns the matching cards, allowing the model to construct a precise API request instead of relying on scraped web content. The demo query about Apple’s R&D versus Spain’s total R&D illustrates the workflow: the agent pulls Apple’s 2023 expense from the SEC 10‑K, retrieves Spain’s R&D share from the World Bank’s GB.XPD.RSDV.GD.ZS indicator, and computes the comparison on the fly."
+        },
+        {
+          "heading": "",
+          "body": "From an engineering perspective, Banyan’s design trades a small amount of upfront schema definition for live data fidelity. Because OKF cards are static Markdown files, they add negligible latency, while the actual data fetch occurs at query time. The approach also sidesteps the context‑window bloat that occurs when agents embed large tool descriptions in prompts.\n\nThe open‑source nature of the protocol means other platforms can federate their own catalogs into the same search endpoint. Teams building domain‑specific agents should monitor how quickly OKF adoption grows, as broader coverage will reduce the need for bespoke connector code and improve the reliability of real‑time data‑driven reasoning."
+        }
+      ],
+      "takeaways": [
+        "ARD 1.0 stabilizes a three‑part protocol—MCP servers, Agent Skills, and OKF datasets—so agents can search tools, instructions and data with a single query.",
+        "Banyan’s catalog covers 125k+ variables, each described in Markdown front‑matter that includes measurement units, source URLs and query templates.",
+        "In a demo, an agent answered a cross‑domain question about Apple’s 2023 R&D spend versus Spain’s total R&D by pulling live numbers from the SEC filing and World Bank API, all without prior connector configuration.",
+        "The service is hosted on Hugging Face’s infrastructure and requires no API key; developers point their MCP client to [link removed]."
+      ],
+      "analyst_note": "",
+      "sources": [
+        {
+          "name": "Hugging Face Blog",
+          "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+          "url": "https://huggingface.co/blog/agentic-resource-discovery"
+        },
+        {
+          "name": "Hugging Face Papers",
+          "title": "SkyCUA: Towards Real-Time Computer-Use Agents",
+          "url": "https://huggingface.co/papers/2612.48821"
+        }
+      ],
+      "media": {
+        "url": "https://raw.githubusercontent.com/frasheed-dev/GenAI-Pro-Agent/main/data/media/2027-01-01-hugging-face-launches-banyan-a-unified-search-layer-for-agents-to-tap-12.jpg",
+        "type": "image",
+        "alt": "Hugging Face launches Banyan, a unified search layer for agents to tap 125k public data variables"
+      }
+    },
     {
       "id": "2026-12-31-samsung-account-deploys-multi-agent-aiops-on-amazon-bedrock-agentcore",
       "slug": "2026-12-31-samsung-account-deploys-multi-agent-aiops-on-amazon-bedrock-agentcore",
