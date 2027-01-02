@@ -1,8 +1,59 @@
 {
   "version": 1,
   "site": "https://genai-pro.com",
-  "updated_at": "2027-01-01T17:49:12.980441+00:00",
+  "updated_at": "2027-01-02T00:58:27.581495+00:00",
   "articles": [
+    {
+      "id": "2027-01-02-spacexsi-rolls-out-grok-5-beta-narrowing-gap-with-openai-and-anthropic",
+      "slug": "2027-01-02-spacexsi-rolls-out-grok-5-beta-narrowing-gap-with-openai-and-anthropic",
+      "published_at": "2027-01-02T00:58:18.900484+00:00",
+      "title": "SpaceXSI rolls out Grok 5 beta, narrowing gap with OpenAI and Anthropic",
+      "dek": "SpaceXSI's Grok 5 model hits 60 on the Intelligence Index, improves coding scores to 68%, and posts a 6% hallucination rate, positioning it as a strong new contender in enterprise AI.",
+      "lead": "SpaceXSI has opened beta access to Grok 5, its latest 1.8‑trillion‑parameter transformer for coding, engineering, and knowledge work. The model jumps 25 points over Grok 4.7 on the Artificial Analysis Intelligence Index, edging just ahead of Gemini 4 Neon and trailing OpenAI’s GPT‑6.3 Astra by a single point.",
+      "category": "FOUNDATIONAL MODELS",
+      "tags": [
+        "SpaceXSI",
+        "Grok 5",
+        "AI benchmarking",
+        "large language models",
+        "enterprise AI"
+      ],
+      "read_minutes": 2,
+      "sections": [
+        {
+          "heading": "",
+          "body": "Independent benchmarking firm Artificial Analysis measured Grok 5 across several suites. On the AA‑Briefcase office‑task benchmark, Grok 5 earned an Elo rating of 1,822, narrowly beating Claude Sonnet 5.5. Its autonomous knowledge‑work score places it just behind Claude Opus 5.6, which leads the field at 65 points. In the HLE‑Diamond academic reasoning test, Grok 5 managed 60.2% correct answers, lagging behind the top three models that score between 71% and 76%.\n\nThe beta program invites feedback from developers and enterprise customers, with the latter directed to account teams. SpaceXSI highlighted a practical demonstration: Grok 5 iteratively refined the browser game “Grand Detour” over 18 rounds, with blind‑tested AI agents selecting the best changes. The model’s looped transformer design recycles internal representations across multiple passes per token, a technique similar to OpenAI’s “Recurrent Depth.” Training on 100 trillion tokens aims to boost both performance and efficiency."
+        },
+        {
+          "heading": "",
+          "body": "Grok 5’s gains in coding and reliability suggest it could become a viable alternative for firms that need low‑hallucination agents for critical workflows. However, its lag on advanced reasoning benchmarks indicates room for improvement before it can challenge the current leaders in research‑heavy domains. Engineering teams should monitor how the looped transformer scales with larger token counts and whether future updates close the 10‑point gap on HLE‑Diamond. Integration with existing enterprise pipelines will also hinge on API stability and the availability of fine‑tuning tools, areas where OpenAI and Anthropic have already built extensive ecosystems."
+        }
+      ],
+      "takeaways": [
+        "Grok 5 scores 60 on the Intelligence Index, one point above Gemini 4 Neon and one point below GPT‑6.3 Astra.",
+        "Coding performance climbs to 68% on Terminal‑Bench 4.1, up from 25% for Grok 4.7, but remains behind Claude Opus 5.6’s 73.7%.",
+        "Reliability improves, with a 6% hallucination rate on AA‑Omniscience, among the lowest recorded.",
+        "The model uses a looped transformer architecture, 1.8 trillion parameters, and was trained on 100 trillion tokens."
+      ],
+      "analyst_note": "",
+      "sources": [
+        {
+          "name": "The Decoder",
+          "title": "SpaceXSI launches Grok 5 in beta narrowing the gap with OpenAI and Anthropic",
+          "url": "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/"
+        },
+        {
+          "name": "Hugging Face Papers",
+          "title": "ABForge: Advancing Experimental Reasoning in LLMs from Verification Targets to Controlled Ablation Design",
+          "url": "https://huggingface.co/papers/2612.49973"
+        }
+      ],
+      "media": {
+        "url": "https://raw.githubusercontent.com/frasheed-dev/GenAI-Pro-Agent/main/data/media/2027-01-02-spacexsi-rolls-out-grok-5-beta-narrowing-gap-with-openai-and-anthropic.jpg",
+        "type": "image",
+        "alt": "SpaceXSI rolls out Grok 5 beta, narrowing gap with OpenAI and Anthropic"
+      }
+    },
     {
       "id": "2027-01-01-openai-agents-claim-riemann-hypothesis-breakthrough-using-tensor-geometr",
       "slug": "2027-01-01-openai-agents-claim-riemann-hypothesis-breakthrough-using-tensor-geometr",
